@@ -18,9 +18,9 @@
     "instruct_type": null
   },
   "pricing": {
-    "prompt": "0.00000029927",
-    "completion": "0.0000015358",
-    "input_cache_read": "0.00000024"
+    "prompt": "0.00000089",
+    "completion": "0.0000015069",
+    "input_cache_read": "0.0000002"
   },
   "top_provider": {
     "context_length": 1048576,
@@ -74,7 +74,7 @@
         "category": "fullstack",
         "elo": 948,
         "win_rate": 22.1,
-        "rank": 48
+        "rank": 49
       },
       {
         "arena": "agents",
@@ -88,7 +88,7 @@
         "category": "webapps",
         "elo": 1000,
         "win_rate": 26.4,
-        "rank": 48
+        "rank": 49
       },
       {
         "arena": "models",
@@ -100,7 +100,7 @@
       {
         "arena": "models",
         "category": "asciiart",
-        "elo": 1134,
+        "elo": 1133,
         "win_rate": 46,
         "rank": 51
       },
@@ -128,14 +128,14 @@
       {
         "arena": "models",
         "category": "svg",
-        "elo": 1178,
+        "elo": 1179,
         "win_rate": 45.5,
-        "rank": 61
+        "rank": 60
       },
       {
         "arena": "models",
         "category": "uicomponent",
-        "elo": 1204,
+        "elo": 1205,
         "win_rate": 50.6,
         "rank": 62
       },
@@ -144,7 +144,7 @@
         "category": "website",
         "elo": 1275,
         "win_rate": 50.8,
-        "rank": 60
+        "rank": 59
       }
     ],
     "artificial_analysis": {

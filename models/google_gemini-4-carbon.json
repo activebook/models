@@ -77,70 +77,70 @@
       {
         "arena": "agents",
         "category": "codetovideo",
-        "elo": 1256,
-        "win_rate": 61.4,
-        "rank": 6
+        "elo": 1270,
+        "win_rate": 62.7,
+        "rank": 5
       },
       {
         "arena": "agents",
         "category": "mobileapps",
-        "elo": 1293,
-        "win_rate": 60.7,
+        "elo": 1289,
+        "win_rate": 60.8,
         "rank": 4
       },
       {
         "arena": "agents",
         "category": "pdf",
-        "elo": 1324,
-        "win_rate": 68.6,
+        "elo": 1326,
+        "win_rate": 68.5,
         "rank": 1
       },
       {
         "arena": "agents",
         "category": "spreadsheet",
         "elo": 1228,
-        "win_rate": 49.4,
+        "win_rate": 49.7,
         "rank": 13
       },
       {
         "arena": "models",
         "category": "3d",
         "elo": 1471,
-        "win_rate": 74.3,
+        "win_rate": 74.2,
         "rank": 3
       },
       {
         "arena": "models",
         "category": "codecategories",
         "elo": 1433,
-        "win_rate": 63.8,
+        "win_rate": 63.7,
         "rank": 4
       },
       {
         "arena": "models",
         "category": "dataviz",
-        "elo": 1359,
-        "win_rate": 63.7,
-        "rank": 3
+        "elo": 1355,
+        "win_rate": 63.2,
+        "rank": 4
       },
       {
         "arena": "models",
         "category": "gamedev",
         "elo": 1404,
-        "win_rate": 66.9,
+        "win_rate": 67,
         "rank": 4
       },
       {
         "arena": "models",
         "category": "svg",
         "elo": 1461,
-        "win_rate": 70.1,
+        "win_rate": 70,
         "rank": 1
       },
       {
         "arena": "models",
         "category": "uicomponent",
-        "elo": 1367,
+        "elo": 1365,
         "win_rate": 63.2,
         "rank": 4
       },
@@ -148,8 +148,8 @@
         "arena": "models",
         "category": "website",
         "elo": 1381,
-        "win_rate": 58.3,
-        "rank": 6
+        "win_rate": 58.2,
+        "rank": 5
       }
     ],
     "artificial_analysis": {

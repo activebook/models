@@ -59,44 +59,51 @@
     "design_arena": [
       {
         "arena": "agents",
+        "category": "androidnative",
+        "elo": 1357,
+        "win_rate": 69.5,
+        "rank": 2
+      },
+      {
+        "arena": "agents",
         "category": "codetovideo",
-        "elo": 1443,
-        "win_rate": 82.5,
+        "elo": 1453,
+        "win_rate": 83.2,
         "rank": 1
       },
       {
         "arena": "agents",
         "category": "fullstack",
         "elo": 1472,
-        "win_rate": 72.8,
+        "win_rate": 73.1,
         "rank": 1
       },
       {
         "arena": "agents",
         "category": "mobileapps",
-        "elo": 1324,
-        "win_rate": 65.2,
+        "elo": 1320,
+        "win_rate": 65.4,
         "rank": 2
       },
       {
         "arena": "agents",
         "category": "pdf",
-        "elo": 1315,
-        "win_rate": 67.1,
+        "elo": 1319,
+        "win_rate": 67.4,
         "rank": 2
       },
       {
         "arena": "agents",
         "category": "spreadsheet",
-        "elo": 1420,
+        "elo": 1419,
         "win_rate": 73.7,
         "rank": 1
       },
       {
         "arena": "agents",
         "category": "webapps",
-        "elo": 1340,
-        "win_rate": 65.3,
+        "elo": 1337,
+        "win_rate": 65,
         "rank": 1
       },
       {
@@ -109,21 +116,21 @@
       {
         "arena": "models",
         "category": "codecategories",
-        "elo": 1458,
-        "win_rate": 66,
+        "elo": 1459,
+        "win_rate": 66.1,
         "rank": 1
       },
       {
         "arena": "models",
         "category": "gamedev",
-        "elo": 1538,
-        "win_rate": 79.3,
+        "elo": 1536,
+        "win_rate": 79.2,
         "rank": 1
       },
       {
         "arena": "models",
         "category": "uicomponent",
-        "elo": 1393,
+        "elo": 1392,
         "win_rate": 65.8,
         "rank": 1
       },
@@ -131,7 +138,7 @@
         "arena": "models",
         "category": "website",
         "elo": 1405,
-        "win_rate": 60.9,
+        "win_rate": 61,
         "rank": 3
       }
     ],
