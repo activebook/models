@@ -20,14 +20,14 @@
     "instruct_type": null
   },
   "pricing": {
-    "prompt": "0.00000015",
-    "completion": "0.0000005",
-    "input_cache_read": "0.00000003"
+    "prompt": "0.000000105",
+    "completion": "0.00000034",
+    "input_cache_read": "0.00000002"
   },
   "top_provider": {
-    "context_length": 1048575,
-    "max_completion_tokens": 943717,
-    "is_moderated": false
+    "context_length": 1048576,
+    "max_completion_tokens": 131072,
+    "is_moderated": true
   },
   "per_request_limits": null,
   "supported_parameters": [
@@ -74,14 +74,14 @@
       {
         "arena": "agents",
         "category": "pdf",
-        "elo": 1214,
-        "win_rate": 51,
-        "rank": 19
+        "elo": 1228,
+        "win_rate": 52.9,
+        "rank": 16
       },
       {
         "arena": "models",
         "category": "3d",
-        "elo": 1280,
+        "elo": 1279,
         "win_rate": 55.1,
         "rank": 22
       },
@@ -90,7 +90,7 @@
         "category": "asciiart",
         "elo": 1268,
         "win_rate": 54.6,
-        "rank": 11
+        "rank": 12
       },
       {
         "arena": "models",
@@ -116,23 +116,23 @@
       {
         "arena": "models",
         "category": "svg",
-        "elo": 1320,
-        "win_rate": 54.8,
+        "elo": 1319,
+        "win_rate": 54.7,
         "rank": 17
       },
       {
         "arena": "models",
         "category": "uicomponent",
-        "elo": 1290,
+        "elo": 1289,
         "win_rate": 52.1,
         "rank": 23
       },
       {
         "arena": "models",
         "category": "website",
-        "elo": 1306,
-        "win_rate": 47.3,
-        "rank": 42
+        "elo": 1305,
+        "win_rate": 47.2,
+        "rank": 43
       }
     ],
     "artificial_analysis": {

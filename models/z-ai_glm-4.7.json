@@ -18,12 +18,12 @@
     "instruct_type": null
   },
   "pricing": {
-    "prompt": "0.0000006",
-    "completion": "0.0000022",
-    "input_cache_read": "0.00000011"
+    "prompt": "0.0000004",
+    "completion": "0.00000175",
+    "input_cache_read": "0.00000008"
   },
   "top_provider": {
-    "context_length": 204800,
+    "context_length": 202752,
     "max_completion_tokens": 131072,
     "is_moderated": false
   },
@@ -94,7 +94,7 @@
       {
         "arena": "agents",
         "category": "mobileapps",
-        "elo": 1098,
+        "elo": 1096,
         "win_rate": 48.9,
         "rank": 44
       },
@@ -108,7 +108,7 @@
       {
         "arena": "models",
         "category": "asciiart",
-        "elo": 1151,
+        "elo": 1152,
         "win_rate": 48.1,
         "rank": 42
       },
@@ -122,14 +122,14 @@
       {
         "arena": "models",
         "category": "dataviz",
-        "elo": 1189,
+        "elo": 1188,
         "win_rate": 51.2,
-        "rank": 69
+        "rank": 70
       },
       {
         "arena": "models",
         "category": "gamedev",
-        "elo": 1159,
+        "elo": 1160,
         "win_rate": 55.2,
         "rank": 69
       },
@@ -145,7 +145,7 @@
         "category": "uicomponent",
         "elo": 1183,
         "win_rate": 51,
-        "rank": 71
+        "rank": 72
       },
       {
         "arena": "models",
