@@ -19,94 +19,13 @@
     "instruct_type": null
   },
   "pricing": {
-    "prompt": "0.0000003",
-    "completion": "0.0000012",
-    "input_cache_read": "0.000000006",
-    "overrides": [
-      {
-        "utc_days": [
-          "saturday",
-          "sunday"
-        ],
-        "prompt": "0.00000015",
-        "completion": "0.0000006",
-        "input_cache_read": "0.000000003"
-      },
-      {
-        "utc_days": [
-          "monday",
-          "tuesday",
-          "wednesday",
-          "thursday",
-          "friday"
-        ],
-        "utc_start": 0,
-        "utc_end": 100,
-        "prompt": "0.00000015",
-        "completion": "0.0000006",
-        "input_cache_read": "0.000000003"
-      },
-      {
-        "utc_days": [
-          "monday",
-          "tuesday",
-          "wednesday",
-          "thursday",
-          "friday"
-        ],
-        "utc_start": 100,
-        "utc_end": 400,
-        "prompt": "0.0000003",
-        "completion": "0.0000012",
-        "input_cache_read": "0.000000006"
-      },
-      {
-        "utc_days": [
-          "monday",
-          "tuesday",
-          "wednesday",
-          "thursday",
-          "friday"
-        ],
-        "utc_start": 400,
-        "utc_end": 600,
-        "prompt": "0.00000015",
-        "completion": "0.0000006",
-        "input_cache_read": "0.000000003"
-      },
-      {
-        "utc_days": [
-          "monday",
-          "tuesday",
-          "wednesday",
-          "thursday",
-          "friday"
-        ],
-        "utc_start": 600,
-        "utc_end": 1000,
-        "prompt": "0.0000003",
-        "completion": "0.0000012",
-        "input_cache_read": "0.000000006"
-      },
-      {
-        "utc_days": [
-          "monday",
-          "tuesday",
-          "wednesday",
-          "thursday",
-          "friday"
-        ],
-        "utc_start": 1000,
-        "utc_end": 0,
-        "prompt": "0.00000015",
-        "completion": "0.0000006",
-        "input_cache_read": "0.000000003"
-      }
-    ]
+    "prompt": "0.00000002",
+    "completion": "0.0000002",
+    "input_cache_read": "0.000000001"
   },
   "top_provider": {
     "context_length": 1048576,
-    "max_completion_tokens": 393216,
+    "max_completion_tokens": 384000,
     "is_moderated": false
   },
   "per_request_limits": null,
@@ -166,8 +85,8 @@
       {
         "arena": "models",
         "category": "asciiart",
-        "elo": 1218,
-        "win_rate": 47.3,
+        "elo": 1213,
+        "win_rate": 47,
         "rank": 25
       },
       {
@@ -175,20 +94,20 @@
         "category": "codecategories",
         "elo": 1342,
         "win_rate": 49,
-        "rank": 22
+        "rank": 23
       },
       {
         "arena": "models",
         "category": "dataviz",
-        "elo": 1278,
-        "win_rate": 54,
+        "elo": 1279,
+        "win_rate": 54.1,
         "rank": 21
       },
       {
         "arena": "models",
         "category": "gamedev",
-        "elo": 1245,
-        "win_rate": 44.5,
+        "elo": 1246,
+        "win_rate": 44.6,
         "rank": 32
       },
       {
@@ -201,7 +120,7 @@
       {
         "arena": "models",
         "category": "uicomponent",
-        "elo": 1268,
+        "elo": 1267,
         "win_rate": 47.9,
         "rank": 33
       },
@@ -209,7 +128,7 @@
         "arena": "models",
         "category": "website",
         "elo": 1342,
-        "win_rate": 51.8,
+        "win_rate": 51.7,
         "rank": 20
       }
     ],

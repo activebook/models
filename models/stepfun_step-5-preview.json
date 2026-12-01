@@ -5,7 +5,7 @@
   "name": "StepFun: Step 5 Preview",
   "created": 1791462849,
   "description": "Step 5 Preview is StepFun's flagship model for agentic work, built on a sparse Mixture-of-Experts architecture (27B active / 600B total parameters). It performs strongly in software engineering and professional...",
-  "context_length": 1000000,
+  "context_length": 262144,
   "architecture": {
     "modality": "text+image+video->text",
     "input_modalities": [
@@ -25,15 +25,14 @@
     "input_cache_read": "0.0000001"
   },
   "top_provider": {
-    "context_length": 1000000,
-    "max_completion_tokens": 64000,
+    "context_length": 262144,
+    "max_completion_tokens": 32768,
     "is_moderated": false
   },
   "per_request_limits": null,
   "supported_parameters": [
     "frequency_penalty",
     "include_reasoning",
-    "logprobs",
     "max_tokens",
     "min_p",
     "presence_penalty",
@@ -48,7 +47,6 @@
     "tool_choice",
     "tools",
     "top_k",
-    "top_logprobs",
     "top_p"
   ],
   "default_parameters": {
@@ -74,16 +72,16 @@
   "benchmarks": {
     "design_arena": [],
     "artificial_analysis": {
-      "intelligence_index": 28.5,
+      "intelligence_index": 40.4,
       "coding_index": null,
       "agentic_index": null,
-      "finance_and_accounting_index": 40.5,
-      "strategy_and_ops_index": 44.2,
-      "legal_index": 38.6,
-      "healthcare_and_medical_index": 39.9,
-      "engineering_index": 37,
-      "economics_index": 38.6,
-      "cyber_index": 47.7,
+      "finance_and_accounting_index": 51.8,
+      "strategy_and_ops_index": 53.2,
+      "legal_index": 46.9,
+      "healthcare_and_medical_index": 47,
+      "engineering_index": 47.8,
+      "economics_index": 48,
+      "cyber_index": 54.9,
       "openness_index": 33.3,
       "multilingual_index": null,
       "decision_index": null

@@ -46,7 +46,7 @@
   "default_parameters": {},
   "supported_voices": null,
   "knowledge_cutoff": null,
-  "expiration_date": null,
+  "expiration_date": "2026-12-03",
   "links": {
     "details": "/api/v1/models/upstage/solar-mini4-20260922/endpoints"
   },
@@ -63,14 +63,14 @@
         "category": "pdf",
         "elo": 1113,
         "win_rate": 41.5,
-        "rank": 42
+        "rank": 43
       },
       {
         "arena": "models",
         "category": "3d",
-        "elo": 1063,
-        "win_rate": 24.4,
-        "rank": 103
+        "elo": 1065,
+        "win_rate": 24.6,
+        "rank": 102
       },
       {
         "arena": "models",
@@ -82,22 +82,22 @@
       {
         "arena": "models",
         "category": "dataviz",
-        "elo": 1127,
+        "elo": 1124,
         "win_rate": 32.5,
-        "rank": 99
+        "rank": 102
       },
       {
         "arena": "models",
         "category": "gamedev",
-        "elo": 1067,
-        "win_rate": 26.4,
-        "rank": 108
+        "elo": 1066,
+        "win_rate": 26.3,
+        "rank": 110
       },
       {
         "arena": "models",
         "category": "uicomponent",
-        "elo": 1071,
-        "win_rate": 25.7,
+        "elo": 1074,
+        "win_rate": 25.9,
         "rank": 112
       },
       {

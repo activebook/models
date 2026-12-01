@@ -704,12 +704,24 @@
     "file": "models/google_gemini-4-neon:batch.json"
   },
   {
+    "name": "gemini-carbon-latest",
+    "file": "models/~google_gemini-carbon-latest.json"
+  },
+  {
     "name": "gemini-flash-latest",
     "file": "models/~google_gemini-flash-latest.json"
   },
   {
+    "name": "gemini-hydrogen-latest",
+    "file": "models/~google_gemini-hydrogen-latest.json"
+  },
+  {
     "name": "gemini-nano-banana-2.1",
     "file": "models/google_gemini-nano-banana-2.1.json"
+  },
+  {
+    "name": "gemini-neon-latest",
+    "file": "models/~google_gemini-neon-latest.json"
   },
   {
     "name": "gemini-omni-1.1-flash",
@@ -1692,6 +1704,10 @@
     "file": "models/~moonshotai_kimi-latest.json"
   },
   {
+    "name": "kimi-pro-latest",
+    "file": "models/~moonshotai_kimi-pro-latest.json"
+  },
+  {
     "name": "l3-euryale-70b",
     "file": "models/sao10k_l3-euryale-70b.json"
   },
@@ -1842,6 +1858,10 @@
   {
     "name": "ling-3.1-flash",
     "file": "models/inclusionai_ling-3.1-flash.json"
+  },
+  {
+    "name": "ling-3.2-air",
+    "file": "models/inclusionai_ling-3.2-air.json"
   },
   {
     "name": "ling-3.2-flash",
@@ -3024,6 +3044,10 @@
     "file": "models/stepfun_step-3.7-flash.json"
   },
   {
+    "name": "step-5",
+    "file": "models/stepfun_step-5.json"
+  },
+  {
     "name": "step-5-preview",
     "file": "models/stepfun_step-5-preview.json"
   },
@@ -3046,6 +3070,10 @@
   {
     "name": "tongyi-deepresearch-30b-a3b",
     "file": "models/alibaba_tongyi-deepresearch-30b-a3b.json"
+  },
+  {
+    "name": "toolcall:free",
+    "file": "models/scaledown_toolcall:free.json"
   },
   {
     "name": "trinity-large-preview",

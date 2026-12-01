@@ -69,66 +69,80 @@
     "design_arena": [
       {
         "arena": "agents",
+        "category": "codetovideo",
+        "elo": 1369,
+        "win_rate": 75.9,
+        "rank": 2
+      },
+      {
+        "arena": "agents",
         "category": "fullstack",
-        "elo": 1392,
-        "win_rate": 62.2,
-        "rank": 4
+        "elo": 1381,
+        "win_rate": 61.6,
+        "rank": 5
       },
       {
         "arena": "agents",
         "category": "pdf",
-        "elo": 1275,
-        "win_rate": 61,
-        "rank": 6
+        "elo": 1296,
+        "win_rate": 64,
+        "rank": 4
+      },
+      {
+        "arena": "agents",
+        "category": "spreadsheet",
+        "elo": 1249,
+        "win_rate": 67.7,
+        "rank": 12
       },
       {
         "arena": "agents",
         "category": "webapps",
         "elo": 1298,
-        "win_rate": 61.7,
+        "win_rate": 62,
         "rank": 4
       },
       {
         "arena": "models",
         "category": "3d",
-        "elo": 1485,
-        "win_rate": 75.4,
+        "elo": 1488,
+        "win_rate": 75.7,
         "rank": 2
       },
       {
         "arena": "models",
         "category": "codecategories",
-        "elo": 1429,
-        "win_rate": 62.9,
+        "elo": 1431,
+        "win_rate": 63.1,
         "rank": 5
       },
       {
         "arena": "models",
         "category": "dataviz",
-        "elo": 1319,
-        "win_rate": 62.3,
-        "rank": 13
+        "elo": 1311,
+        "win_rate": 61.1,
+        "rank": 14
       },
       {
         "arena": "models",
         "category": "gamedev",
-        "elo": 1397,
-        "win_rate": 65.3,
+        "elo": 1395,
+        "win_rate": 65.1,
         "rank": 5
       },
       {
         "arena": "models",
         "category": "uicomponent",
-        "elo": 1338,
-        "win_rate": 58.9,
-        "rank": 10
+        "elo": 1344,
+        "win_rate": 59.4,
+        "rank": 8
       },
       {
         "arena": "models",
         "category": "website",
         "elo": 1383,
-        "win_rate": 58.2,
-        "rank": 5
+        "win_rate": 58.3,
+        "rank": 6
       }
     ],
     "artificial_analysis": {

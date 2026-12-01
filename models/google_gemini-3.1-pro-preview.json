@@ -131,19 +131,19 @@
         "category": "blender3d",
         "elo": 1037,
         "win_rate": 39.8,
-        "rank": 18
+        "rank": 17
       },
       {
         "arena": "agents",
         "category": "codetovideo",
-        "elo": 1108,
-        "win_rate": 43.4,
-        "rank": 24
+        "elo": 1099,
+        "win_rate": 42,
+        "rank": 25
       },
       {
         "arena": "agents",
         "category": "fullstack",
-        "elo": 1115,
+        "elo": 1114,
         "win_rate": 40.4,
         "rank": 36
       },
@@ -157,23 +157,23 @@
       {
         "arena": "agents",
         "category": "htmlslides",
-        "elo": 1056,
+        "elo": 1054,
         "win_rate": 48.4,
         "rank": 18
       },
       {
         "arena": "agents",
         "category": "mobileapps",
-        "elo": 1084,
-        "win_rate": 42.1,
+        "elo": 1086,
+        "win_rate": 42,
         "rank": 46
       },
       {
         "arena": "agents",
         "category": "pdf",
-        "elo": 1111,
+        "elo": 1113,
         "win_rate": 39,
-        "rank": 43
+        "rank": 42
       },
       {
         "arena": "agents",
@@ -192,14 +192,14 @@
       {
         "arena": "agents",
         "category": "spreadsheet",
-        "elo": 953,
-        "win_rate": 32.8,
-        "rank": 33
+        "elo": 951,
+        "win_rate": 32.2,
+        "rank": 34
       },
       {
         "arena": "agents",
         "category": "webapps",
-        "elo": 1093,
+        "elo": 1092,
         "win_rate": 44,
         "rank": 38
       },
@@ -208,14 +208,14 @@
         "category": "3d",
         "elo": 1199,
         "win_rate": 58.6,
-        "rank": 48
+        "rank": 49
       },
       {
         "arena": "models",
         "category": "asciiart",
-        "elo": 1256,
+        "elo": 1247,
         "win_rate": 63.4,
-        "rank": 16
+        "rank": 18
       },
       {
         "arena": "models",
@@ -227,7 +227,7 @@
       {
         "arena": "models",
         "category": "dataviz",
-        "elo": 1231,
+        "elo": 1232,
         "win_rate": 61.8,
         "rank": 47
       },
@@ -248,7 +248,7 @@
       {
         "arena": "models",
         "category": "uicomponent",
-        "elo": 1263,
+        "elo": 1262,
         "win_rate": 69.4,
         "rank": 34
       },
