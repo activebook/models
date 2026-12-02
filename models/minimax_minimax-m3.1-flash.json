@@ -20,9 +20,9 @@
     "instruct_type": null
   },
   "pricing": {
-    "prompt": "0.00000015",
-    "completion": "0.0000006",
-    "input_cache_read": "0.000000015",
+    "prompt": "0.000000075",
+    "completion": "0.0000003",
+    "input_cache_read": "0.0000000075",
     "overrides": [
       {
         "utc_start": 1500,
@@ -84,17 +84,17 @@
   "benchmarks": {
     "design_arena": [],
     "artificial_analysis": {
-      "intelligence_index": 29.1,
+      "intelligence_index": 29,
       "coding_index": null,
       "agentic_index": null,
-      "finance_and_accounting_index": 39.1,
-      "strategy_and_ops_index": 50.8,
+      "finance_and_accounting_index": 39,
+      "strategy_and_ops_index": 51,
       "legal_index": 33,
-      "healthcare_and_medical_index": 36.8,
-      "engineering_index": 34.3,
-      "economics_index": 37.4,
+      "healthcare_and_medical_index": 37,
+      "engineering_index": 34,
+      "economics_index": 37,
       "cyber_index": null,
-      "openness_index": 27.8,
+      "openness_index": 28,
       "multilingual_index": null,
       "decision_index": null
     }

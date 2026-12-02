@@ -76,7 +76,7 @@
       {
         "arena": "agents",
         "category": "fullstack",
-        "elo": 1029,
+        "elo": 1030,
         "win_rate": 36.5,
         "rank": 48
       },
@@ -90,72 +90,72 @@
       {
         "arena": "agents",
         "category": "mobileapps",
-        "elo": 1047,
+        "elo": 1042,
         "win_rate": 41.4,
         "rank": 53
       },
       {
         "arena": "agents",
         "category": "webapps",
-        "elo": 999,
+        "elo": 998,
         "win_rate": 36.9,
         "rank": 49
       },
       {
         "arena": "models",
         "category": "3d",
-        "elo": 972,
-        "win_rate": 35.3,
-        "rank": 124
+        "elo": 938,
+        "win_rate": 31,
+        "rank": 127
       },
       {
         "arena": "models",
         "category": "asciiart",
-        "elo": 1120,
+        "elo": 1122,
         "win_rate": 49.8,
         "rank": 56
       },
       {
         "arena": "models",
         "category": "codecategories",
-        "elo": 1186,
-        "win_rate": 47.3,
+        "elo": 1185,
+        "win_rate": 47,
         "rank": 96
       },
       {
         "arena": "models",
         "category": "dataviz",
-        "elo": 1157,
-        "win_rate": 50.6,
+        "elo": 1158,
+        "win_rate": 50.8,
         "rank": 83
       },
       {
         "arena": "models",
         "category": "gamedev",
-        "elo": 1133,
+        "elo": 1131,
         "win_rate": 51.3,
-        "rank": 80
+        "rank": 82
       },
       {
         "arena": "models",
         "category": "svg",
-        "elo": 1169,
+        "elo": 1171,
         "win_rate": 54,
         "rank": 65
       },
       {
         "arena": "models",
         "category": "uicomponent",
-        "elo": 1120,
-        "win_rate": 47.3,
+        "elo": 1121,
+        "win_rate": 47.4,
         "rank": 98
       },
       {
         "arena": "models",
         "category": "website",
-        "elo": 1204,
-        "win_rate": 48.7,
-        "rank": 95
+        "elo": 1203,
+        "win_rate": 48.6,
+        "rank": 94
       }
     ]
   },

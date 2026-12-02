@@ -111,21 +111,21 @@
       {
         "arena": "agents",
         "category": "androidnative",
-        "elo": 1152,
+        "elo": 1151,
         "win_rate": 49.2,
         "rank": 29
       },
       {
         "arena": "agents",
         "category": "fullstack",
-        "elo": 1201,
+        "elo": 1202,
         "win_rate": 49.4,
         "rank": 31
       },
       {
         "arena": "agents",
         "category": "godotgamedev",
-        "elo": 1091,
+        "elo": 1093,
         "win_rate": 46.8,
         "rank": 28
       },
@@ -139,7 +139,7 @@
       {
         "arena": "agents",
         "category": "mobileapps",
-        "elo": 1148,
+        "elo": 1144,
         "win_rate": 47.6,
         "rank": 36
       },
@@ -181,49 +181,49 @@
       {
         "arena": "models",
         "category": "asciiart",
-        "elo": 1143,
+        "elo": 1145,
         "win_rate": 46.9,
         "rank": 45
       },
       {
         "arena": "models",
         "category": "codecategories",
-        "elo": 1314,
+        "elo": 1315,
         "win_rate": 55,
-        "rank": 38
+        "rank": 39
       },
       {
         "arena": "models",
         "category": "dataviz",
         "elo": 1242,
-        "win_rate": 52.1,
-        "rank": 42
+        "win_rate": 52,
+        "rank": 43
       },
       {
         "arena": "models",
         "category": "gamedev",
-        "elo": 1221,
+        "elo": 1220,
         "win_rate": 54.8,
         "rank": 46
       },
       {
         "arena": "models",
         "category": "svg",
-        "elo": 1221,
+        "elo": 1222,
         "win_rate": 51.2,
         "rank": 44
       },
       {
         "arena": "models",
         "category": "uicomponent",
-        "elo": 1249,
+        "elo": 1250,
         "win_rate": 55.8,
         "rank": 41
       },
       {
         "arena": "models",
         "category": "website",
-        "elo": 1312,
+        "elo": 1311,
         "win_rate": 54.6,
         "rank": 35
       }
@@ -239,7 +239,7 @@
       "engineering_index": null,
       "economics_index": null,
       "cyber_index": null,
-      "openness_index": 33.3,
+      "openness_index": 33,
       "multilingual_index": null,
       "decision_index": null
     }

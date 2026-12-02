@@ -20,7 +20,7 @@
   },
   "pricing": {
     "prompt": "0.000000051",
-    "completion": "0.000000567",
+    "completion": "0.00000048",
     "input_cache_read": "0.000000018"
   },
   "top_provider": {
@@ -78,8 +78,8 @@
       "healthcare_and_medical_index": null,
       "engineering_index": null,
       "economics_index": null,
-      "cyber_index": 40.8,
-      "openness_index": 44.4,
+      "cyber_index": 41,
+      "openness_index": 44,
       "multilingual_index": null,
       "decision_index": null
     }

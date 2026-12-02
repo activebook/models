@@ -2,8 +2,8 @@
   "id": "~z-ai/glm-latest",
   "canonical_slug": "~z-ai/glm-latest",
   "alias_target": {
-    "name": "Z.ai: GLM 5.3",
-    "slug": "z-ai/glm-5.3"
+    "name": "Z.ai: GLM 5.4",
+    "slug": "z-ai/glm-5.4"
   },
   "hugging_face_id": null,
   "name": "Z.ai: GLM Latest",
@@ -11,9 +11,11 @@
   "description": "This model always redirects to the latest GLM model from Z.ai.",
   "context_length": 1048576,
   "architecture": {
-    "modality": "text->text",
+    "modality": "text+image+video->text",
     "input_modalities": [
-      "text"
+      "text",
+      "image",
+      "video"
     ],
     "output_modalities": [
       "text"
@@ -22,9 +24,9 @@
     "instruct_type": null
   },
   "pricing": {
-    "prompt": "0.0000000698",
-    "completion": "0.00000132",
-    "input_cache_read": "0.0000000703"
+    "prompt": "0.0000012",
+    "completion": "0.000004",
+    "input_cache_read": "0.0000001"
   },
   "top_provider": {
     "context_length": 1048576,
@@ -39,7 +41,6 @@
     "logprobs",
     "max_tokens",
     "min_p",
-    "parallel_tool_calls",
     "presence_penalty",
     "reasoning",
     "reasoning_effort",

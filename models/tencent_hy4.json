@@ -70,21 +70,21 @@
       {
         "arena": "agents",
         "category": "pdf",
-        "elo": 1179,
-        "win_rate": 47.2,
-        "rank": 27
+        "elo": 1196,
+        "win_rate": 48.1,
+        "rank": 23
       },
       {
         "arena": "models",
         "category": "3d",
-        "elo": 1248,
-        "win_rate": 47.1,
+        "elo": 1249,
+        "win_rate": 47.2,
         "rank": 29
       },
       {
         "arena": "models",
         "category": "codecategories",
-        "elo": 1309,
+        "elo": 1311,
         "win_rate": 47.3,
         "rank": 42
       },
@@ -92,43 +92,43 @@
         "arena": "models",
         "category": "dataviz",
         "elo": 1227,
-        "win_rate": 45.9,
+        "win_rate": 46.4,
         "rank": 50
       },
       {
         "arena": "models",
         "category": "gamedev",
-        "elo": 1245,
-        "win_rate": 47,
-        "rank": 33
+        "elo": 1248,
+        "win_rate": 47.3,
+        "rank": 32
       },
       {
         "arena": "models",
         "category": "uicomponent",
-        "elo": 1197,
-        "win_rate": 39.2,
-        "rank": 64
+        "elo": 1205,
+        "win_rate": 39.8,
+        "rank": 62
       },
       {
         "arena": "models",
         "category": "website",
-        "elo": 1304,
+        "elo": 1303,
         "win_rate": 47.9,
         "rank": 44
       }
     ],
     "artificial_analysis": {
-      "intelligence_index": 34.6,
+      "intelligence_index": 35,
       "coding_index": null,
       "agentic_index": null,
       "finance_and_accounting_index": 38,
-      "strategy_and_ops_index": 48.7,
-      "legal_index": 35.4,
-      "healthcare_and_medical_index": 42.9,
-      "engineering_index": 41.1,
-      "economics_index": 38.3,
+      "strategy_and_ops_index": 49,
+      "legal_index": 35,
+      "healthcare_and_medical_index": 43,
+      "engineering_index": 41,
+      "economics_index": 38,
       "cyber_index": 58,
-      "openness_index": 33.3,
+      "openness_index": 33,
       "multilingual_index": null,
       "decision_index": null
     }

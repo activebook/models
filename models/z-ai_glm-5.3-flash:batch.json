@@ -70,16 +70,16 @@
       {
         "arena": "agents",
         "category": "pdf",
-        "elo": 1233,
-        "win_rate": 53.9,
-        "rank": 16
+        "elo": 1223,
+        "win_rate": 51.9,
+        "rank": 17
       },
       {
         "arena": "models",
         "category": "3d",
         "elo": 1280,
-        "win_rate": 55.1,
-        "rank": 22
+        "win_rate": 55,
+        "rank": 23
       },
       {
         "arena": "models",
@@ -91,58 +91,58 @@
       {
         "arena": "models",
         "category": "codecategories",
-        "elo": 1319,
-        "win_rate": 48.4,
+        "elo": 1321,
+        "win_rate": 48.3,
         "rank": 32
       },
       {
         "arena": "models",
         "category": "dataviz",
-        "elo": 1251,
-        "win_rate": 49.7,
+        "elo": 1252,
+        "win_rate": 49.8,
         "rank": 38
       },
       {
         "arena": "models",
         "category": "gamedev",
         "elo": 1253,
-        "win_rate": 46.8,
+        "win_rate": 46.7,
         "rank": 29
       },
       {
         "arena": "models",
         "category": "svg",
-        "elo": 1320,
+        "elo": 1322,
         "win_rate": 54.8,
         "rank": 17
       },
       {
         "arena": "models",
         "category": "uicomponent",
-        "elo": 1289,
-        "win_rate": 52.2,
+        "elo": 1290,
+        "win_rate": 52.1,
         "rank": 24
       },
       {
         "arena": "models",
         "category": "website",
-        "elo": 1306,
+        "elo": 1305,
         "win_rate": 47.3,
-        "rank": 42
+        "rank": 43
       }
     ],
     "artificial_analysis": {
-      "intelligence_index": 27.7,
+      "intelligence_index": 28,
       "coding_index": null,
       "agentic_index": null,
-      "finance_and_accounting_index": 38.8,
-      "strategy_and_ops_index": 44.5,
-      "legal_index": 34.8,
-      "healthcare_and_medical_index": 36.6,
-      "engineering_index": 34.4,
-      "economics_index": 35.3,
-      "cyber_index": 49.9,
-      "openness_index": 44.4,
+      "finance_and_accounting_index": 39,
+      "strategy_and_ops_index": 45,
+      "legal_index": 35,
+      "healthcare_and_medical_index": 37,
+      "engineering_index": 34,
+      "economics_index": 35,
+      "cyber_index": 50,
+      "openness_index": 44,
       "multilingual_index": null,
       "decision_index": null
     }

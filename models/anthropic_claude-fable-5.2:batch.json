@@ -60,71 +60,71 @@
       {
         "arena": "agents",
         "category": "androidnative",
-        "elo": 1360,
+        "elo": 1356,
         "win_rate": 69.9,
         "rank": 2
       },
       {
         "arena": "agents",
         "category": "codetovideo",
-        "elo": 1453,
-        "win_rate": 83,
+        "elo": 1455,
+        "win_rate": 83.2,
         "rank": 1
       },
       {
         "arena": "agents",
         "category": "fullstack",
-        "elo": 1472,
-        "win_rate": 72.8,
+        "elo": 1469,
+        "win_rate": 72.4,
         "rank": 1
       },
       {
         "arena": "agents",
         "category": "mobileapps",
-        "elo": 1320,
-        "win_rate": 65.6,
+        "elo": 1319,
+        "win_rate": 65.7,
         "rank": 2
       },
       {
         "arena": "agents",
         "category": "pdf",
-        "elo": 1316,
-        "win_rate": 66.2,
+        "elo": 1315,
+        "win_rate": 66,
         "rank": 2
       },
       {
         "arena": "agents",
         "category": "spreadsheet",
-        "elo": 1424,
+        "elo": 1423,
         "win_rate": 73.7,
         "rank": 1
       },
       {
         "arena": "agents",
         "category": "webapps",
-        "elo": 1334,
-        "win_rate": 64.8,
+        "elo": 1333,
+        "win_rate": 64.7,
         "rank": 1
       },
       {
         "arena": "models",
         "category": "3d",
-        "elo": 1507,
-        "win_rate": 75,
+        "elo": 1500,
+        "win_rate": 74.3,
         "rank": 1
       },
       {
         "arena": "models",
         "category": "codecategories",
-        "elo": 1460,
+        "elo": 1462,
         "win_rate": 66.2,
         "rank": 1
       },
       {
         "arena": "models",
         "category": "gamedev",
-        "elo": 1531,
-        "win_rate": 78.7,
+        "elo": 1540,
+        "win_rate": 79.4,
         "rank": 1
       },
       {
@@ -138,20 +138,20 @@
         "arena": "models",
         "category": "website",
         "elo": 1406,
-        "win_rate": 61,
+        "win_rate": 61.1,
         "rank": 3
       }
     ],
     "artificial_analysis": {
-      "intelligence_index": 64.8,
+      "intelligence_index": 65,
       "coding_index": null,
       "agentic_index": null,
-      "finance_and_accounting_index": 64.7,
-      "strategy_and_ops_index": 67.4,
-      "legal_index": 63.3,
-      "healthcare_and_medical_index": 65.4,
-      "engineering_index": 72.8,
-      "economics_index": 66.5,
+      "finance_and_accounting_index": 65,
+      "strategy_and_ops_index": 67,
+      "legal_index": 63,
+      "healthcare_and_medical_index": 65,
+      "engineering_index": 73,
+      "economics_index": 67,
       "cyber_index": null,
       "openness_index": null,
       "multilingual_index": null,

@@ -68,17 +68,17 @@
   "benchmarks": {
     "design_arena": [],
     "artificial_analysis": {
-      "intelligence_index": 4.6,
+      "intelligence_index": 5,
       "coding_index": null,
       "agentic_index": null,
-      "finance_and_accounting_index": 11.1,
-      "strategy_and_ops_index": 9.4,
-      "legal_index": 9.7,
-      "healthcare_and_medical_index": 10.7,
-      "engineering_index": 12.2,
-      "economics_index": 11.6,
+      "finance_and_accounting_index": 11,
+      "strategy_and_ops_index": 9,
+      "legal_index": 10,
+      "healthcare_and_medical_index": 11,
+      "engineering_index": 12,
+      "economics_index": 12,
       "cyber_index": null,
-      "openness_index": 33.3,
+      "openness_index": 33,
       "multilingual_index": null,
       "decision_index": null
     }

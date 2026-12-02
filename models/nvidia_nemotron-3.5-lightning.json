@@ -18,13 +18,13 @@
     "instruct_type": null
   },
   "pricing": {
-    "prompt": "0.00000007",
-    "completion": "0.0000002",
-    "input_cache_read": "0.00000004"
+    "prompt": "0.00000005",
+    "completion": "0.00000016",
+    "input_cache_read": "0.00000001"
   },
   "top_provider": {
-    "context_length": 262144,
-    "max_completion_tokens": 235929,
+    "context_length": 1048576,
+    "max_completion_tokens": 943718,
     "is_moderated": false
   },
   "per_request_limits": null,
@@ -65,17 +65,17 @@
   "benchmarks": {
     "design_arena": [],
     "artificial_analysis": {
-      "intelligence_index": 5.5,
+      "intelligence_index": 6,
       "coding_index": null,
       "agentic_index": null,
-      "finance_and_accounting_index": 14.9,
-      "strategy_and_ops_index": 7.1,
-      "legal_index": 14.2,
+      "finance_and_accounting_index": 15,
+      "strategy_and_ops_index": 7,
+      "legal_index": 14,
       "healthcare_and_medical_index": 9,
-      "engineering_index": 15.5,
-      "economics_index": 14.8,
+      "engineering_index": 15,
+      "economics_index": 15,
       "cyber_index": null,
-      "openness_index": 83.3,
+      "openness_index": 83,
       "multilingual_index": null,
       "decision_index": null
     }

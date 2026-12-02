@@ -69,7 +69,7 @@
       {
         "arena": "agents",
         "category": "androidnative",
-        "elo": 1137,
+        "elo": 1136,
         "win_rate": 55,
         "rank": 31
       },
@@ -85,7 +85,7 @@
         "category": "godotgamedev",
         "elo": 1144,
         "win_rate": 46.7,
-        "rank": 18
+        "rank": 19
       },
       {
         "arena": "agents",
@@ -97,49 +97,49 @@
       {
         "arena": "agents",
         "category": "mobileapps",
-        "elo": 1129,
+        "elo": 1124,
         "win_rate": 51.7,
-        "rank": 41
+        "rank": 42
       },
       {
         "arena": "models",
         "category": "3d",
-        "elo": 1193,
-        "win_rate": 56.3,
+        "elo": 1195,
+        "win_rate": 56.6,
         "rank": 51
       },
       {
         "arena": "models",
         "category": "asciiart",
-        "elo": 1124,
+        "elo": 1126,
         "win_rate": 47.5,
         "rank": 54
       },
       {
         "arena": "models",
         "category": "codecategories",
-        "elo": 1287,
+        "elo": 1289,
         "win_rate": 55.5,
         "rank": 49
       },
       {
         "arena": "models",
         "category": "dataviz",
-        "elo": 1221,
+        "elo": 1222,
         "win_rate": 53,
         "rank": 54
       },
       {
         "arena": "models",
         "category": "gamedev",
-        "elo": 1206,
-        "win_rate": 57.4,
+        "elo": 1207,
+        "win_rate": 57.7,
         "rank": 49
       },
       {
         "arena": "models",
         "category": "svg",
-        "elo": 1208,
+        "elo": 1210,
         "win_rate": 54.4,
         "rank": 48
       },
@@ -153,7 +153,7 @@
       {
         "arena": "models",
         "category": "website",
-        "elo": 1288,
+        "elo": 1287,
         "win_rate": 54.9,
         "rank": 53
       }
@@ -170,7 +170,7 @@
       "economics_index": null,
       "cyber_index": null,
       "openness_index": 50,
-      "multilingual_index": 0.819,
+      "multilingual_index": 0.82,
       "decision_index": null
     }
   },

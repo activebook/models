@@ -72,14 +72,14 @@
       {
         "arena": "models",
         "category": "3d",
-        "elo": 1037,
-        "win_rate": 41.1,
-        "rank": 114
+        "elo": 1036,
+        "win_rate": 41,
+        "rank": 113
       },
       {
         "arena": "models",
         "category": "asciiart",
-        "elo": 1107,
+        "elo": 1109,
         "win_rate": 47.5,
         "rank": 58
       },
@@ -93,52 +93,52 @@
       {
         "arena": "models",
         "category": "dataviz",
-        "elo": 1117,
-        "win_rate": 45.6,
-        "rank": 106
+        "elo": 1119,
+        "win_rate": 45.8,
+        "rank": 104
       },
       {
         "arena": "models",
         "category": "gamedev",
-        "elo": 1068,
-        "win_rate": 44.7,
+        "elo": 1065,
+        "win_rate": 44.5,
         "rank": 106
       },
       {
         "arena": "models",
         "category": "svg",
-        "elo": 1065,
-        "win_rate": 39,
+        "elo": 1067,
+        "win_rate": 39.1,
         "rank": 89
       },
       {
         "arena": "models",
         "category": "uicomponent",
-        "elo": 1082,
+        "elo": 1083,
         "win_rate": 42.7,
-        "rank": 108
+        "rank": 107
       },
       {
         "arena": "models",
         "category": "website",
-        "elo": 1163,
-        "win_rate": 45.1,
+        "elo": 1162,
+        "win_rate": 45.2,
         "rank": 108
       }
     ],
     "artificial_analysis": {
-      "intelligence_index": 7.4,
+      "intelligence_index": 7,
       "coding_index": null,
       "agentic_index": null,
-      "finance_and_accounting_index": 19.4,
-      "strategy_and_ops_index": 11.2,
+      "finance_and_accounting_index": 19,
+      "strategy_and_ops_index": 11,
       "legal_index": 18,
-      "healthcare_and_medical_index": 12.1,
+      "healthcare_and_medical_index": 12,
       "engineering_index": 17,
-      "economics_index": 19.1,
+      "economics_index": 19,
       "cyber_index": null,
-      "openness_index": 11.1,
-      "multilingual_index": 0.834,
+      "openness_index": 11,
+      "multilingual_index": 0.83,
       "decision_index": null
     }
   },

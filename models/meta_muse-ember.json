@@ -24,14 +24,13 @@
   "pricing": {
     "prompt": "0.0000001",
     "completion": "0.0000005",
-    "web_search": "0.0025",
-    "input_cache_read": "0.000000004",
-    "input_cache_write": "0.000000125"
+    "web_search": "0.01",
+    "input_cache_read": "0.000000004"
   },
   "top_provider": {
     "context_length": 1048576,
-    "max_completion_tokens": 943718,
-    "is_moderated": true
+    "max_completion_tokens": 524288,
+    "is_moderated": false
   },
   "per_request_limits": null,
   "supported_parameters": [
@@ -67,14 +66,14 @@
       {
         "arena": "models",
         "category": "3d",
-        "elo": 1355,
+        "elo": 1356,
         "win_rate": 61.5,
         "rank": 12
       },
       {
         "arena": "models",
         "category": "codecategories",
-        "elo": 1399,
+        "elo": 1400,
         "win_rate": 60.6,
         "rank": 11
       },
@@ -88,9 +87,9 @@
       {
         "arena": "models",
         "category": "gamedev",
-        "elo": 1313,
+        "elo": 1312,
         "win_rate": 59.1,
-        "rank": 15
+        "rank": 16
       },
       {
         "arena": "models",
@@ -102,20 +101,20 @@
       {
         "arena": "models",
         "category": "website",
-        "elo": 1379,
+        "elo": 1378,
         "win_rate": 59.5,
-        "rank": 7
+        "rank": 8
       }
     ],
     "artificial_analysis": {
-      "intelligence_index": 36.1,
+      "intelligence_index": 36,
       "coding_index": null,
       "agentic_index": null,
-      "finance_and_accounting_index": 44.6,
-      "strategy_and_ops_index": 48.7,
-      "legal_index": 38.5,
-      "healthcare_and_medical_index": 41.3,
-      "engineering_index": 41.8,
+      "finance_and_accounting_index": 45,
+      "strategy_and_ops_index": 49,
+      "legal_index": 38,
+      "healthcare_and_medical_index": 41,
+      "engineering_index": 42,
       "economics_index": 41,
       "cyber_index": null,
       "openness_index": null,

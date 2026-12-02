@@ -64,7 +64,7 @@
         "arena": "models",
         "category": "codecategories",
         "elo": 1184,
-        "win_rate": 61.2,
+        "win_rate": 61.3,
         "rank": 98
       },
       {
@@ -72,26 +72,26 @@
         "category": "dataviz",
         "elo": 1084,
         "win_rate": 54.9,
-        "rank": 115
+        "rank": 116
       },
       {
         "arena": "models",
         "category": "gamedev",
         "elo": 1070,
-        "win_rate": 58.7,
+        "win_rate": 59.3,
         "rank": 104
       },
       {
         "arena": "models",
         "category": "uicomponent",
-        "elo": 1095,
-        "win_rate": 61.4,
+        "elo": 1092,
+        "win_rate": 61,
         "rank": 103
       },
       {
         "arena": "models",
         "category": "website",
-        "elo": 1199,
+        "elo": 1198,
         "win_rate": 61.7,
         "rank": 98
       }
@@ -107,7 +107,7 @@
       "engineering_index": null,
       "economics_index": null,
       "cyber_index": null,
-      "openness_index": 44.4,
+      "openness_index": 44,
       "multilingual_index": null,
       "decision_index": null
     }

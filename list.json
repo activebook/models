@@ -468,6 +468,10 @@
     "file": "models/fireworks_ember-1.json"
   },
   {
+    "name": "ergo-1.0",
+    "file": "models/amazon_ergo-1.0.json"
+  },
+  {
     "name": "ernie-4.5-21b-a3b",
     "file": "models/baidu_ernie-4.5-21b-a3b.json"
   },
@@ -890,6 +894,10 @@
   {
     "name": "glm-5.3:batch",
     "file": "models/z-ai_glm-5.3:batch.json"
+  },
+  {
+    "name": "glm-5.4",
+    "file": "models/z-ai_glm-5.4.json"
   },
   {
     "name": "glm-5v-turbo",

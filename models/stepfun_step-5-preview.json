@@ -39,7 +39,6 @@
     "reasoning",
     "reasoning_effort",
     "repetition_penalty",
-    "response_format",
     "seed",
     "stop",
     "structured_outputs",
@@ -72,17 +71,17 @@
   "benchmarks": {
     "design_arena": [],
     "artificial_analysis": {
-      "intelligence_index": 40.4,
+      "intelligence_index": 40,
       "coding_index": null,
       "agentic_index": null,
-      "finance_and_accounting_index": 51.8,
-      "strategy_and_ops_index": 53.2,
-      "legal_index": 46.9,
+      "finance_and_accounting_index": 52,
+      "strategy_and_ops_index": 53,
+      "legal_index": 47,
       "healthcare_and_medical_index": 47,
-      "engineering_index": 47.8,
+      "engineering_index": 48,
       "economics_index": 48,
-      "cyber_index": 54.9,
-      "openness_index": 33.3,
+      "cyber_index": 55,
+      "openness_index": 33,
       "multilingual_index": null,
       "decision_index": null
     }

@@ -97,7 +97,7 @@
       {
         "arena": "agents",
         "category": "mobileapps",
-        "elo": 1086,
+        "elo": 1081,
         "win_rate": 46.8,
         "rank": 47
       },
@@ -111,15 +111,15 @@
       {
         "arena": "models",
         "category": "3d",
-        "elo": 1043,
-        "win_rate": 41.5,
-        "rank": 111
+        "elo": 1028,
+        "win_rate": 39.7,
+        "rank": 117
       },
       {
         "arena": "models",
         "category": "codecategories",
-        "elo": 1211,
-        "win_rate": 49.6,
+        "elo": 1210,
+        "win_rate": 49.4,
         "rank": 84
       },
       {
@@ -127,13 +127,13 @@
         "category": "dataviz",
         "elo": 1202,
         "win_rate": 56.1,
-        "rank": 63
+        "rank": 64
       },
       {
         "arena": "models",
         "category": "gamedev",
         "elo": 1166,
-        "win_rate": 56,
+        "win_rate": 56.2,
         "rank": 67
       },
       {
@@ -141,21 +141,21 @@
         "category": "uicomponent",
         "elo": 1173,
         "win_rate": 51.3,
-        "rank": 75
+        "rank": 74
       },
       {
         "arena": "models",
         "category": "asciiart",
-        "elo": 1129,
+        "elo": 1131,
         "win_rate": 50.5,
         "rank": 49
       },
       {
         "arena": "models",
         "category": "svg",
-        "elo": 1179,
-        "win_rate": 53.7,
-        "rank": 60
+        "elo": 1180,
+        "win_rate": 53.8,
+        "rank": 62
       }
     ],
     "artificial_analysis": {
@@ -170,7 +170,7 @@
       "economics_index": null,
       "cyber_index": null,
       "openness_index": null,
-      "multilingual_index": 0.898,
+      "multilingual_index": 0.9,
       "decision_index": null
     }
   },

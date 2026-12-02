@@ -82,14 +82,14 @@
         "arena": "models",
         "category": "3d",
         "elo": 1304,
-        "win_rate": 57.4,
+        "win_rate": 57.3,
         "rank": 20
       },
       {
         "arena": "models",
         "category": "codecategories",
-        "elo": 1367,
-        "win_rate": 53.5,
+        "elo": 1369,
+        "win_rate": 53.4,
         "rank": 16
       },
       {
@@ -97,7 +97,7 @@
         "category": "dataviz",
         "elo": 1333,
         "win_rate": 59,
-        "rank": 9
+        "rank": 8
       },
       {
         "arena": "models",
@@ -109,16 +109,16 @@
       {
         "arena": "models",
         "category": "svg",
-        "elo": 1332,
+        "elo": 1333,
         "win_rate": 53.2,
         "rank": 14
       },
       {
         "arena": "models",
         "category": "uicomponent",
-        "elo": 1327,
-        "win_rate": 58.1,
-        "rank": 13
+        "elo": 1328,
+        "win_rate": 58.2,
+        "rank": 12
       },
       {
         "arena": "models",
@@ -129,17 +129,17 @@
       }
     ],
     "artificial_analysis": {
-      "intelligence_index": 29.9,
+      "intelligence_index": 30,
       "coding_index": null,
       "agentic_index": null,
-      "finance_and_accounting_index": 38.9,
-      "strategy_and_ops_index": 46.9,
+      "finance_and_accounting_index": 39,
+      "strategy_and_ops_index": 47,
       "legal_index": 35,
-      "healthcare_and_medical_index": 35.8,
-      "engineering_index": 34.3,
-      "economics_index": 36.1,
-      "cyber_index": 56.1,
-      "openness_index": 52.8,
+      "healthcare_and_medical_index": 36,
+      "engineering_index": 34,
+      "economics_index": 36,
+      "cyber_index": 56,
+      "openness_index": 53,
       "multilingual_index": null,
       "decision_index": null
     }

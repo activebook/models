@@ -5,7 +5,7 @@
   "name": "Z.ai: GLM 4.7",
   "created": 1766378014,
   "description": "GLM-4.7 is Z.ai\u2019s latest flagship model, featuring upgrades in two key areas: enhanced programming capabilities and more stable multi-step reasoning/execution. It demonstrates significant improvements in executing complex agent tasks while...",
-  "context_length": 204800,
+  "context_length": 202752,
   "architecture": {
     "modality": "text->text",
     "input_modalities": [
@@ -73,14 +73,14 @@
       {
         "arena": "agents",
         "category": "androidnative",
-        "elo": 1100,
+        "elo": 1099,
         "win_rate": 55.9,
         "rank": 35
       },
       {
         "arena": "agents",
         "category": "fullstack",
-        "elo": 1095,
+        "elo": 1096,
         "win_rate": 45.1,
         "rank": 40
       },
@@ -94,58 +94,58 @@
       {
         "arena": "agents",
         "category": "mobileapps",
-        "elo": 1098,
+        "elo": 1093,
         "win_rate": 48.9,
         "rank": 44
       },
       {
         "arena": "models",
         "category": "3d",
-        "elo": 1155,
-        "win_rate": 54.3,
+        "elo": 1156,
+        "win_rate": 54.6,
         "rank": 66
       },
       {
         "arena": "models",
         "category": "asciiart",
-        "elo": 1143,
+        "elo": 1145,
         "win_rate": 48.1,
         "rank": 43
       },
       {
         "arena": "models",
         "category": "codecategories",
-        "elo": 1258,
+        "elo": 1259,
         "win_rate": 54.8,
         "rank": 64
       },
       {
         "arena": "models",
         "category": "dataviz",
-        "elo": 1188,
-        "win_rate": 51.2,
+        "elo": 1189,
+        "win_rate": 51.1,
         "rank": 70
       },
       {
         "arena": "models",
         "category": "gamedev",
-        "elo": 1160,
-        "win_rate": 55.2,
+        "elo": 1159,
+        "win_rate": 55.3,
         "rank": 69
       },
       {
         "arena": "models",
         "category": "svg",
-        "elo": 1183,
-        "win_rate": 54.3,
+        "elo": 1184,
+        "win_rate": 54.2,
         "rank": 59
       },
       {
         "arena": "models",
         "category": "uicomponent",
         "elo": 1182,
-        "win_rate": 51,
-        "rank": 71
+        "win_rate": 51.1,
+        "rank": 70
       },
       {
         "arena": "models",
@@ -166,8 +166,8 @@
       "engineering_index": null,
       "economics_index": null,
       "cyber_index": null,
-      "openness_index": 44.4,
-      "multilingual_index": 0.799,
+      "openness_index": 44,
+      "multilingual_index": 0.8,
       "decision_index": null
     }
   },
