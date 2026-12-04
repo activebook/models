@@ -2,6 +2,7 @@
   "id": "meta/muse-spark-1.3",
   "canonical_slug": "meta/muse-spark-1.3-20260902",
   "hugging_face_id": null,
+  "is_open_weight": false,
   "name": "Meta: Muse Spark 1.3",
   "created": 1788378359,
   "description": "Muse Spark 1.3 is a multimodal reasoning model from Meta for long-running agentic, multi-agent, and coding workflows. It is designed to keep track of information across extended tasks, work through...",
@@ -23,7 +24,6 @@
   "pricing": {
     "prompt": "0.00000125",
     "completion": "0.00000425",
-    "web_search": "0.01",
     "input_cache_read": "0.00000015"
   },
   "top_provider": {
@@ -65,9 +65,9 @@
       {
         "arena": "agents",
         "category": "androidnative",
-        "elo": 1278,
-        "win_rate": 61.6,
-        "rank": 4
+        "elo": 1266,
+        "win_rate": 62.1,
+        "rank": 5
       },
       {
         "arena": "agents",
@@ -79,30 +79,30 @@
       {
         "arena": "agents",
         "category": "codetovideo",
-        "elo": 1193,
-        "win_rate": 53.3,
+        "elo": 1192,
+        "win_rate": 52.6,
         "rank": 13
       },
       {
         "arena": "agents",
         "category": "fullstack",
         "elo": 1359,
-        "win_rate": 60.8,
+        "win_rate": 60.7,
         "rank": 8
       },
       {
         "arena": "agents",
         "category": "mobileapps",
-        "elo": 1207,
-        "win_rate": 49.7,
+        "elo": 1211,
+        "win_rate": 50,
         "rank": 19
       },
       {
         "arena": "agents",
         "category": "pdf",
-        "elo": 1212,
-        "win_rate": 53.4,
-        "rank": 19
+        "elo": 1215,
+        "win_rate": 53.5,
+        "rank": 18
       },
       {
         "arena": "agents",
@@ -114,77 +114,77 @@
       {
         "arena": "agents",
         "category": "spreadsheet",
-        "elo": 1130,
+        "elo": 1137,
         "win_rate": 28.9,
         "rank": 19
       },
       {
         "arena": "agents",
         "category": "webapps",
-        "elo": 1273,
+        "elo": 1269,
         "win_rate": 55.5,
-        "rank": 8
+        "rank": 9
       },
       {
         "arena": "models",
         "category": "3d",
-        "elo": 1365,
-        "win_rate": 63,
+        "elo": 1363,
+        "win_rate": 62.9,
         "rank": 11
       },
       {
         "arena": "models",
         "category": "asciiart",
-        "elo": 1329,
+        "elo": 1328,
         "win_rate": 62.3,
-        "rank": 6
+        "rank": 8
       },
       {
         "arena": "models",
         "category": "codecategories",
-        "elo": 1406,
+        "elo": 1405,
         "win_rate": 57.9,
         "rank": 9
       },
       {
         "arena": "models",
         "category": "dataviz",
-        "elo": 1340,
+        "elo": 1339,
         "win_rate": 58.6,
-        "rank": 6
+        "rank": 7
       },
       {
         "arena": "models",
         "category": "gamedev",
-        "elo": 1328,
-        "win_rate": 56.1,
+        "elo": 1324,
+        "win_rate": 56,
         "rank": 13
       },
       {
         "arena": "models",
         "category": "svg",
-        "elo": 1362,
+        "elo": 1360,
         "win_rate": 55.1,
         "rank": 6
       },
       {
         "arena": "models",
         "category": "uicomponent",
-        "elo": 1342,
-        "win_rate": 58.3,
+        "elo": 1341,
+        "win_rate": 58.2,
         "rank": 9
       },
       {
         "arena": "models",
         "category": "website",
-        "elo": 1408,
+        "elo": 1407,
         "win_rate": 59.3,
-        "rank": 2
+        "rank": 3
       },
       {
         "arena": "agents",
         "category": "godotgamedev",
-        "elo": 1211,
+        "elo": 1214,
         "win_rate": 45.9,
         "rank": 9
       }

@@ -2,6 +2,7 @@
   "id": "openai/gpt-6.1-sol",
   "canonical_slug": "openai/gpt-6.1-sol-20260929",
   "hugging_face_id": null,
+  "is_open_weight": false,
   "name": "OpenAI: GPT-6.1 Sol",
   "created": 1790702882,
   "description": "GPT-6.1 Sol is an upgrade to GPT-6 Sol from OpenAI, positioned below the flagship GPT-6 Astra in the GPT-6 series. It is suited for agentic coding, computer use, document-heavy professional...",
@@ -72,98 +73,98 @@
       {
         "arena": "agents",
         "category": "androidnative",
-        "elo": 1189,
+        "elo": 1179,
         "win_rate": 48.4,
-        "rank": 16
+        "rank": 15
       },
       {
         "arena": "agents",
         "category": "blender3d",
-        "elo": 1243,
-        "win_rate": 60.2,
+        "elo": 1244,
+        "win_rate": 60,
         "rank": 2
       },
       {
         "arena": "agents",
         "category": "codetovideo",
         "elo": 1170,
-        "win_rate": 52.8,
+        "win_rate": 52.4,
         "rank": 16
       },
       {
         "arena": "agents",
         "category": "fullstack",
-        "elo": 1308,
-        "win_rate": 48.4,
-        "rank": 13
+        "elo": 1306,
+        "win_rate": 47.9,
+        "rank": 14
       },
       {
         "arena": "agents",
         "category": "mobileapps",
-        "elo": 1216,
-        "win_rate": 52.1,
+        "elo": 1215,
+        "win_rate": 51.7,
         "rank": 18
       },
       {
         "arena": "agents",
         "category": "pdf",
-        "elo": 1148,
-        "win_rate": 44.4,
-        "rank": 34
+        "elo": 1157,
+        "win_rate": 45.6,
+        "rank": 33
       },
       {
         "arena": "agents",
         "category": "spreadsheet",
-        "elo": 1213,
-        "win_rate": 42,
+        "elo": 1218,
+        "win_rate": 41.9,
         "rank": 15
       },
       {
         "arena": "agents",
         "category": "webapps",
-        "elo": 1267,
+        "elo": 1264,
         "win_rate": 56.3,
         "rank": 12
       },
       {
         "arena": "models",
         "category": "3d",
-        "elo": 1423,
+        "elo": 1421,
         "win_rate": 60.5,
         "rank": 5
       },
       {
         "arena": "models",
         "category": "asciiart",
-        "elo": 1326,
-        "win_rate": 61.8,
-        "rank": 7
+        "elo": 1335,
+        "win_rate": 63.2,
+        "rank": 6
       },
       {
         "arena": "models",
         "category": "codecategories",
-        "elo": 1415,
-        "win_rate": 56.8,
+        "elo": 1414,
+        "win_rate": 56.7,
         "rank": 7
       },
       {
         "arena": "models",
         "category": "dataviz",
-        "elo": 1271,
-        "win_rate": 51.7,
+        "elo": 1274,
+        "win_rate": 52.3,
         "rank": 27
       },
       {
         "arena": "models",
         "category": "gamedev",
-        "elo": 1388,
+        "elo": 1386,
         "win_rate": 58.6,
         "rank": 7
       },
       {
         "arena": "models",
         "category": "svg",
-        "elo": 1406,
+        "elo": 1405,
         "win_rate": 61.7,
         "rank": 2
       },
@@ -171,14 +172,14 @@
         "arena": "models",
         "category": "uicomponent",
         "elo": 1348,
-        "win_rate": 58,
+        "win_rate": 58.1,
         "rank": 8
       },
       {
         "arena": "models",
         "category": "website",
         "elo": 1364,
-        "win_rate": 54.2,
+        "win_rate": 54,
         "rank": 12
       }
     ],

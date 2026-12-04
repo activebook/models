@@ -2,6 +2,7 @@
   "id": "mistralai/codestral-2508",
   "canonical_slug": "mistralai/codestral-2508",
   "hugging_face_id": "",
+  "is_open_weight": false,
   "name": "Mistral: Codestral 2508",
   "created": 1754079630,
   "description": "Mistral's cutting-edge language model for coding released end of July 2025. Codestral specializes in low-latency, high-frequency tasks such as fill-in-the-middle (FIM), code correction and test generation.\n\n[Blog Post](https://mistral.ai/news/codestral-25-08)",
@@ -63,42 +64,42 @@
       {
         "arena": "models",
         "category": "codecategories",
-        "elo": 1048,
+        "elo": 1047,
         "win_rate": 38.5,
-        "rank": 133
+        "rank": 134
       },
       {
         "arena": "models",
         "category": "dataviz",
-        "elo": 1012,
+        "elo": 1011,
         "win_rate": 41.1,
-        "rank": 125
+        "rank": 126
       },
       {
         "arena": "models",
         "category": "gamedev",
-        "elo": 936,
+        "elo": 933,
         "win_rate": 36.4,
-        "rank": 137
+        "rank": 138
       },
       {
         "arena": "models",
         "category": "uicomponent",
-        "elo": 998,
+        "elo": 997,
         "win_rate": 46.4,
         "rank": 127
       },
       {
         "arena": "models",
         "category": "website",
-        "elo": 1053,
+        "elo": 1052,
         "win_rate": 37.8,
         "rank": 137
       },
       {
         "arena": "models",
         "category": "3d",
-        "elo": 979,
+        "elo": 978,
         "win_rate": 45.6,
         "rank": 123
       }

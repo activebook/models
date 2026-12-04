@@ -2,6 +2,7 @@
   "id": "qwen/qwen-plus",
   "canonical_slug": "qwen/qwen-plus-2025-01-25",
   "hugging_face_id": "",
+  "is_open_weight": false,
   "name": "Qwen: Qwen-Plus",
   "created": 1738409840,
   "description": "Qwen-Plus, based on the Qwen2.5 foundation model, is a 131K context model with a balanced performance, speed, and cost combination.",

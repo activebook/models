@@ -2,6 +2,7 @@
   "id": "qwen/qwen3.8-2.4t-a95b",
   "canonical_slug": "qwen/qwen3.8-2.4t-a95b-20260812",
   "hugging_face_id": "Qwen/Qwen3.8-2.4T-A95B",
+  "is_open_weight": true,
   "name": "Qwen: Qwen3.8 2.4T A95B",
   "created": 1786551702,
   "description": "Qwen3.8 2.4T A95B is an open-weight sparse mixture-of-experts model from Qwen and the open-weight variant of [Qwen3.8 Max](/qwen/qwen3.8-max), with 95 billion active parameters out of 2.4 trillion total. It is...",

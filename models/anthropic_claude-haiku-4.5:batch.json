@@ -2,6 +2,7 @@
   "id": "anthropic/claude-haiku-4.5:batch",
   "canonical_slug": "anthropic/claude-4.5-haiku-20251001",
   "hugging_face_id": "",
+  "is_open_weight": false,
   "name": "Anthropic: Claude Haiku 4.5 (batch)",
   "created": 1760547638,
   "description": "Claude Haiku 4.5 is Anthropic\u2019s fastest and most efficient model, delivering near-frontier intelligence at a fraction of the cost and latency of larger Claude models. Matching Claude Sonnet 4\u2019s performance...",
@@ -68,49 +69,49 @@
       {
         "arena": "models",
         "category": "3d",
-        "elo": 1036,
+        "elo": 1034,
         "win_rate": 41,
         "rank": 113
       },
       {
         "arena": "models",
         "category": "asciiart",
-        "elo": 1109,
+        "elo": 1108,
         "win_rate": 47.5,
-        "rank": 58
+        "rank": 59
       },
       {
         "arena": "models",
         "category": "codecategories",
-        "elo": 1156,
+        "elo": 1155,
         "win_rate": 44.9,
-        "rank": 107
+        "rank": 108
       },
       {
         "arena": "models",
         "category": "dataviz",
-        "elo": 1119,
+        "elo": 1118,
         "win_rate": 45.8,
         "rank": 104
       },
       {
         "arena": "models",
         "category": "gamedev",
-        "elo": 1065,
+        "elo": 1062,
         "win_rate": 44.5,
         "rank": 106
       },
       {
         "arena": "models",
         "category": "svg",
-        "elo": 1067,
+        "elo": 1066,
         "win_rate": 39.1,
-        "rank": 89
+        "rank": 90
       },
       {
         "arena": "models",
         "category": "uicomponent",
-        "elo": 1083,
+        "elo": 1082,
         "win_rate": 42.7,
         "rank": 107
       },
@@ -134,7 +135,7 @@
       "economics_index": 19,
       "cyber_index": null,
       "openness_index": 11,
-      "multilingual_index": 0.83,
+      "multilingual_index": 83,
       "decision_index": null
     }
   },

@@ -2,6 +2,7 @@
   "id": "openai/gpt-oss-120b",
   "canonical_slug": "openai/gpt-oss-120b",
   "hugging_face_id": "openai/gpt-oss-120b",
+  "is_open_weight": true,
   "name": "OpenAI: gpt-oss-120b",
   "created": 1754414231,
   "description": "gpt-oss-120b is an open-weight, 117B-parameter Mixture-of-Experts (MoE) language model from OpenAI designed for high-reasoning, agentic, and general-purpose production use cases. It activates 5.1B parameters per forward pass and is optimized...",
@@ -73,42 +74,42 @@
       {
         "arena": "models",
         "category": "3d",
-        "elo": 841,
+        "elo": 840,
         "win_rate": 27.5,
         "rank": 135
       },
       {
         "arena": "models",
         "category": "codecategories",
-        "elo": 1003,
+        "elo": 1002,
         "win_rate": 33.3,
         "rank": 141
       },
       {
         "arena": "models",
         "category": "dataviz",
-        "elo": 984,
+        "elo": 983,
         "win_rate": 44,
-        "rank": 130
+        "rank": 131
       },
       {
         "arena": "models",
         "category": "gamedev",
-        "elo": 960,
+        "elo": 957,
         "win_rate": 40.5,
         "rank": 132
       },
       {
         "arena": "models",
         "category": "uicomponent",
-        "elo": 912,
+        "elo": 911,
         "win_rate": 36,
-        "rank": 137
+        "rank": 138
       },
       {
         "arena": "models",
         "category": "website",
-        "elo": 1008,
+        "elo": 1007,
         "win_rate": 32.5,
         "rank": 143
       }
@@ -125,7 +126,7 @@
       "economics_index": 9,
       "cyber_index": null,
       "openness_index": 39,
-      "multilingual_index": 0.83,
+      "multilingual_index": 83,
       "decision_index": null
     }
   },

@@ -2,6 +2,7 @@
   "id": "nvidia/nemotron-3-super-120b-a12b",
   "canonical_slug": "nvidia/nemotron-3-super-120b-a12b-20230311",
   "hugging_face_id": "nvidia/NVIDIA-Nemotron-3-Super-120B-A12B-FP8",
+  "is_open_weight": true,
   "name": "NVIDIA: Nemotron 3 Super",
   "created": 1773245239,
   "description": "NVIDIA Nemotron 3 Super is a 120B-parameter open hybrid MoE model, activating just 12B parameters for maximum compute efficiency and accuracy in complex multi-agent applications. Built on a hybrid Mamba-Transformer...",

@@ -2,6 +2,7 @@
   "id": "x-ai/grok-4.7",
   "canonical_slug": "x-ai/grok-4.7-20260916",
   "hugging_face_id": null,
+  "is_open_weight": false,
   "name": "SpaceXSI: Grok 4.7",
   "created": 1790007541,
   "description": "Grok 4.7 is SpaceXSI's flagship model for coding, agentic tasks, and knowledge work, succeeding Grok 4.6. It is particularly strong at long-running software engineering tasks, verifying its own work, and...",
@@ -84,63 +85,70 @@
       {
         "arena": "agents",
         "category": "codetovideo",
-        "elo": 1092,
-        "win_rate": 41.1,
-        "rank": 27
+        "elo": 1094,
+        "win_rate": 41.5,
+        "rank": 25
+      },
+      {
+        "arena": "agents",
+        "category": "fullstack",
+        "elo": 1326,
+        "win_rate": 50.7,
+        "rank": 12
       },
       {
         "arena": "agents",
         "category": "mobileapps",
-        "elo": 1244,
-        "win_rate": 54.5,
+        "elo": 1245,
+        "win_rate": 54.4,
         "rank": 11
       },
       {
         "arena": "agents",
         "category": "pdf",
-        "elo": 1202,
-        "win_rate": 50.9,
-        "rank": 22
+        "elo": 1209,
+        "win_rate": 51.7,
+        "rank": 19
       },
       {
         "arena": "agents",
         "category": "spreadsheet",
-        "elo": 1400,
-        "win_rate": 71.8,
+        "elo": 1403,
+        "win_rate": 71.4,
         "rank": 2
       },
       {
         "arena": "models",
         "category": "3d",
-        "elo": 1237,
-        "win_rate": 46.6,
-        "rank": 32
+        "elo": 1233,
+        "win_rate": 46.4,
+        "rank": 33
       },
       {
         "arena": "models",
         "category": "codecategories",
-        "elo": 1320,
+        "elo": 1319,
         "win_rate": 47.4,
         "rank": 33
       },
       {
         "arena": "models",
         "category": "dataviz",
-        "elo": 1219,
+        "elo": 1218,
         "win_rate": 44.1,
-        "rank": 57
+        "rank": 58
       },
       {
         "arena": "models",
         "category": "gamedev",
-        "elo": 1291,
+        "elo": 1288,
         "win_rate": 50.5,
         "rank": 22
       },
       {
         "arena": "models",
         "category": "svg",
-        "elo": 1306,
+        "elo": 1305,
         "win_rate": 48.7,
         "rank": 19
       },
@@ -148,14 +156,14 @@
         "arena": "models",
         "category": "uicomponent",
         "elo": 1280,
-        "win_rate": 51,
-        "rank": 27
+        "win_rate": 50.9,
+        "rank": 26
       },
       {
         "arena": "models",
         "category": "website",
-        "elo": 1292,
-        "win_rate": 45.6,
+        "elo": 1291,
+        "win_rate": 45.5,
         "rank": 50
       }
     ],

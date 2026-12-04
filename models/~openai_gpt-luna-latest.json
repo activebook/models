@@ -2,10 +2,11 @@
   "id": "~openai/gpt-luna-latest",
   "canonical_slug": "~openai/gpt-luna-latest",
   "alias_target": {
-    "name": "OpenAI: GPT-6 Luna",
-    "slug": "openai/gpt-6-luna"
+    "slug": "openai/gpt-6-luna",
+    "name": "OpenAI: GPT-6 Luna"
   },
   "hugging_face_id": null,
+  "is_open_weight": false,
   "name": "OpenAI: GPT Luna Latest",
   "created": 1789130922,
   "description": "This model always redirects to the latest model in the GPT Luna family.",
@@ -26,7 +27,6 @@
   "pricing": {
     "prompt": "0.0000001",
     "completion": "0.0000005",
-    "web_search": "0.01",
     "input_cache_read": "0.00000001",
     "input_cache_write": "0.000000125",
     "overrides": [

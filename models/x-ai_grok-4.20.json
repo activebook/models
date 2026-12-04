@@ -2,6 +2,7 @@
   "id": "x-ai/grok-4.20",
   "canonical_slug": "x-ai/grok-4.20-20260309",
   "hugging_face_id": "",
+  "is_open_weight": false,
   "name": "SpaceXSI: Grok 4.20",
   "created": 1774979019,
   "description": "Grok 4.20 is a reasoning model from SpaceXSI with industry-leading speed and agentic tool calling capabilities. It combines the lowest hallucination rate on the market with strict prompt adherance, delivering...",
@@ -78,16 +79,16 @@
       {
         "arena": "agents",
         "category": "androidnative",
-        "elo": 1036,
+        "elo": 1020,
         "win_rate": 35,
-        "rank": 42
+        "rank": 40
       },
       {
         "arena": "agents",
         "category": "fullstack",
         "elo": 1100,
         "win_rate": 41.1,
-        "rank": 38
+        "rank": 39
       },
       {
         "arena": "agents",
@@ -108,68 +109,68 @@
         "category": "mobileapps",
         "elo": 1078,
         "win_rate": 45.4,
-        "rank": 49
+        "rank": 50
       },
       {
         "arena": "agents",
         "category": "webapps",
-        "elo": 1110,
+        "elo": 1107,
         "win_rate": 49.7,
         "rank": 36
       },
       {
         "arena": "models",
         "category": "3d",
-        "elo": 1159,
+        "elo": 1157,
         "win_rate": 52.5,
         "rank": 63
       },
       {
         "arena": "models",
         "category": "asciiart",
-        "elo": 1156,
+        "elo": 1154,
         "win_rate": 48.3,
-        "rank": 37
+        "rank": 40
       },
       {
         "arena": "models",
         "category": "codecategories",
-        "elo": 1264,
+        "elo": 1263,
         "win_rate": 52.1,
         "rank": 63
       },
       {
         "arena": "models",
         "category": "dataviz",
-        "elo": 1212,
+        "elo": 1211,
         "win_rate": 52.2,
-        "rank": 60
+        "rank": 61
       },
       {
         "arena": "models",
         "category": "gamedev",
-        "elo": 1165,
+        "elo": 1162,
         "win_rate": 50.5,
         "rank": 68
       },
       {
         "arena": "models",
         "category": "svg",
-        "elo": 1205,
+        "elo": 1204,
         "win_rate": 52.4,
-        "rank": 49
+        "rank": 50
       },
       {
         "arena": "models",
         "category": "uicomponent",
-        "elo": 1183,
+        "elo": 1182,
         "win_rate": 49.3,
         "rank": 69
       },
       {
         "arena": "models",
         "category": "website",
-        "elo": 1269,
+        "elo": 1268,
         "win_rate": 52.1,
         "rank": 62
       }
@@ -186,7 +187,7 @@
       "economics_index": null,
       "cyber_index": null,
       "openness_index": null,
-      "multilingual_index": 0.89,
+      "multilingual_index": 89,
       "decision_index": null
     }
   },

@@ -2,6 +2,7 @@
   "id": "meta-llama/llama-4-scout",
   "canonical_slug": "meta-llama/llama-4-scout-17b-16e-instruct",
   "hugging_face_id": "meta-llama/Llama-4-Scout-17B-16E-Instruct",
+  "is_open_weight": true,
   "name": "Meta: Llama 4 Scout",
   "created": 1743881519,
   "description": "Llama 4 Scout 17B Instruct (16E) is a mixture-of-experts (MoE) language model developed by Meta, activating 17 billion parameters out of a total of 109B. It supports native multimodal input...",
@@ -63,7 +64,7 @@
       {
         "arena": "models",
         "category": "codecategories",
-        "elo": 831,
+        "elo": 830,
         "win_rate": 26.6,
         "rank": 150
       },
@@ -72,26 +73,26 @@
         "category": "dataviz",
         "elo": 896,
         "win_rate": 39.3,
-        "rank": 139
+        "rank": 140
       },
       {
         "arena": "models",
         "category": "gamedev",
-        "elo": 738,
+        "elo": 735,
         "win_rate": 27.4,
         "rank": 149
       },
       {
         "arena": "models",
         "category": "uicomponent",
-        "elo": 750,
+        "elo": 749,
         "win_rate": 25.5,
         "rank": 145
       },
       {
         "arena": "models",
         "category": "website",
-        "elo": 790,
+        "elo": 789,
         "win_rate": 22.7,
         "rank": 154
       }
@@ -108,7 +109,7 @@
       "economics_index": null,
       "cyber_index": null,
       "openness_index": 28,
-      "multilingual_index": 0.74,
+      "multilingual_index": 74,
       "decision_index": null
     }
   }

@@ -2,6 +2,7 @@
   "id": "z-ai/glm-5",
   "canonical_slug": "z-ai/glm-5-20260211",
   "hugging_face_id": "zai-org/GLM-5",
+  "is_open_weight": true,
   "name": "Z.ai: GLM 5",
   "created": 1770829182,
   "description": "GLM-5 is Z.ai\u2019s flagship open-source foundation model engineered for complex systems design and long-horizon agent workflows. Built for expert developers, it delivers production-grade performance on large-scale programming tasks, rivaling leading...",
@@ -69,7 +70,7 @@
       {
         "arena": "agents",
         "category": "androidnative",
-        "elo": 1136,
+        "elo": 1118,
         "win_rate": 55,
         "rank": 31
       },
@@ -78,7 +79,7 @@
         "category": "fullstack",
         "elo": 1169,
         "win_rate": 51.7,
-        "rank": 33
+        "rank": 34
       },
       {
         "arena": "agents",
@@ -90,63 +91,63 @@
       {
         "arena": "agents",
         "category": "htmlslides",
-        "elo": 1048,
+        "elo": 1049,
         "win_rate": 45.1,
         "rank": 20
       },
       {
         "arena": "agents",
         "category": "mobileapps",
-        "elo": 1124,
+        "elo": 1125,
         "win_rate": 51.7,
         "rank": 42
       },
       {
         "arena": "models",
         "category": "3d",
-        "elo": 1195,
+        "elo": 1193,
         "win_rate": 56.6,
         "rank": 51
       },
       {
         "arena": "models",
         "category": "asciiart",
-        "elo": 1126,
+        "elo": 1124,
         "win_rate": 47.5,
-        "rank": 54
+        "rank": 55
       },
       {
         "arena": "models",
         "category": "codecategories",
-        "elo": 1289,
+        "elo": 1288,
         "win_rate": 55.5,
         "rank": 49
       },
       {
         "arena": "models",
         "category": "dataviz",
-        "elo": 1222,
+        "elo": 1221,
         "win_rate": 53,
-        "rank": 54
+        "rank": 55
       },
       {
         "arena": "models",
         "category": "gamedev",
-        "elo": 1207,
+        "elo": 1204,
         "win_rate": 57.7,
         "rank": 49
       },
       {
         "arena": "models",
         "category": "svg",
-        "elo": 1210,
+        "elo": 1209,
         "win_rate": 54.4,
         "rank": 48
       },
       {
         "arena": "models",
         "category": "uicomponent",
-        "elo": 1213,
+        "elo": 1212,
         "win_rate": 53.6,
         "rank": 59
       },
@@ -155,7 +156,7 @@
         "category": "website",
         "elo": 1287,
         "win_rate": 54.9,
-        "rank": 53
+        "rank": 52
       }
     ],
     "artificial_analysis": {
@@ -170,7 +171,7 @@
       "economics_index": null,
       "cyber_index": null,
       "openness_index": 50,
-      "multilingual_index": 0.82,
+      "multilingual_index": 82,
       "decision_index": null
     }
   },

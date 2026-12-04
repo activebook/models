@@ -2,6 +2,7 @@
   "id": "mistralai/mistral-small-24b-instruct-2501",
   "canonical_slug": "mistralai/mistral-small-24b-instruct-2501",
   "hugging_face_id": "mistralai/Mistral-Small-24B-Instruct-2501",
+  "is_open_weight": true,
   "name": "Mistral: Mistral Small 3",
   "created": 1738255409,
   "description": "Mistral Small 3 is a 24B-parameter language model optimized for low-latency performance across common AI tasks. Released under the Apache 2.0 license, it features both pre-trained and instruction-tuned versions designed...",

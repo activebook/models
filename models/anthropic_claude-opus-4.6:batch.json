@@ -2,6 +2,7 @@
   "id": "anthropic/claude-opus-4.6:batch",
   "canonical_slug": "anthropic/claude-4.6-opus-20260205",
   "hugging_face_id": "",
+  "is_open_weight": false,
   "name": "Anthropic: Claude Opus 4.6 (batch)",
   "created": 1770219050,
   "description": "Opus 4.6 is Anthropic\u2019s strongest model for coding and long-running professional tasks. It is built for agents that operate across entire workflows rather than single prompts, making it especially effective...",
@@ -69,112 +70,112 @@
       {
         "arena": "agents",
         "category": "androidnative",
-        "elo": 1183,
-        "win_rate": 61.2,
-        "rank": 18
+        "elo": 1168,
+        "win_rate": 61.1,
+        "rank": 19
       },
       {
         "arena": "agents",
         "category": "blender3d",
-        "elo": 946,
-        "win_rate": 32.6,
+        "elo": 950,
+        "win_rate": 31.9,
         "rank": 23
       },
       {
         "arena": "agents",
         "category": "codetovideo",
-        "elo": 1110,
+        "elo": 1114,
         "win_rate": 43.2,
-        "rank": 24
+        "rank": 22
       },
       {
         "arena": "agents",
         "category": "fullstack",
-        "elo": 1266,
-        "win_rate": 58.8,
-        "rank": 19
+        "elo": 1265,
+        "win_rate": 58.6,
+        "rank": 20
       },
       {
         "arena": "agents",
         "category": "mobileapps",
         "elo": 1194,
-        "win_rate": 56.8,
+        "win_rate": 56.6,
         "rank": 24
       },
       {
         "arena": "agents",
         "category": "pdf",
         "elo": 1182,
-        "win_rate": 49.3,
-        "rank": 27
+        "win_rate": 49.5,
+        "rank": 26
       },
       {
         "arena": "agents",
         "category": "spreadsheet",
-        "elo": 970,
+        "elo": 973,
         "win_rate": 17.8,
         "rank": 34
       },
       {
         "arena": "agents",
         "category": "webapps",
-        "elo": 1170,
+        "elo": 1167,
         "win_rate": 55.2,
         "rank": 28
       },
       {
         "arena": "models",
         "category": "3d",
-        "elo": 1240,
+        "elo": 1239,
         "win_rate": 62.8,
         "rank": 30
       },
       {
         "arena": "models",
         "category": "asciiart",
-        "elo": 1234,
+        "elo": 1233,
         "win_rate": 61.9,
-        "rank": 20
+        "rank": 21
       },
       {
         "arena": "models",
         "category": "codecategories",
-        "elo": 1332,
+        "elo": 1331,
         "win_rate": 61.4,
         "rank": 28
       },
       {
         "arena": "models",
         "category": "dataviz",
-        "elo": 1275,
+        "elo": 1274,
         "win_rate": 58.9,
         "rank": 26
       },
       {
         "arena": "models",
         "category": "gamedev",
-        "elo": 1251,
+        "elo": 1248,
         "win_rate": 61.2,
         "rank": 30
       },
       {
         "arena": "models",
         "category": "svg",
-        "elo": 1269,
+        "elo": 1268,
         "win_rate": 61,
         "rank": 27
       },
       {
         "arena": "models",
         "category": "uicomponent",
-        "elo": 1268,
+        "elo": 1267,
         "win_rate": 59.8,
         "rank": 33
       },
       {
         "arena": "models",
         "category": "website",
-        "elo": 1332,
+        "elo": 1331,
         "win_rate": 61.2,
         "rank": 24
       }
@@ -191,7 +192,7 @@
       "economics_index": null,
       "cyber_index": null,
       "openness_index": null,
-      "multilingual_index": 0.92,
+      "multilingual_index": 92,
       "decision_index": null
     }
   },

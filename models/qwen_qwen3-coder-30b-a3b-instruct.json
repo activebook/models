@@ -2,6 +2,7 @@
   "id": "qwen/qwen3-coder-30b-a3b-instruct",
   "canonical_slug": "qwen/qwen3-coder-30b-a3b-instruct",
   "hugging_face_id": "Qwen/Qwen3-Coder-30B-A3B-Instruct",
+  "is_open_weight": true,
   "name": "Qwen: Qwen3 Coder 30B A3B Instruct",
   "created": 1753972379,
   "description": "Qwen3-Coder-30B-A3B-Instruct is a 30.5B parameter Mixture-of-Experts (MoE) model with 128 experts (8 active per forward pass), designed for advanced code generation, repository-scale understanding, and agentic tool use. Built on the...",
@@ -59,19 +60,19 @@
         "category": "dataviz",
         "elo": 1085,
         "win_rate": 54.7,
-        "rank": 115
+        "rank": 116
       },
       {
         "arena": "models",
         "category": "uicomponent",
-        "elo": 1029,
+        "elo": 1028,
         "win_rate": 54.1,
         "rank": 121
       },
       {
         "arena": "models",
         "category": "website",
-        "elo": 1127,
+        "elo": 1126,
         "win_rate": 57.1,
         "rank": 121
       }

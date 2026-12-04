@@ -2,6 +2,7 @@
   "id": "rekaai/reka-flash-3",
   "canonical_slug": "rekaai/reka-flash-3",
   "hugging_face_id": "RekaAI/reka-flash-3",
+  "is_open_weight": true,
   "name": "Reka Flash 3",
   "created": 1741812813,
   "description": "Reka Flash 3 is a general-purpose, instruction-tuned large language model with 21 billion parameters, developed by Reka. It excels at general chat, coding tasks, instruction-following, and function calling. Featuring a...",

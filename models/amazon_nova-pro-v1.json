@@ -2,6 +2,7 @@
   "id": "amazon/nova-pro-v1",
   "canonical_slug": "amazon/nova-pro-v1",
   "hugging_face_id": "",
+  "is_open_weight": false,
   "name": "Amazon: Nova Pro 1.0",
   "created": 1733436303,
   "description": "Amazon Nova Pro 1.0 is a capable multimodal model from Amazon focused on providing a combination of accuracy, speed, and cost for a wide range of tasks. As of December...",

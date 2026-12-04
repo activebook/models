@@ -2,6 +2,7 @@
   "id": "mistralai/mistral-large",
   "canonical_slug": "mistralai/mistral-large",
   "hugging_face_id": null,
+  "is_open_weight": false,
   "name": "Mistral Large",
   "created": 1708905600,
   "description": "This is Mistral AI's flagship model, Mistral Large 2 (version `mistral-large-2407`). It's a proprietary weights-available model and excels at reasoning, code, JSON, chat, and more. Read the launch announcement [here](https://mistral.ai/news/mistral-large-2407/)....",

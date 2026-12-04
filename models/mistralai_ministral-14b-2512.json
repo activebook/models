@@ -2,6 +2,7 @@
   "id": "mistralai/ministral-14b-2512",
   "canonical_slug": "mistralai/ministral-14b-2512",
   "hugging_face_id": "mistralai/Ministral-3-14B-Instruct-2512",
+  "is_open_weight": true,
   "name": "Mistral: Ministral 3 14B 2512",
   "created": 1764681735,
   "description": "The largest model in the Ministral 3 family, Ministral 3 14B offers frontier capabilities and performance comparable to its larger Mistral Small 3.2 24B counterpart. A powerful and efficient language...",
@@ -64,28 +65,28 @@
       {
         "arena": "models",
         "category": "3d",
-        "elo": 946,
+        "elo": 945,
         "win_rate": 39.6,
         "rank": 125
       },
       {
         "arena": "models",
         "category": "codecategories",
-        "elo": 1106,
+        "elo": 1105,
         "win_rate": 44,
         "rank": 122
       },
       {
         "arena": "models",
         "category": "gamedev",
-        "elo": 1005,
+        "elo": 1002,
         "win_rate": 43.6,
         "rank": 127
       },
       {
         "arena": "models",
         "category": "website",
-        "elo": 1121,
+        "elo": 1120,
         "win_rate": 44.8,
         "rank": 123
       }
@@ -102,7 +103,7 @@
       "economics_index": null,
       "cyber_index": null,
       "openness_index": 39,
-      "multilingual_index": 0.68,
+      "multilingual_index": 68,
       "decision_index": null
     }
   }

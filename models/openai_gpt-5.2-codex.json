@@ -2,6 +2,7 @@
   "id": "openai/gpt-5.2-codex",
   "canonical_slug": "openai/gpt-5.2-codex-20260114",
   "hugging_face_id": "",
+  "is_open_weight": false,
   "name": "OpenAI: GPT-5.2-Codex",
   "created": 1768409315,
   "description": "GPT-5.2-Codex is an upgraded version of GPT-5.1-Codex optimized for software engineering and coding workflows. It is designed for both interactive development sessions and long, independent execution of complex engineering tasks....",
@@ -21,7 +22,6 @@
   "pricing": {
     "prompt": "0.00000175",
     "completion": "0.000014",
-    "web_search": "0.01",
     "input_cache_read": "0.000000175"
   },
   "top_provider": {
@@ -66,14 +66,14 @@
         "category": "androidnative",
         "elo": 1176,
         "win_rate": 47.5,
-        "rank": 20
+        "rank": 17
       },
       {
         "arena": "agents",
         "category": "fullstack",
         "elo": 1039,
         "win_rate": 37.2,
-        "rank": 47
+        "rank": 48
       },
       {
         "arena": "agents",
@@ -85,14 +85,14 @@
       {
         "arena": "agents",
         "category": "mobileapps",
-        "elo": 1077,
+        "elo": 1078,
         "win_rate": 46.6,
-        "rank": 50
+        "rank": 49
       },
       {
         "arena": "agents",
         "category": "webapps",
-        "elo": 1017,
+        "elo": 1013,
         "win_rate": 39.6,
         "rank": 47
       }

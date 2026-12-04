@@ -2,9 +2,10 @@
   "id": "upstage/solar-mini-4-5",
   "canonical_slug": "upstage/solar-mini-4-5-20261125",
   "hugging_face_id": null,
-  "name": "Upstage: Solar Mini 4.5 (Preview)",
+  "is_open_weight": false,
+  "name": "Upstage: Solar Mini 4.5",
   "created": 1795562304,
-  "description": "Solar Mini 4.5 is Upstage's compact language model, built on a proprietary mixture-of-experts architecture with 35B total and 3B active parameters and a 524K context window. It is a step...",
+  "description": "Solar Mini 4.5 is Upstage's compact language model, built on a proprietary mixture-of-experts architecture with 34B total and 3B active parameters and a 524K context window. It is a step...",
   "context_length": 524288,
   "architecture": {
     "modality": "text->text",
@@ -61,37 +62,44 @@
       {
         "arena": "models",
         "category": "3d",
-        "elo": 1126,
-        "win_rate": 33.6,
-        "rank": 80
+        "elo": 1130,
+        "win_rate": 33.1,
+        "rank": 77
       },
       {
         "arena": "models",
         "category": "codecategories",
-        "elo": 1218,
-        "win_rate": 35.3,
-        "rank": 79
+        "elo": 1220,
+        "win_rate": 35.2,
+        "rank": 76
+      },
+      {
+        "arena": "models",
+        "category": "dataviz",
+        "elo": 1227,
+        "win_rate": 46.4,
+        "rank": 50
       },
       {
         "arena": "models",
         "category": "gamedev",
-        "elo": 1088,
-        "win_rate": 28.4,
-        "rank": 99
+        "elo": 1094,
+        "win_rate": 28.8,
+        "rank": 98
       },
       {
         "arena": "models",
         "category": "uicomponent",
-        "elo": 1145,
-        "win_rate": 33.8,
-        "rank": 87
+        "elo": 1136,
+        "win_rate": 32.2,
+        "rank": 89
       },
       {
         "arena": "models",
         "category": "website",
-        "elo": 1225,
-        "win_rate": 37.5,
-        "rank": 82
+        "elo": 1227,
+        "win_rate": 37.4,
+        "rank": 78
       }
     ]
   },

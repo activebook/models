@@ -2,6 +2,7 @@
   "id": "z-ai/glm-4.5",
   "canonical_slug": "z-ai/glm-4.5",
   "hugging_face_id": "zai-org/GLM-4.5",
+  "is_open_weight": true,
   "name": "Z.ai: GLM 4.5",
   "created": 1753471347,
   "description": "GLM-4.5 is our latest flagship foundation model, purpose-built for agent-based applications. It leverages a Mixture-of-Experts (MoE) architecture and supports a context length of up to 128k tokens. GLM-4.5 delivers significantly...",
@@ -61,44 +62,44 @@
       {
         "arena": "models",
         "category": "3d",
-        "elo": 1134,
+        "elo": 1132,
         "win_rate": 60.2,
-        "rank": 75
+        "rank": 76
       },
       {
         "arena": "models",
         "category": "codecategories",
-        "elo": 1207,
+        "elo": 1206,
         "win_rate": 54.5,
         "rank": 88
       },
       {
         "arena": "models",
         "category": "dataviz",
-        "elo": 1154,
+        "elo": 1153,
         "win_rate": 53.5,
-        "rank": 85
+        "rank": 86
       },
       {
         "arena": "models",
         "category": "gamedev",
-        "elo": 1114,
+        "elo": 1111,
         "win_rate": 54.6,
         "rank": 86
       },
       {
         "arena": "models",
         "category": "svg",
-        "elo": 1137,
+        "elo": 1136,
         "win_rate": 50.8,
-        "rank": 73
+        "rank": 74
       },
       {
         "arena": "models",
         "category": "uicomponent",
-        "elo": 1127,
+        "elo": 1126,
         "win_rate": 55,
-        "rank": 94
+        "rank": 95
       },
       {
         "arena": "models",

@@ -2,6 +2,7 @@
   "id": "deepseek/deepseek-v4.1-flash",
   "canonical_slug": "deepseek/deepseek-v4.1-flash-20260910",
   "hugging_face_id": "deepseek-ai/DeepSeek-V4.1-Flash",
+  "is_open_weight": true,
   "name": "DeepSeek: DeepSeek V4.1 Flash",
   "created": 1789021285,
   "description": "DeepSeek V4.1 Flash is a sparse mixture-of-experts model from DeepSeek, and the first built on the company's Causal Encoder-Decoder (CED) architecture. It activates 8B parameters on input and 16B on...",
@@ -19,7 +20,7 @@
     "instruct_type": null
   },
   "pricing": {
-    "prompt": "0.000000051",
+    "prompt": "0.0000000505",
     "completion": "0.00000048",
     "input_cache_read": "0.000000018"
   },

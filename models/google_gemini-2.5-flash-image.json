@@ -2,6 +2,7 @@
   "id": "google/gemini-2.5-flash-image",
   "canonical_slug": "google/gemini-2.5-flash-image",
   "hugging_face_id": "",
+  "is_open_weight": false,
   "name": "Google: Nano Banana (Gemini 2.5 Flash Image)",
   "created": 1759870431,
   "description": "Gemini 2.5 Flash Image, a.k.a. \"Nano Banana,\" is now generally available. It is a state of the art image generation model with contextual understanding. It is capable of image generation,...",

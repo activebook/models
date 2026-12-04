@@ -2,6 +2,7 @@
   "id": "openai/gpt-3.5-turbo-16k",
   "canonical_slug": "openai/gpt-3.5-turbo-16k",
   "hugging_face_id": null,
+  "is_open_weight": false,
   "name": "OpenAI: GPT-3.5 Turbo 16k",
   "created": 1693180800,
   "description": "This model offers four times the context length of gpt-3.5-turbo, allowing it to support approximately 20 pages of text in a single request at a higher cost. Training data: up...",

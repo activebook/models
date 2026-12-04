@@ -2,10 +2,11 @@
   "id": "~google/gemini-hydrogen-latest",
   "canonical_slug": "~google/gemini-hydrogen-latest",
   "alias_target": {
-    "name": "Google: Gemini 4 Hydrogen",
-    "slug": "google/gemini-4-hydrogen"
+    "slug": "google/gemini-4-hydrogen",
+    "name": "Google: Gemini 4 Hydrogen"
   },
   "hugging_face_id": null,
+  "is_open_weight": false,
   "name": "Google: Gemini Hydrogen Latest",
   "created": 1796076157,
   "description": "This model always redirects to the latest model in the Gemini Hydrogen family.",

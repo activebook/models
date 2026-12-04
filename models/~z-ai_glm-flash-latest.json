@@ -2,10 +2,11 @@
   "id": "~z-ai/glm-flash-latest",
   "canonical_slug": "~z-ai/glm-flash-latest",
   "alias_target": {
-    "name": "Z.ai: GLM 5.3 Flash",
-    "slug": "z-ai/glm-5.3-flash"
+    "slug": "z-ai/glm-5.3-flash",
+    "name": "Z.ai: GLM 5.3 Flash"
   },
   "hugging_face_id": null,
+  "is_open_weight": false,
   "name": "Z.ai: GLM Flash Latest",
   "created": 1787817633,
   "description": "This model always redirects to the latest model in the GLM Flash family.",

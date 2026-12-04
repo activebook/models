@@ -2,6 +2,7 @@
   "id": "openai/o3-pro",
   "canonical_slug": "openai/o3-pro-2025-06-10",
   "hugging_face_id": "",
+  "is_open_weight": false,
   "name": "OpenAI: o3 Pro",
   "created": 1749598352,
   "description": "The o-series of models are trained with reinforcement learning to think before they answer and perform complex reasoning. The o3-pro model uses more compute to think harder and provide consistently...",

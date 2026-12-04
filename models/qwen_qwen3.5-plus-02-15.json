@@ -2,6 +2,7 @@
   "id": "qwen/qwen3.5-plus-02-15",
   "canonical_slug": "qwen/qwen3.5-plus-20260216",
   "hugging_face_id": "",
+  "is_open_weight": false,
   "name": "Qwen: Qwen3.5 Plus 2026-02-15",
   "created": 1771229416,
   "description": "The Qwen3.5 native vision-language series Plus models are built on a hybrid architecture that integrates linear attention mechanisms with sparse mixture-of-experts models, achieving higher inference efficiency. In a variety of...",
@@ -76,58 +77,58 @@
       {
         "arena": "models",
         "category": "3d",
-        "elo": 1088,
+        "elo": 1086,
         "win_rate": 48.5,
         "rank": 96
       },
       {
         "arena": "models",
         "category": "asciiart",
-        "elo": 1069,
+        "elo": 1067,
         "win_rate": 42,
-        "rank": 72
+        "rank": 73
       },
       {
         "arena": "models",
         "category": "codecategories",
-        "elo": 1210,
+        "elo": 1209,
         "win_rate": 48.5,
         "rank": 85
       },
       {
         "arena": "models",
         "category": "dataviz",
-        "elo": 1128,
+        "elo": 1127,
         "win_rate": 44.6,
-        "rank": 98
+        "rank": 99
       },
       {
         "arena": "models",
         "category": "gamedev",
-        "elo": 1074,
+        "elo": 1071,
         "win_rate": 42.3,
         "rank": 103
       },
       {
         "arena": "models",
         "category": "svg",
-        "elo": 1148,
+        "elo": 1147,
         "win_rate": 48.9,
-        "rank": 70
+        "rank": 71
       },
       {
         "arena": "models",
         "category": "uicomponent",
-        "elo": 1162,
+        "elo": 1161,
         "win_rate": 52.5,
         "rank": 77
       },
       {
         "arena": "models",
         "category": "website",
-        "elo": 1227,
+        "elo": 1226,
         "win_rate": 49.9,
-        "rank": 81
+        "rank": 82
       }
     ]
   },

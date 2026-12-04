@@ -2,6 +2,7 @@
   "id": "anthropic/claude-sonnet-5.5:batch",
   "canonical_slug": "anthropic/claude-sonnet-5.5-20260928",
   "hugging_face_id": null,
+  "is_open_weight": false,
   "name": "Anthropic: Claude Sonnet 5.5 (batch)",
   "created": 1790618686,
   "description": "Claude Sonnet 5.5 is Anthropic's Sonnet-class model for well-scoped everyday work, succeeding Claude Sonnet 5 as a direct upgrade. It is especially strong at building features, fixing bugs, and producing...",
@@ -60,113 +61,113 @@
       {
         "arena": "agents",
         "category": "androidnative",
-        "elo": 1263,
-        "win_rate": 58.5,
-        "rank": 7
+        "elo": 1260,
+        "win_rate": 59.1,
+        "rank": 6
       },
       {
         "arena": "agents",
         "category": "blender3d",
-        "elo": 1233,
-        "win_rate": 59.3,
+        "elo": 1232,
+        "win_rate": 58.9,
         "rank": 3
       },
       {
         "arena": "agents",
         "category": "codetovideo",
-        "elo": 1324,
-        "win_rate": 71,
+        "elo": 1319,
+        "win_rate": 70.3,
         "rank": 4
       },
       {
         "arena": "agents",
         "category": "fullstack",
-        "elo": 1429,
-        "win_rate": 64,
+        "elo": 1426,
+        "win_rate": 63.4,
         "rank": 3
       },
       {
         "arena": "agents",
         "category": "mobileapps",
         "elo": 1250,
-        "win_rate": 56.9,
+        "win_rate": 56.7,
         "rank": 9
       },
       {
         "arena": "agents",
         "category": "pdf",
-        "elo": 1252,
-        "win_rate": 58.2,
-        "rank": 9
+        "elo": 1253,
+        "win_rate": 58.6,
+        "rank": 11
       },
       {
         "arena": "agents",
         "category": "spreadsheet",
-        "elo": 1255,
+        "elo": 1260,
         "win_rate": 45.6,
-        "rank": 10
+        "rank": 11
       },
       {
         "arena": "agents",
         "category": "webapps",
-        "elo": 1289,
-        "win_rate": 59.2,
+        "elo": 1286,
+        "win_rate": 59.1,
         "rank": 6
       },
       {
         "arena": "models",
         "category": "3d",
         "elo": 1403,
-        "win_rate": 57.4,
-        "rank": 9
+        "win_rate": 57.6,
+        "rank": 8
       },
       {
         "arena": "models",
         "category": "asciiart",
-        "elo": 1394,
+        "elo": 1398,
         "win_rate": 70.3,
-        "rank": 2
+        "rank": 3
       },
       {
         "arena": "models",
         "category": "codecategories",
-        "elo": 1419,
-        "win_rate": 58.3,
+        "elo": 1417,
+        "win_rate": 58.1,
         "rank": 6
       },
       {
         "arena": "models",
         "category": "dataviz",
-        "elo": 1356,
-        "win_rate": 64.1,
+        "elo": 1353,
+        "win_rate": 63.8,
         "rank": 3
       },
       {
         "arena": "models",
         "category": "gamedev",
-        "elo": 1428,
-        "win_rate": 64.9,
+        "elo": 1424,
+        "win_rate": 64.8,
         "rank": 3
       },
       {
         "arena": "models",
         "category": "svg",
-        "elo": 1342,
+        "elo": 1341,
         "win_rate": 54.7,
-        "rank": 12
+        "rank": 11
       },
       {
         "arena": "models",
         "category": "uicomponent",
-        "elo": 1373,
-        "win_rate": 62.2,
+        "elo": 1371,
+        "win_rate": 62.1,
         "rank": 2
       },
       {
         "arena": "models",
         "category": "website",
-        "elo": 1360,
-        "win_rate": 53.9,
+        "elo": 1359,
+        "win_rate": 53.6,
         "rank": 13
       }
     ],

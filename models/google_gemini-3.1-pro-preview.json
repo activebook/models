@@ -2,6 +2,7 @@
   "id": "google/gemini-3.1-pro-preview",
   "canonical_slug": "google/gemini-3.1-pro-preview-20260219",
   "hugging_face_id": "",
+  "is_open_weight": false,
   "name": "Google: Gemini 3.1 Pro Preview",
   "created": 1771509627,
   "description": "Gemini 3.1 Pro Preview is Google\u2019s frontier reasoning model, delivering enhanced software engineering performance, improved agentic reliability, and more efficient token usage across complex workflows. Building on the multimodal foundation...",
@@ -122,9 +123,9 @@
       {
         "arena": "agents",
         "category": "androidnative",
-        "elo": 1036,
+        "elo": 1018,
         "win_rate": 41.1,
-        "rank": 40
+        "rank": 41
       },
       {
         "arena": "agents",
@@ -136,43 +137,43 @@
       {
         "arena": "agents",
         "category": "codetovideo",
-        "elo": 1096,
-        "win_rate": 41.7,
-        "rank": 25
+        "elo": 1089,
+        "win_rate": 40.3,
+        "rank": 27
       },
       {
         "arena": "agents",
         "category": "fullstack",
         "elo": 1114,
-        "win_rate": 40.4,
-        "rank": 36
+        "win_rate": 40.3,
+        "rank": 37
       },
       {
         "arena": "agents",
         "category": "godotgamedev",
-        "elo": 1132,
-        "win_rate": 53.7,
-        "rank": 24
+        "elo": 1136,
+        "win_rate": 53.3,
+        "rank": 23
       },
       {
         "arena": "agents",
         "category": "htmlslides",
-        "elo": 1053,
+        "elo": 1055,
         "win_rate": 48.3,
         "rank": 18
       },
       {
         "arena": "agents",
         "category": "mobileapps",
-        "elo": 1081,
+        "elo": 1082,
         "win_rate": 42,
-        "rank": 46
+        "rank": 47
       },
       {
         "arena": "agents",
         "category": "pdf",
-        "elo": 1112,
-        "win_rate": 38.9,
+        "elo": 1109,
+        "win_rate": 38.4,
         "rank": 42
       },
       {
@@ -192,63 +193,63 @@
       {
         "arena": "agents",
         "category": "spreadsheet",
-        "elo": 961,
-        "win_rate": 33.3,
-        "rank": 35
+        "elo": 962,
+        "win_rate": 32.6,
+        "rank": 36
       },
       {
         "arena": "agents",
         "category": "webapps",
-        "elo": 1092,
-        "win_rate": 44,
+        "elo": 1088,
+        "win_rate": 43.9,
         "rank": 38
       },
       {
         "arena": "models",
         "category": "3d",
-        "elo": 1199,
+        "elo": 1198,
         "win_rate": 58.8,
-        "rank": 49
+        "rank": 50
       },
       {
         "arena": "models",
         "category": "asciiart",
-        "elo": 1249,
+        "elo": 1248,
         "win_rate": 63.4,
-        "rank": 17
+        "rank": 18
       },
       {
         "arena": "models",
         "category": "codecategories",
-        "elo": 1286,
+        "elo": 1285,
         "win_rate": 64.6,
         "rank": 51
       },
       {
         "arena": "models",
         "category": "dataviz",
-        "elo": 1236,
+        "elo": 1235,
         "win_rate": 62.2,
         "rank": 45
       },
       {
         "arena": "models",
         "category": "gamedev",
-        "elo": 1173,
+        "elo": 1170,
         "win_rate": 52.4,
         "rank": 64
       },
       {
         "arena": "models",
         "category": "svg",
-        "elo": 1327,
+        "elo": 1326,
         "win_rate": 67.9,
-        "rank": 16
+        "rank": 15
       },
       {
         "arena": "models",
         "category": "uicomponent",
-        "elo": 1262,
+        "elo": 1261,
         "win_rate": 69.3,
         "rank": 35
       },
@@ -272,7 +273,7 @@
       "economics_index": null,
       "cyber_index": null,
       "openness_index": 6,
-      "multilingual_index": 0.93,
+      "multilingual_index": 93,
       "decision_index": null
     }
   },

@@ -2,6 +2,7 @@
   "id": "bytedance/ui-tars-1.5-7b",
   "canonical_slug": "bytedance/ui-tars-1.5-7b",
   "hugging_face_id": "ByteDance-Seed/UI-TARS-1.5-7B",
+  "is_open_weight": true,
   "name": "ByteDance: UI-TARS 7B ",
   "created": 1753205056,
   "description": "UI-TARS-1.5 is a multimodal vision-language agent optimized for GUI-based environments, including desktop interfaces, web browsers, mobile systems, and games. Built by ByteDance, it builds upon the UI-TARS framework with reinforcement...",

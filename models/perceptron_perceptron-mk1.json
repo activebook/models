@@ -2,6 +2,7 @@
   "id": "perceptron/perceptron-mk1",
   "canonical_slug": "perceptron/perceptron-mk1-20260512",
   "hugging_face_id": null,
+  "is_open_weight": false,
   "name": "Perceptron: Perceptron Mk1",
   "created": 1778597029,
   "description": "Perceptron Mk1 (Mark One) is Perceptron's highest-quality vision-language model for video and embodied reasoning.** It accepts image and video inputs paired with natural language queries, and produces detailed visual understanding...",

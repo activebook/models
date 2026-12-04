@@ -2,6 +2,7 @@
   "id": "stepfun/step-3.7-flash",
   "canonical_slug": "stepfun/step-3.7-flash-20260528",
   "hugging_face_id": "stepfun-ai/Step-3.7-Flash",
+  "is_open_weight": true,
   "name": "StepFun: Step 3.7 Flash",
   "created": 1779985069,
   "description": "Step 3.7 Flash is StepFun's latest high-efficiency multimodal Mixture-of-Experts model. It pairs a 196B-parameter language backbone with a vision encoder for native image and video understanding, activating roughly 11B parameters...",
@@ -71,30 +72,30 @@
       {
         "arena": "agents",
         "category": "codetovideo",
-        "elo": 841,
-        "win_rate": 16.7,
-        "rank": 33
+        "elo": 882,
+        "win_rate": 19.1,
+        "rank": 35
       },
       {
         "arena": "agents",
         "category": "pdf",
-        "elo": 1072,
-        "win_rate": 34,
-        "rank": 47
+        "elo": 1069,
+        "win_rate": 33.9,
+        "rank": 46
       },
       {
         "arena": "models",
         "category": "3d",
-        "elo": 1089,
-        "win_rate": 39.2,
-        "rank": 93
+        "elo": 1087,
+        "win_rate": 39.1,
+        "rank": 94
       },
       {
         "arena": "models",
         "category": "asciiart",
-        "elo": 1130,
-        "win_rate": 44.1,
-        "rank": 50
+        "elo": 1128,
+        "win_rate": 44,
+        "rank": 51
       },
       {
         "arena": "models",
@@ -106,23 +107,23 @@
       {
         "arena": "models",
         "category": "dataviz",
-        "elo": 1169,
+        "elo": 1168,
         "win_rate": 43.2,
-        "rank": 76
+        "rank": 77
       },
       {
         "arena": "models",
         "category": "gamedev",
-        "elo": 1121,
-        "win_rate": 36.4,
+        "elo": 1118,
+        "win_rate": 36.3,
         "rank": 84
       },
       {
         "arena": "models",
         "category": "svg",
-        "elo": 1126,
+        "elo": 1124,
         "win_rate": 36,
-        "rank": 75
+        "rank": 77
       },
       {
         "arena": "models",
@@ -136,7 +137,7 @@
         "category": "website",
         "elo": 1233,
         "win_rate": 43.5,
-        "rank": 75
+        "rank": 74
       }
     ],
     "artificial_analysis": {

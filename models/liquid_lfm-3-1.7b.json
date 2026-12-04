@@ -2,6 +2,7 @@
   "id": "liquid/lfm-3-1.7b",
   "canonical_slug": "liquid/lfm-3-1.7b-20261106",
   "hugging_face_id": "LiquidAI/LFM3-1.7B",
+  "is_open_weight": true,
   "name": "LiquidAI: LFM3-1.7B",
   "created": 1794009477,
   "description": "A compact 1.7B-parameter text model with a 256K-token context, post-trained for agents, tool calling, and structured outputs. It reasons before it answers. Prompts and outputs may be retained and used...",

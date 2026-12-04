@@ -2,6 +2,7 @@
   "id": "openai/o3:batch",
   "canonical_slug": "openai/o3-2025-04-16",
   "hugging_face_id": "",
+  "is_open_weight": false,
   "name": "OpenAI: o3 (batch)",
   "created": 1744823457,
   "description": "o3 is a well-rounded and powerful model across domains. It sets a new standard for math, science, coding, and visual reasoning tasks. It also excels at technical writing and instruction-following....",
@@ -56,7 +57,7 @@
       {
         "arena": "models",
         "category": "codecategories",
-        "elo": 1061,
+        "elo": 1060,
         "win_rate": 51.9,
         "rank": 131
       },
@@ -70,21 +71,21 @@
       {
         "arena": "models",
         "category": "gamedev",
-        "elo": 1000,
+        "elo": 997,
         "win_rate": 56.9,
         "rank": 128
       },
       {
         "arena": "models",
         "category": "uicomponent",
-        "elo": 1000,
+        "elo": 998,
         "win_rate": 53.3,
         "rank": 126
       },
       {
         "arena": "models",
         "category": "website",
-        "elo": 1076,
+        "elo": 1075,
         "win_rate": 53.8,
         "rank": 131
       }

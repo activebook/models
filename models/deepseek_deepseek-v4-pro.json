@@ -2,6 +2,7 @@
   "id": "deepseek/deepseek-v4-pro",
   "canonical_slug": "deepseek/deepseek-v4-pro-20260423",
   "hugging_face_id": "deepseek-ai/DeepSeek-V4-Pro",
+  "is_open_weight": true,
   "name": "DeepSeek: DeepSeek V4 Pro 0423",
   "created": 1777000679,
   "description": "DeepSeek V4 Pro is a large-scale Mixture-of-Experts model from DeepSeek with 1.6T total parameters and 49B activated parameters, supporting a 1M-token context window. It is designed for advanced reasoning, coding,...",
@@ -18,9 +19,9 @@
     "instruct_type": null
   },
   "pricing": {
-    "prompt": "0.00000067276",
-    "completion": "0.0000015663",
-    "input_cache_read": "0.00000021"
+    "prompt": "0.00000089",
+    "completion": "0.0000015069",
+    "input_cache_read": "0.0000002"
   },
   "top_provider": {
     "context_length": 1048576,
@@ -32,7 +33,6 @@
     "frequency_penalty",
     "include_reasoning",
     "logit_bias",
-    "logprobs",
     "max_completion_tokens",
     "max_tokens",
     "min_p",
@@ -48,7 +48,6 @@
     "tool_choice",
     "tools",
     "top_k",
-    "top_logprobs",
     "top_p"
   ],
   "default_parameters": {
@@ -74,7 +73,7 @@
         "category": "fullstack",
         "elo": 948,
         "win_rate": 22.1,
-        "rank": 49
+        "rank": 50
       },
       {
         "arena": "agents",
@@ -93,56 +92,56 @@
       {
         "arena": "models",
         "category": "3d",
-        "elo": 1216,
+        "elo": 1215,
         "win_rate": 56.8,
         "rank": 41
       },
       {
         "arena": "models",
         "category": "asciiart",
-        "elo": 1127,
+        "elo": 1126,
         "win_rate": 46,
-        "rank": 52
+        "rank": 53
       },
       {
         "arena": "models",
         "category": "codecategories",
-        "elo": 1283,
+        "elo": 1282,
         "win_rate": 52.2,
         "rank": 53
       },
       {
         "arena": "models",
         "category": "dataviz",
-        "elo": 1197,
+        "elo": 1196,
         "win_rate": 48.9,
-        "rank": 68
+        "rank": 69
       },
       {
         "arena": "models",
         "category": "gamedev",
-        "elo": 1203,
+        "elo": 1199,
         "win_rate": 53,
         "rank": 51
       },
       {
         "arena": "models",
         "category": "svg",
-        "elo": 1180,
+        "elo": 1179,
         "win_rate": 45.5,
-        "rank": 61
+        "rank": 62
       },
       {
         "arena": "models",
         "category": "uicomponent",
-        "elo": 1204,
+        "elo": 1203,
         "win_rate": 50.6,
         "rank": 63
       },
       {
         "arena": "models",
         "category": "website",
-        "elo": 1274,
+        "elo": 1273,
         "win_rate": 50.8,
         "rank": 59
       }

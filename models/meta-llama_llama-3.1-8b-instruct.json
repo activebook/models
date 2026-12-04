@@ -2,6 +2,7 @@
   "id": "meta-llama/llama-3.1-8b-instruct",
   "canonical_slug": "meta-llama/llama-3.1-8b-instruct",
   "hugging_face_id": "meta-llama/Meta-Llama-3.1-8B-Instruct",
+  "is_open_weight": true,
   "name": "Meta: Llama 3.1 8B Instruct",
   "created": 1721692800,
   "description": "Meta's latest class of model (Llama 3.1) launched with a variety of sizes & flavors. This 8B instruct-tuned version is fast and efficient. It has demonstrated strong performance compared to...",
@@ -74,7 +75,7 @@
       "economics_index": null,
       "cyber_index": null,
       "openness_index": null,
-      "multilingual_index": 0.35,
+      "multilingual_index": 35,
       "decision_index": null
     }
   }

@@ -2,6 +2,7 @@
   "id": "deepseek/deepseek-v3.2",
   "canonical_slug": "deepseek/deepseek-v3.2-20251201",
   "hugging_face_id": "deepseek-ai/DeepSeek-V3.2",
+  "is_open_weight": true,
   "name": "DeepSeek: DeepSeek V3.2",
   "created": 1764594642,
   "description": "DeepSeek-V3.2 is a large language model designed to harmonize high computational efficiency with strong reasoning and agentic tool-use performance. It introduces DeepSeek Sparse Attention (DSA), a fine-grained sparse attention mechanism...",
@@ -18,13 +19,13 @@
     "instruct_type": null
   },
   "pricing": {
-    "prompt": "0.00000026",
-    "completion": "0.00000038",
-    "input_cache_read": "0.00000013"
+    "prompt": "0.00000028",
+    "completion": "0.00000042",
+    "input_cache_read": "0.000000028"
   },
   "top_provider": {
-    "context_length": 163840,
-    "max_completion_tokens": 147456,
+    "context_length": 131072,
+    "max_completion_tokens": 65536,
     "is_moderated": false
   },
   "per_request_limits": null,
@@ -72,56 +73,56 @@
       {
         "arena": "models",
         "category": "3d",
-        "elo": 1095,
+        "elo": 1093,
         "win_rate": 49.5,
-        "rank": 90
+        "rank": 91
       },
       {
         "arena": "models",
         "category": "asciiart",
-        "elo": 1087,
+        "elo": 1085,
         "win_rate": 43.7,
-        "rank": 67
+        "rank": 68
       },
       {
         "arena": "models",
         "category": "codecategories",
-        "elo": 1205,
+        "elo": 1204,
         "win_rate": 49.3,
-        "rank": 89
+        "rank": 90
       },
       {
         "arena": "models",
         "category": "dataviz",
-        "elo": 1151,
+        "elo": 1150,
         "win_rate": 48.1,
-        "rank": 88
+        "rank": 89
       },
       {
         "arena": "models",
         "category": "gamedev",
-        "elo": 1097,
+        "elo": 1094,
         "win_rate": 45.9,
         "rank": 96
       },
       {
         "arena": "models",
         "category": "svg",
-        "elo": 1073,
+        "elo": 1072,
         "win_rate": 40.8,
-        "rank": 87
+        "rank": 88
       },
       {
         "arena": "models",
         "category": "uicomponent",
-        "elo": 1131,
+        "elo": 1130,
         "win_rate": 46.7,
         "rank": 91
       },
       {
         "arena": "models",
         "category": "website",
-        "elo": 1215,
+        "elo": 1214,
         "win_rate": 50.2,
         "rank": 87
       }
@@ -138,7 +139,7 @@
       "economics_index": null,
       "cyber_index": null,
       "openness_index": null,
-      "multilingual_index": 0.87,
+      "multilingual_index": 87,
       "decision_index": null
     }
   },

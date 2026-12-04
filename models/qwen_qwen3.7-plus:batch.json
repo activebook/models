@@ -2,6 +2,7 @@
   "id": "qwen/qwen3.7-plus:batch",
   "canonical_slug": "qwen/qwen3.7-plus-20260602",
   "hugging_face_id": null,
+  "is_open_weight": false,
   "name": "Qwen: Qwen3.7 Plus (batch)",
   "created": 1780491783,
   "description": "Qwen3.7-Plus is a cost-effective model in Alibaba's Qwen3.7 series. It supports text and image input with text output, building on the series' text capabilities with a comprehensive upgrade to its...",
@@ -60,66 +61,73 @@
     "design_arena": [
       {
         "arena": "agents",
+        "category": "codetovideo",
+        "elo": 1075,
+        "win_rate": 37.5,
+        "rank": 31
+      },
+      {
+        "arena": "agents",
         "category": "pdf",
-        "elo": 1147,
-        "win_rate": 43.1,
-        "rank": 35
+        "elo": 1132,
+        "win_rate": 40.9,
+        "rank": 40
       },
       {
         "arena": "models",
         "category": "3d",
-        "elo": 1204,
-        "win_rate": 47.8,
+        "elo": 1202,
+        "win_rate": 47.7,
         "rank": 47
       },
       {
         "arena": "models",
         "category": "asciiart",
-        "elo": 1125,
-        "win_rate": 40.6,
-        "rank": 55
+        "elo": 1119,
+        "win_rate": 40.5,
+        "rank": 57
       },
       {
         "arena": "models",
         "category": "codecategories",
-        "elo": 1312,
+        "elo": 1311,
         "win_rate": 49.7,
-        "rank": 41
+        "rank": 42
       },
       {
         "arena": "models",
         "category": "dataviz",
-        "elo": 1271,
+        "elo": 1270,
         "win_rate": 51.3,
         "rank": 29
       },
       {
         "arena": "models",
         "category": "gamedev",
-        "elo": 1230,
-        "win_rate": 47.9,
+        "elo": 1227,
+        "win_rate": 47.7,
         "rank": 44
       },
       {
         "arena": "models",
         "category": "svg",
-        "elo": 1249,
-        "win_rate": 46.3,
+        "elo": 1247,
+        "win_rate": 46.2,
         "rank": 32
       },
       {
         "arena": "models",
         "category": "uicomponent",
-        "elo": 1245,
-        "win_rate": 48.6,
-        "rank": 45
+        "elo": 1246,
+        "win_rate": 48.8,
+        "rank": 42
       },
       {
         "arena": "models",
         "category": "website",
         "elo": 1309,
         "win_rate": 50.2,
-        "rank": 39
+        "rank": 37
       }
     ]
   },

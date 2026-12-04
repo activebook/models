@@ -2,6 +2,7 @@
   "id": "nvidia/nemotron-3-ultra-550b-a55b",
   "canonical_slug": "nvidia/nemotron-3-ultra-550b-a55b-20260604",
   "hugging_face_id": "nvidia/NVIDIA-Nemotron-3-Ultra-550B-A55B-BF16",
+  "is_open_weight": true,
   "name": "NVIDIA: Nemotron 3 Ultra",
   "created": 1780551208,
   "description": "NVIDIA Nemotron 3 Ultra is an open frontier-reasoning and orchestration model from NVIDIA, with 55B active parameters out of 550B total (MoE). Built on a hybrid Transformer-Mamba mixture-of-experts architecture, it...",
@@ -75,23 +76,23 @@
       {
         "arena": "agents",
         "category": "pdf",
-        "elo": 1097,
-        "win_rate": 34.2,
+        "elo": 1091,
+        "win_rate": 34.1,
         "rank": 44
       },
       {
         "arena": "models",
         "category": "3d",
-        "elo": 1084,
-        "win_rate": 36.9,
+        "elo": 1083,
+        "win_rate": 36.8,
         "rank": 97
       },
       {
         "arena": "models",
         "category": "asciiart",
-        "elo": 1098,
+        "elo": 1096,
         "win_rate": 39.2,
-        "rank": 64
+        "rank": 65
       },
       {
         "arena": "models",
@@ -103,35 +104,35 @@
       {
         "arena": "models",
         "category": "dataviz",
-        "elo": 1136,
+        "elo": 1135,
         "win_rate": 37.4,
-        "rank": 94
+        "rank": 95
       },
       {
         "arena": "models",
         "category": "gamedev",
-        "elo": 1101,
-        "win_rate": 34.5,
+        "elo": 1098,
+        "win_rate": 34.4,
         "rank": 93
       },
       {
         "arena": "models",
         "category": "svg",
-        "elo": 1112,
-        "win_rate": 31.8,
-        "rank": 80
+        "elo": 1111,
+        "win_rate": 31.9,
+        "rank": 81
       },
       {
         "arena": "models",
         "category": "uicomponent",
-        "elo": 1122,
-        "win_rate": 35.3,
+        "elo": 1121,
+        "win_rate": 35.4,
         "rank": 97
       },
       {
         "arena": "models",
         "category": "website",
-        "elo": 1178,
+        "elo": 1177,
         "win_rate": 34.3,
         "rank": 104
       }

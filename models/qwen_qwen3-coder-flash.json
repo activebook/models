@@ -2,6 +2,7 @@
   "id": "qwen/qwen3-coder-flash",
   "canonical_slug": "qwen/qwen3-coder-flash",
   "hugging_face_id": "",
+  "is_open_weight": false,
   "name": "Qwen: Qwen3 Coder Flash",
   "created": 1758115536,
   "description": "Qwen3 Coder Flash is Alibaba's fast and cost efficient version of their proprietary Qwen3 Coder Plus. It is a powerful coding agent model specializing in autonomous programming via tool calling...",

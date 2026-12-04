@@ -2,10 +2,11 @@
   "id": "~x-ai/grok-latest",
   "canonical_slug": "~x-ai/grok-latest",
   "alias_target": {
-    "name": "SpaceXSI: Grok 4.7",
-    "slug": "x-ai/grok-4.7"
+    "slug": "x-ai/grok-4.7",
+    "name": "SpaceXSI: Grok 4.7"
   },
   "hugging_face_id": null,
+  "is_open_weight": false,
   "name": "xAI: Grok Latest",
   "created": 1783519360,
   "description": "This model always redirects to the latest Grok model from xAI.",
@@ -26,7 +27,6 @@
   "pricing": {
     "prompt": "0.000002",
     "completion": "0.000006",
-    "web_search": "0.01",
     "input_cache_read": "0.0000005",
     "input_cache_write": "0",
     "overrides": [

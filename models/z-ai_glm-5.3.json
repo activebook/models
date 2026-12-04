@@ -2,6 +2,7 @@
   "id": "z-ai/glm-5.3",
   "canonical_slug": "z-ai/glm-5.3-20260816",
   "hugging_face_id": "zai-org/GLM-5.3",
+  "is_open_weight": true,
   "name": "Z.ai: GLM 5.3",
   "created": 1787086655,
   "description": "GLM-5.3 is a large-scale reasoning model from Z.ai, built for complex software engineering and long-horizon agent tasks. It supports text input and output with a 1M-token context window, and improves...",
@@ -43,6 +44,7 @@
     "response_format",
     "seed",
     "stop",
+    "strict_tool_schemas",
     "structured_outputs",
     "temperature",
     "tool_choice",
@@ -72,49 +74,49 @@
       {
         "arena": "agents",
         "category": "pdf",
-        "elo": 1228,
-        "win_rate": 56.7,
+        "elo": 1221,
+        "win_rate": 55.1,
         "rank": 16
       },
       {
         "arena": "models",
         "category": "3d",
-        "elo": 1279,
-        "win_rate": 55.4,
-        "rank": 24
+        "elo": 1277,
+        "win_rate": 55.3,
+        "rank": 23
       },
       {
         "arena": "models",
         "category": "asciiart",
-        "elo": 1192,
-        "win_rate": 46.3,
-        "rank": 27
+        "elo": 1189,
+        "win_rate": 46.1,
+        "rank": 29
       },
       {
         "arena": "models",
         "category": "codecategories",
-        "elo": 1336,
-        "win_rate": 52.1,
-        "rank": 26
+        "elo": 1335,
+        "win_rate": 52,
+        "rank": 25
       },
       {
         "arena": "models",
         "category": "dataviz",
-        "elo": 1246,
-        "win_rate": 50.2,
+        "elo": 1245,
+        "win_rate": 50.3,
         "rank": 41
       },
       {
         "arena": "models",
         "category": "gamedev",
-        "elo": 1271,
+        "elo": 1268,
         "win_rate": 50.4,
         "rank": 25
       },
       {
         "arena": "models",
         "category": "svg",
-        "elo": 1292,
+        "elo": 1290,
         "win_rate": 50.6,
         "rank": 21
       },
@@ -129,7 +131,7 @@
         "arena": "models",
         "category": "website",
         "elo": 1326,
-        "win_rate": 52.4,
+        "win_rate": 52.3,
         "rank": 25
       },
       {
@@ -158,7 +160,7 @@
         "category": "webapps",
         "elo": 1270,
         "win_rate": 54.2,
-        "rank": 9
+        "rank": 8
       }
     ],
     "artificial_analysis": {

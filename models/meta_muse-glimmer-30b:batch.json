@@ -2,6 +2,7 @@
   "id": "meta/muse-glimmer-30b:batch",
   "canonical_slug": "meta/muse-glimmer-30b-20260810",
   "hugging_face_id": "meta-models/Muse-Glimmer-30B",
+  "is_open_weight": true,
   "name": "Meta: Muse Glimmer 30B (batch)",
   "created": 1786302394,
   "description": "Muse Glimmer 30B is a dense, open-weight multimodal model from Meta Superintelligence Labs, distilled from Muse Spark and optimized for autonomous agents on consumer hardware. It is suited for long-horizon...",
@@ -67,52 +68,66 @@
     "design_arena": [
       {
         "arena": "agents",
+        "category": "codetovideo",
+        "elo": 927,
+        "win_rate": 20.9,
+        "rank": 33
+      },
+      {
+        "arena": "agents",
         "category": "pdf",
-        "elo": 1059,
-        "win_rate": 31.5,
-        "rank": 48
+        "elo": 1063,
+        "win_rate": 31.9,
+        "rank": 47
       },
       {
         "arena": "models",
         "category": "3d",
-        "elo": 1034,
-        "win_rate": 23.4,
-        "rank": 115
+        "elo": 1026,
+        "win_rate": 22.6,
+        "rank": 117
       },
       {
         "arena": "models",
         "category": "codecategories",
-        "elo": 1205,
-        "win_rate": 34.3,
+        "elo": 1203,
+        "win_rate": 34.1,
         "rank": 91
       },
       {
         "arena": "models",
         "category": "dataviz",
-        "elo": 1122,
-        "win_rate": 33.6,
-        "rank": 101
+        "elo": 1121,
+        "win_rate": 33.9,
+        "rank": 102
       },
       {
         "arena": "models",
         "category": "gamedev",
-        "elo": 1079,
-        "win_rate": 28,
-        "rank": 101
+        "elo": 1075,
+        "win_rate": 27.6,
+        "rank": 102
+      },
+      {
+        "arena": "models",
+        "category": "svg",
+        "elo": 1154,
+        "win_rate": 31.7,
+        "rank": 68
       },
       {
         "arena": "models",
         "category": "uicomponent",
-        "elo": 1181,
-        "win_rate": 38.7,
-        "rank": 72
+        "elo": 1182,
+        "win_rate": 38.3,
+        "rank": 70
       },
       {
         "arena": "models",
         "category": "website",
-        "elo": 1227,
-        "win_rate": 38.3,
-        "rank": 80
+        "elo": 1226,
+        "win_rate": 38.2,
+        "rank": 81
       }
     ],
     "artificial_analysis": {

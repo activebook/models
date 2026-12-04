@@ -2,6 +2,7 @@
   "id": "minimax/minimax-m3:batch",
   "canonical_slug": "minimax/minimax-m3-20260531",
   "hugging_face_id": "MiniMaxAI/Minimax-M3",
+  "is_open_weight": true,
   "name": "MiniMax: MiniMax M3 (batch)",
   "created": 1780245374,
   "description": "MiniMax-M3 is a multimodal foundation model from MiniMax. It supports text, image, and video inputs with text output, a 1M-token context window, and is suited for long-horizon agentic work, coding,...",
@@ -77,35 +78,35 @@
       {
         "arena": "agents",
         "category": "androidnative",
-        "elo": 1154,
+        "elo": 1140,
         "win_rate": 45,
         "rank": 27
       },
       {
         "arena": "agents",
         "category": "blender3d",
-        "elo": 1086,
-        "win_rate": 45,
-        "rank": 14
+        "elo": 1090,
+        "win_rate": 44.9,
+        "rank": 13
       },
       {
         "arena": "agents",
         "category": "codetovideo",
-        "elo": 1199,
-        "win_rate": 55.1,
+        "elo": 1197,
+        "win_rate": 54.8,
         "rank": 12
       },
       {
         "arena": "agents",
         "category": "fullstack",
         "elo": 1248,
-        "win_rate": 47.5,
-        "rank": 23
+        "win_rate": 47.4,
+        "rank": 24
       },
       {
         "arena": "agents",
         "category": "htmlslides",
-        "elo": 1087,
+        "elo": 1089,
         "win_rate": 47.9,
         "rank": 13
       },
@@ -113,85 +114,85 @@
         "arena": "agents",
         "category": "mobileapps",
         "elo": 1170,
-        "win_rate": 47.1,
+        "win_rate": 47,
         "rank": 30
       },
       {
         "arena": "agents",
         "category": "pdf",
-        "elo": 1263,
-        "win_rate": 59.8,
-        "rank": 6
+        "elo": 1261,
+        "win_rate": 59.4,
+        "rank": 8
       },
       {
         "arena": "agents",
         "category": "python-pptxslides",
-        "elo": 1165,
-        "win_rate": 47.3,
-        "rank": 17
+        "elo": 1166,
+        "win_rate": 47.4,
+        "rank": 16
       },
       {
         "arena": "agents",
         "category": "spreadsheet",
-        "elo": 1185,
-        "win_rate": 39.5,
-        "rank": 17
+        "elo": 1193,
+        "win_rate": 39.3,
+        "rank": 16
       },
       {
         "arena": "agents",
         "category": "webapps",
-        "elo": 1179,
-        "win_rate": 48,
+        "elo": 1175,
+        "win_rate": 47.9,
         "rank": 25
       },
       {
         "arena": "models",
         "category": "3d",
-        "elo": 1170,
+        "elo": 1169,
         "win_rate": 49.2,
         "rank": 59
       },
       {
         "arena": "models",
         "category": "asciiart",
-        "elo": 1136,
-        "win_rate": 45.5,
-        "rank": 47
+        "elo": 1134,
+        "win_rate": 45.4,
+        "rank": 48
       },
       {
         "arena": "models",
         "category": "codecategories",
-        "elo": 1288,
-        "win_rate": 50.2,
+        "elo": 1287,
+        "win_rate": 50.1,
         "rank": 50
       },
       {
         "arena": "models",
         "category": "dataviz",
-        "elo": 1223,
-        "win_rate": 50.5,
-        "rank": 52
+        "elo": 1222,
+        "win_rate": 50.4,
+        "rank": 53
       },
       {
         "arena": "models",
         "category": "gamedev",
-        "elo": 1179,
-        "win_rate": 44.6,
+        "elo": 1175,
+        "win_rate": 44.4,
         "rank": 62
       },
       {
         "arena": "models",
         "category": "svg",
-        "elo": 1198,
+        "elo": 1197,
         "win_rate": 43.5,
         "rank": 52
       },
       {
         "arena": "models",
         "category": "uicomponent",
-        "elo": 1227,
+        "elo": 1226,
         "win_rate": 49.9,
-        "rank": 50
+        "rank": 51
       },
       {
         "arena": "models",

@@ -2,6 +2,7 @@
   "id": "qwen/qwen3.7-max",
   "canonical_slug": "qwen/qwen3.7-max-20260520",
   "hugging_face_id": null,
+  "is_open_weight": false,
   "name": "Qwen: Qwen3.7 Max",
   "created": 1779376861,
   "description": "Qwen3.7-Max is the flagship model in Alibaba's Qwen3.7 series. It supports text input and output and is designed for agent-centric workloads, with particular strengths in coding, office and productivity tasks,...",
@@ -79,8 +80,8 @@
       {
         "arena": "agents",
         "category": "androidnative",
-        "elo": 1145,
-        "win_rate": 47.3,
+        "elo": 1129,
+        "win_rate": 47.4,
         "rank": 30
       },
       {
@@ -94,71 +95,71 @@
         "arena": "agents",
         "category": "fullstack",
         "elo": 1239,
-        "win_rate": 47.2,
-        "rank": 26
+        "win_rate": 47,
+        "rank": 27
       },
       {
         "arena": "agents",
         "category": "godotgamedev",
-        "elo": 1159,
-        "win_rate": 55.5,
+        "elo": 1161,
+        "win_rate": 55.3,
         "rank": 17
       },
       {
         "arena": "agents",
         "category": "htmlslides",
-        "elo": 1055,
-        "win_rate": 42.9,
+        "elo": 1056,
+        "win_rate": 43,
         "rank": 17
       },
       {
         "arena": "agents",
         "category": "mobileapps",
         "elo": 1145,
-        "win_rate": 44.5,
+        "win_rate": 44.3,
         "rank": 35
       },
       {
         "arena": "agents",
         "category": "pdf",
-        "elo": 1143,
-        "win_rate": 45.3,
-        "rank": 37
+        "elo": 1146,
+        "win_rate": 44.8,
+        "rank": 36
       },
       {
         "arena": "agents",
         "category": "python-pptxslides",
-        "elo": 1150,
-        "win_rate": 46.7,
-        "rank": 21
-      },
-      {
-        "arena": "agents",
-        "category": "spreadsheet",
-        "elo": 1076,
+        "elo": 1151,
         "win_rate": 46.8,
         "rank": 21
       },
       {
         "arena": "agents",
+        "category": "spreadsheet",
+        "elo": 1090,
+        "win_rate": 46.9,
+        "rank": 22
+      },
+      {
+        "arena": "agents",
         "category": "webapps",
-        "elo": 1174,
+        "elo": 1171,
         "win_rate": 48.1,
         "rank": 26
       },
       {
         "arena": "models",
         "category": "3d",
-        "elo": 1229,
+        "elo": 1228,
         "win_rate": 53.6,
         "rank": 35
       },
       {
         "arena": "models",
         "category": "asciiart",
-        "elo": 1189,
-        "win_rate": 52.6,
-        "rank": 29
+        "elo": 1187,
+        "win_rate": 52.5,
+        "rank": 30
       },
       {
         "arena": "models",
@@ -170,14 +171,14 @@
       {
         "arena": "models",
         "category": "dataviz",
-        "elo": 1271,
+        "elo": 1270,
         "win_rate": 53.2,
         "rank": 28
       },
       {
         "arena": "models",
         "category": "gamedev",
-        "elo": 1233,
+        "elo": 1230,
         "win_rate": 51.6,
         "rank": 41
       },
@@ -185,7 +186,7 @@
         "arena": "models",
         "category": "svg",
         "elo": 1257,
-        "win_rate": 54.4,
+        "win_rate": 54.5,
         "rank": 30
       },
       {
@@ -198,9 +199,9 @@
       {
         "arena": "models",
         "category": "website",
-        "elo": 1315,
+        "elo": 1314,
         "win_rate": 54.4,
-        "rank": 33
+        "rank": 32
       }
     ]
   },

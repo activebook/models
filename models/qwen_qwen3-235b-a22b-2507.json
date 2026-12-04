@@ -2,6 +2,7 @@
   "id": "qwen/qwen3-235b-a22b-2507",
   "canonical_slug": "qwen/qwen3-235b-a22b-07-25",
   "hugging_face_id": "Qwen/Qwen3-235B-A22B-Instruct-2507",
+  "is_open_weight": true,
   "name": "Qwen: Qwen3 235B A22B Instruct 2507",
   "created": 1753119555,
   "description": "Qwen3-235B-A22B-Instruct-2507 is a multilingual, instruction-tuned mixture-of-experts language model based on the Qwen3-235B architecture, with 22B active parameters per forward pass. It is optimized for general-purpose text generation, including instruction following,...",
@@ -65,42 +66,42 @@
       {
         "arena": "models",
         "category": "3d",
-        "elo": 943,
+        "elo": 942,
         "win_rate": 39.9,
         "rank": 126
       },
       {
         "arena": "models",
         "category": "codecategories",
-        "elo": 1078,
+        "elo": 1077,
         "win_rate": 42.5,
         "rank": 125
       },
       {
         "arena": "models",
         "category": "dataviz",
-        "elo": 1064,
+        "elo": 1063,
         "win_rate": 49,
-        "rank": 119
+        "rank": 120
       },
       {
         "arena": "models",
         "category": "gamedev",
-        "elo": 902,
+        "elo": 899,
         "win_rate": 33.1,
         "rank": 142
       },
       {
         "arena": "models",
         "category": "uicomponent",
-        "elo": 947,
+        "elo": 946,
         "win_rate": 38.3,
         "rank": 131
       },
       {
         "arena": "models",
         "category": "website",
-        "elo": 1098,
+        "elo": 1097,
         "win_rate": 43.6,
         "rank": 127
       }

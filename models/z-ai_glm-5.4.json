@@ -2,6 +2,7 @@
   "id": "z-ai/glm-5.4",
   "canonical_slug": "z-ai/glm-5.4-20261202",
   "hugging_face_id": "zai-org/GLM-5.4",
+  "is_open_weight": true,
   "name": "Z.ai: GLM 5.4",
   "created": 1796186836,
   "description": "GLM-5.4 is Z.ai's first flagship model with native vision capabilities, featuring Z.ai's first Loop Transformer architecture with enhanced reasoning and generalized coding capabilities.",

@@ -2,6 +2,7 @@
   "id": "openai/gpt-5.3-codex",
   "canonical_slug": "openai/gpt-5.3-codex-20260224",
   "hugging_face_id": "",
+  "is_open_weight": false,
   "name": "OpenAI: GPT-5.3-Codex",
   "created": 1771959164,
   "description": "GPT-5.3-Codex is OpenAI\u2019s most advanced agentic coding model, combining the frontier software engineering performance of GPT-5.2-Codex with the broader reasoning and professional knowledge capabilities of GPT-5.2. It achieves state-of-the-art results...",
@@ -71,14 +72,14 @@
         "category": "androidnative",
         "elo": 1084,
         "win_rate": 35.2,
-        "rank": 37
+        "rank": 35
       },
       {
         "arena": "agents",
         "category": "fullstack",
-        "elo": 1030,
+        "elo": 1029,
         "win_rate": 36.5,
-        "rank": 48
+        "rank": 49
       },
       {
         "arena": "agents",
@@ -97,63 +98,63 @@
       {
         "arena": "agents",
         "category": "webapps",
-        "elo": 998,
+        "elo": 995,
         "win_rate": 36.9,
         "rank": 49
       },
       {
         "arena": "models",
         "category": "3d",
-        "elo": 938,
+        "elo": 936,
         "win_rate": 31,
         "rank": 127
       },
       {
         "arena": "models",
         "category": "asciiart",
-        "elo": 1122,
+        "elo": 1121,
         "win_rate": 49.8,
         "rank": 56
       },
       {
         "arena": "models",
         "category": "codecategories",
-        "elo": 1185,
+        "elo": 1184,
         "win_rate": 47,
         "rank": 96
       },
       {
         "arena": "models",
         "category": "dataviz",
-        "elo": 1158,
+        "elo": 1157,
         "win_rate": 50.8,
-        "rank": 83
+        "rank": 84
       },
       {
         "arena": "models",
         "category": "gamedev",
-        "elo": 1131,
+        "elo": 1128,
         "win_rate": 51.3,
-        "rank": 82
+        "rank": 83
       },
       {
         "arena": "models",
         "category": "svg",
-        "elo": 1171,
+        "elo": 1170,
         "win_rate": 54,
         "rank": 65
       },
       {
         "arena": "models",
         "category": "uicomponent",
-        "elo": 1121,
+        "elo": 1120,
         "win_rate": 47.4,
         "rank": 98
       },
       {
         "arena": "models",
         "category": "website",
-        "elo": 1203,
+        "elo": 1202,
         "win_rate": 48.6,
         "rank": 94
       }

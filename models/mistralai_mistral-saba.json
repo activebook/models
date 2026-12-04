@@ -2,6 +2,7 @@
   "id": "mistralai/mistral-saba",
   "canonical_slug": "mistralai/mistral-saba-2502",
   "hugging_face_id": "",
+  "is_open_weight": false,
   "name": "Mistral: Saba",
   "created": 1739803239,
   "description": "Mistral Saba is a 24B-parameter language model specifically designed for the Middle East and South Asia, delivering accurate and contextually relevant responses while maintaining efficient performance. Trained on curated regional...",

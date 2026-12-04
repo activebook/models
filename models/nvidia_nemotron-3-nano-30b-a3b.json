@@ -2,6 +2,7 @@
   "id": "nvidia/nemotron-3-nano-30b-a3b",
   "canonical_slug": "nvidia/nemotron-3-nano-30b-a3b",
   "hugging_face_id": "nvidia/NVIDIA-Nemotron-3-Nano-30B-A3B-BF16",
+  "is_open_weight": true,
   "name": "NVIDIA: Nemotron 3 Nano 30B A3B",
   "created": 1765731275,
   "description": "NVIDIA Nemotron 3 Nano 30B A3B is a small language MoE model with highest compute efficiency and accuracy for developers to build specialized agentic AI systems. The model is fully...",
@@ -77,7 +78,7 @@
       "economics_index": null,
       "cyber_index": null,
       "openness_index": 83,
-      "multilingual_index": 0.61,
+      "multilingual_index": 61,
       "decision_index": null
     }
   },

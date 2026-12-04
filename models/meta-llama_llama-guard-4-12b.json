@@ -2,6 +2,7 @@
   "id": "meta-llama/llama-guard-4-12b",
   "canonical_slug": "meta-llama/llama-guard-4-12b",
   "hugging_face_id": "meta-llama/Llama-Guard-4-12B",
+  "is_open_weight": true,
   "name": "Meta: Llama Guard 4 12B",
   "created": 1745975193,
   "description": "Llama Guard 4 is a Llama 4 Scout-derived multimodal pretrained model, fine-tuned for content safety classification. Similar to previous versions, it can be used to classify content in both LLM...",

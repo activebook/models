@@ -2,6 +2,7 @@
   "id": "mistralai/ministral-8b-2512",
   "canonical_slug": "mistralai/ministral-8b-2512",
   "hugging_face_id": "mistralai/Ministral-3-8B-Instruct-2512",
+  "is_open_weight": true,
   "name": "Mistral: Ministral 3 8B 2512",
   "created": 1764681654,
   "description": "A balanced model in the Ministral 3 family, Ministral 3 8B is a powerful, efficient tiny language model with vision capabilities.",
@@ -64,28 +65,28 @@
       {
         "arena": "models",
         "category": "3d",
-        "elo": 988,
+        "elo": 986,
         "win_rate": 46.2,
         "rank": 121
       },
       {
         "arena": "models",
         "category": "codecategories",
-        "elo": 1094,
+        "elo": 1093,
         "win_rate": 42.9,
         "rank": 124
       },
       {
         "arena": "models",
         "category": "gamedev",
-        "elo": 957,
+        "elo": 954,
         "win_rate": 38.7,
         "rank": 133
       },
       {
         "arena": "models",
         "category": "website",
-        "elo": 1105,
+        "elo": 1104,
         "win_rate": 42.9,
         "rank": 125
       }
@@ -102,7 +103,7 @@
       "economics_index": null,
       "cyber_index": null,
       "openness_index": 39,
-      "multilingual_index": 0.66,
+      "multilingual_index": 66,
       "decision_index": null
     }
   }

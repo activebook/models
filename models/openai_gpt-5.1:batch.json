@@ -2,6 +2,7 @@
   "id": "openai/gpt-5.1:batch",
   "canonical_slug": "openai/gpt-5.1-20251113",
   "hugging_face_id": "",
+  "is_open_weight": false,
   "name": "OpenAI: GPT-5.1 (batch)",
   "created": 1763060305,
   "description": "GPT-5.1 is the latest frontier-grade model in the GPT-5 series, offering stronger general-purpose reasoning, improved instruction adherence, and a more natural conversational style compared to GPT-5. It uses adaptive reasoning...",
@@ -65,58 +66,58 @@
       {
         "arena": "models",
         "category": "3d",
-        "elo": 990,
+        "elo": 988,
         "win_rate": 39.5,
         "rank": 120
       },
       {
         "arena": "models",
         "category": "asciiart",
-        "elo": 1100,
+        "elo": 1098,
         "win_rate": 48.4,
-        "rank": 63
+        "rank": 64
       },
       {
         "arena": "models",
         "category": "codecategories",
-        "elo": 1210,
+        "elo": 1209,
         "win_rate": 52.8,
         "rank": 83
       },
       {
         "arena": "models",
         "category": "dataviz",
-        "elo": 1200,
+        "elo": 1199,
         "win_rate": 58.3,
-        "rank": 65
+        "rank": 67
       },
       {
         "arena": "models",
         "category": "gamedev",
-        "elo": 1152,
+        "elo": 1149,
         "win_rate": 56.4,
         "rank": 71
       },
       {
         "arena": "models",
         "category": "svg",
-        "elo": 1190,
+        "elo": 1189,
         "win_rate": 57.3,
         "rank": 56
       },
       {
         "arena": "models",
         "category": "uicomponent",
-        "elo": 1151,
+        "elo": 1150,
         "win_rate": 53.1,
         "rank": 81
       },
       {
         "arena": "models",
         "category": "website",
-        "elo": 1227,
+        "elo": 1226,
         "win_rate": 54.1,
-        "rank": 79
+        "rank": 80
       }
     ],
     "artificial_analysis": {
@@ -131,7 +132,7 @@
       "economics_index": null,
       "cyber_index": null,
       "openness_index": 6,
-      "multilingual_index": 0.91,
+      "multilingual_index": 91,
       "decision_index": null
     }
   },

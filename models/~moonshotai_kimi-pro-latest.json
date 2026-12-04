@@ -2,10 +2,11 @@
   "id": "~moonshotai/kimi-pro-latest",
   "canonical_slug": "~moonshotai/kimi-pro-latest",
   "alias_target": {
-    "name": "MoonshotAI: Kimi K3.1 Pro",
-    "slug": "moonshotai/kimi-k3.1-pro"
+    "slug": "moonshotai/kimi-k3.1-pro",
+    "name": "MoonshotAI: Kimi K3.1 Pro"
   },
   "hugging_face_id": null,
+  "is_open_weight": false,
   "name": "MoonshotAI: Kimi Pro Latest",
   "created": 1796047803,
   "description": "This model always redirects to the latest model in the Kimi Pro family.",

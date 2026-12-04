@@ -2,6 +2,7 @@
   "id": "deepseek/deepseek-chat",
   "canonical_slug": "deepseek/deepseek-chat-v3",
   "hugging_face_id": "deepseek-ai/DeepSeek-V3",
+  "is_open_weight": true,
   "name": "DeepSeek: DeepSeek V3",
   "created": 1735241320,
   "description": "DeepSeek-V3 is the latest model from the DeepSeek team, building upon the instruction following and coding abilities of the previous versions. Pre-trained on nearly 15 trillion tokens, the reported evaluations...",
@@ -62,49 +63,49 @@
       {
         "arena": "models",
         "category": "3d",
-        "elo": 1054,
+        "elo": 1052,
         "win_rate": 51.6,
         "rank": 103
       },
       {
         "arena": "models",
         "category": "codecategories",
-        "elo": 1150,
+        "elo": 1149,
         "win_rate": 48.4,
-        "rank": 112
+        "rank": 113
       },
       {
         "arena": "models",
         "category": "dataviz",
-        "elo": 1086,
+        "elo": 1085,
         "win_rate": 50.2,
-        "rank": 114
+        "rank": 115
       },
       {
         "arena": "models",
         "category": "gamedev",
-        "elo": 1017,
+        "elo": 1014,
         "win_rate": 43.2,
         "rank": 123
       },
       {
         "arena": "models",
         "category": "svg",
-        "elo": 1017,
+        "elo": 1016,
         "win_rate": 38.8,
-        "rank": 101
+        "rank": 102
       },
       {
         "arena": "models",
         "category": "uicomponent",
-        "elo": 1075,
+        "elo": 1074,
         "win_rate": 52.6,
-        "rank": 111
+        "rank": 110
       },
       {
         "arena": "models",
         "category": "website",
-        "elo": 1160,
+        "elo": 1159,
         "win_rate": 48.5,
         "rank": 110
       }

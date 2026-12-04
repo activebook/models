@@ -2,6 +2,7 @@
   "id": "google/gemma-4-31b-it:free",
   "canonical_slug": "google/gemma-4-31b-it-20260402",
   "hugging_face_id": "google/gemma-4-31B-it",
+  "is_open_weight": true,
   "name": "Google: Gemma 4 31B (free)",
   "created": 1775148486,
   "description": "Gemma 4 31B Instruct is Google DeepMind's 30.7B dense multimodal model supporting text and image input with text output. Features a 256K token context window, configurable thinking/reasoning mode, native function...",

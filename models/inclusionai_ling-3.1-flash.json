@@ -2,6 +2,7 @@
   "id": "inclusionai/ling-3.1-flash",
   "canonical_slug": "inclusionai/ling-3.1-flash-20261002",
   "hugging_face_id": "inclusionAI/Ling-3.1-flash",
+  "is_open_weight": true,
   "name": "inclusionAI: Ling 3.1 Flash",
   "created": 1790950024,
   "description": "Ling 3.1 Flash is a hybrid reasoning mixture-of-experts model from inclusionAI, with 25B active parameters out of 560B total.",

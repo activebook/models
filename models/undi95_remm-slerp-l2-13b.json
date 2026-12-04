@@ -2,6 +2,7 @@
   "id": "undi95/remm-slerp-l2-13b",
   "canonical_slug": "undi95/remm-slerp-l2-13b",
   "hugging_face_id": "Undi95/ReMM-SLERP-L2-13B",
+  "is_open_weight": true,
   "name": "ReMM SLERP 13B",
   "created": 1689984000,
   "description": "A recreation trial of the original MythoMax-L2-B13 but with updated models. #merge",

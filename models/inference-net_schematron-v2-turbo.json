@@ -2,6 +2,7 @@
   "id": "inference-net/schematron-v2-turbo",
   "canonical_slug": "inference-net/schematron-v2-turbo-20260902",
   "hugging_face_id": "inference-net/schematron-v2-granite-4.0-h-micro",
+  "is_open_weight": true,
   "name": "Inference.net: Schematron V2 Turbo",
   "created": 1789176949,
   "description": "Schematron V2 Turbo is a 3B-parameter HTML-to-JSON extraction model from Inference.net. It prioritizes throughput for high-volume extraction workloads. Extraction instructions must be supplied through a JSON schema in response_format rather...",

@@ -2,6 +2,7 @@
   "id": "moonshotai/kimi-k3.1-pro:batch",
   "canonical_slug": "moonshotai/kimi-k3.1-pro-20261023",
   "hugging_face_id": "moonshotai/Kimi-K3.1-Pro",
+  "is_open_weight": true,
   "name": "MoonshotAI: Kimi K3.1 Pro (batch)",
   "created": 1792778188,
   "description": "Kimi K3.1 Pro is Moonshot AI's flagship open-weight multimodal reasoning model and a post-trained successor to Kimi K3, with a 1M-token context window. It is built for long-horizon coding, 3D...",
@@ -67,9 +68,9 @@
       {
         "arena": "agents",
         "category": "androidnative",
-        "elo": 1162,
+        "elo": 1149,
         "win_rate": 44.9,
-        "rank": 26
+        "rank": 25
       },
       {
         "arena": "agents",
@@ -81,98 +82,98 @@
       {
         "arena": "agents",
         "category": "fullstack",
-        "elo": 1392,
+        "elo": 1391,
         "win_rate": 61.5,
         "rank": 4
       },
       {
         "arena": "agents",
         "category": "mobileapps",
-        "elo": 1264,
+        "elo": 1266,
         "win_rate": 59.6,
         "rank": 6
       },
       {
         "arena": "agents",
         "category": "pdf",
-        "elo": 1235,
-        "win_rate": 56.6,
-        "rank": 15
+        "elo": 1240,
+        "win_rate": 57.1,
+        "rank": 14
       },
       {
         "arena": "agents",
         "category": "python-pptxslides",
-        "elo": 1284,
+        "elo": 1285,
         "win_rate": 60.6,
         "rank": 3
       },
       {
         "arena": "agents",
         "category": "spreadsheet",
-        "elo": 1323,
+        "elo": 1329,
         "win_rate": 62.4,
         "rank": 4
       },
       {
         "arena": "agents",
         "category": "webapps",
-        "elo": 1292,
-        "win_rate": 60.2,
+        "elo": 1288,
+        "win_rate": 60,
         "rank": 5
       },
       {
         "arena": "models",
         "category": "3d",
-        "elo": 1420,
-        "win_rate": 68,
+        "elo": 1413,
+        "win_rate": 67.1,
         "rank": 7
       },
       {
         "arena": "models",
         "category": "asciiart",
-        "elo": 1287,
+        "elo": 1291,
         "win_rate": 57,
-        "rank": 10
+        "rank": 11
       },
       {
         "arena": "models",
         "category": "codecategories",
-        "elo": 1403,
-        "win_rate": 59.6,
+        "elo": 1402,
+        "win_rate": 59.4,
         "rank": 10
       },
       {
         "arena": "models",
         "category": "dataviz",
-        "elo": 1303,
-        "win_rate": 56.8,
+        "elo": 1301,
+        "win_rate": 56.6,
         "rank": 16
       },
       {
         "arena": "models",
         "category": "gamedev",
-        "elo": 1379,
-        "win_rate": 61.9,
+        "elo": 1376,
+        "win_rate": 61.8,
         "rank": 8
       },
       {
         "arena": "models",
         "category": "svg",
-        "elo": 1369,
-        "win_rate": 60.6,
+        "elo": 1366,
+        "win_rate": 60.4,
         "rank": 5
       },
       {
         "arena": "models",
         "category": "uicomponent",
-        "elo": 1361,
-        "win_rate": 62.5,
+        "elo": 1356,
+        "win_rate": 61.8,
         "rank": 5
       },
       {
         "arena": "models",
         "category": "website",
-        "elo": 1368,
+        "elo": 1369,
         "win_rate": 57.4,
         "rank": 10
       }

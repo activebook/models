@@ -2,6 +2,7 @@
   "id": "mistralai/voxtral-small-24b-2507",
   "canonical_slug": "mistralai/voxtral-small-24b-2507",
   "hugging_face_id": "mistralai/Voxtral-Small-24B-2507",
+  "is_open_weight": true,
   "name": "Mistral: Voxtral Small 24B 2507",
   "created": 1761835144,
   "description": "Voxtral Small is an enhancement of Mistral Small 3, incorporating state-of-the-art audio input capabilities while retaining best-in-class text performance. It excels at speech transcription, translation and audio understanding. Input audio...",

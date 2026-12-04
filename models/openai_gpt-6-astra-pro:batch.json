@@ -2,6 +2,7 @@
   "id": "openai/gpt-6-astra-pro:batch",
   "canonical_slug": "openai/gpt-6-astra-pro-20260903",
   "hugging_face_id": null,
+  "is_open_weight": false,
   "name": "OpenAI: GPT-6 Astra Pro (batch)",
   "created": 1788552835,
   "description": "GPT-6 Astra Pro is the same underlying model as [GPT-6 Astra](https://openrouter.ai/openai/gpt-6-astra), served with `reasoning.mode` set to `pro` for higher-quality responses on complex tasks. **Cost note:** pro mode spends far more...",

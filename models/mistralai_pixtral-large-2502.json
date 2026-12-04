@@ -2,6 +2,7 @@
   "id": "mistralai/pixtral-large-2502",
   "canonical_slug": "mistralai/pixtral-large-2502",
   "hugging_face_id": null,
+  "is_open_weight": false,
   "name": "Mistral: Pixtral Large 2502",
   "created": 1795135865,
   "description": "Pixtral Large 2502 is the February 2025 version of Mistral AI's large multimodal model, following [Pixtral Large 2411](https://openrouter.ai/mistralai/pixtral-large-2411). It accepts text and image input, including documents, charts, and natural images,...",

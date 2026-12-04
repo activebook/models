@@ -2,6 +2,7 @@
   "id": "openai/gpt-4.1-nano",
   "canonical_slug": "openai/gpt-4.1-nano-2025-04-14",
   "hugging_face_id": "",
+  "is_open_weight": false,
   "name": "OpenAI: GPT-4.1 Nano",
   "created": 1744651369,
   "description": "For tasks that demand low latency, GPT\u20114.1 nano is the fastest and cheapest model in the GPT-4.1 series. It delivers exceptional performance at a small size with its 1 million...",
@@ -22,7 +23,6 @@
   "pricing": {
     "prompt": "0.0000001",
     "completion": "0.0000004",
-    "web_search": "0.01",
     "input_cache_read": "0.00000003"
   },
   "top_provider": {
@@ -59,42 +59,42 @@
       {
         "arena": "models",
         "category": "3d",
-        "elo": 887,
+        "elo": 885,
         "win_rate": 46,
         "rank": 133
       },
       {
         "arena": "models",
         "category": "codecategories",
-        "elo": 1004,
+        "elo": 1003,
         "win_rate": 47.3,
         "rank": 140
       },
       {
         "arena": "models",
         "category": "dataviz",
-        "elo": 885,
+        "elo": 884,
         "win_rate": 41.1,
-        "rank": 140
+        "rank": 141
       },
       {
         "arena": "models",
         "category": "gamedev",
-        "elo": 936,
+        "elo": 933,
         "win_rate": 49.6,
-        "rank": 138
+        "rank": 139
       },
       {
         "arena": "models",
         "category": "uicomponent",
-        "elo": 898,
+        "elo": 897,
         "win_rate": 43.9,
         "rank": 139
       },
       {
         "arena": "models",
         "category": "website",
-        "elo": 1013,
+        "elo": 1012,
         "win_rate": 48.1,
         "rank": 142
       }

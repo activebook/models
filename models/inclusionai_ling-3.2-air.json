@@ -2,6 +2,7 @@
   "id": "inclusionai/ling-3.2-air",
   "canonical_slug": "inclusionai/ling-3.2-air-20261125",
   "hugging_face_id": "inclusionAI/Ling-3.2-air",
+  "is_open_weight": true,
   "name": "inclusionAI: Ling 3.2 Air",
   "created": 1795589560,
   "description": "Ling-3.2-air is an open-weight, native multimodal model from inclusionAI designed to combine computational efficiency with strong reasoning, workflow automation, and professional document understanding. It employs a hybrid-linear Mixture-of-Experts (MoE) architecture...",

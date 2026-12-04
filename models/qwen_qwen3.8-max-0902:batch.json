@@ -2,6 +2,7 @@
   "id": "qwen/qwen3.8-max-0902:batch",
   "canonical_slug": "qwen/qwen3.8-max-20260902",
   "hugging_face_id": null,
+  "is_open_weight": false,
   "name": "Qwen: Qwen3.8 Max (0902) (batch)",
   "created": 1788469704,
   "description": "Qwen3.8 Max 0902 is an updated snapshot of Qwen3.8 Max from Alibaba's Qwen team. It is a 2.4-trillion-parameter mixture-of-experts model that accepts text, image, and video input and returns text,...",

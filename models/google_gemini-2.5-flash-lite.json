@@ -2,6 +2,7 @@
   "id": "google/gemini-2.5-flash-lite",
   "canonical_slug": "google/gemini-2.5-flash-lite",
   "hugging_face_id": "",
+  "is_open_weight": false,
   "name": "Google: Gemini 2.5 Flash Lite",
   "created": 1753200276,
   "description": "Gemini 2.5 Flash-Lite is a lightweight reasoning model in the Gemini 2.5 family, optimized for ultra-low latency and cost efficiency. It offers improved throughput, faster token generation, and better performance...",
@@ -82,7 +83,7 @@
       "economics_index": null,
       "cyber_index": null,
       "openness_index": 6,
-      "multilingual_index": 0.84,
+      "multilingual_index": 84,
       "decision_index": null
     }
   },

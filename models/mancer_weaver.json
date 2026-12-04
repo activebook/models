@@ -2,6 +2,7 @@
   "id": "mancer/weaver",
   "canonical_slug": "mancer/weaver",
   "hugging_face_id": null,
+  "is_open_weight": false,
   "name": "Mancer: Weaver (alpha)",
   "created": 1690934400,
   "description": "An attempt to recreate Claude-style verbosity, but don't expect the same level of coherence or memory. Meant for use in roleplay/narrative situations.",

@@ -2,6 +2,7 @@
   "id": "scaledown/extract",
   "canonical_slug": "scaledown/extract-20260928",
   "hugging_face_id": null,
+  "is_open_weight": false,
   "name": "ScaleDown: Extract",
   "created": 1791893351,
   "description": "Extract is a description-driven entity extraction model from ScaleDown. Instead of a fixed set of entity types, callers describe the fields they want in plain English through `provider.options.scaledown.entities`, and the...",

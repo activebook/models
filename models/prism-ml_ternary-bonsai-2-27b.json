@@ -2,6 +2,7 @@
   "id": "prism-ml/ternary-bonsai-2-27b",
   "canonical_slug": "prism-ml/ternary-bonsai-2-27b-20260918",
   "hugging_face_id": "prism-ml/Ternary-Bonsai-2-27B-gguf",
+  "is_open_weight": true,
   "name": "PrismML: Ternary Bonsai 2 27B",
   "created": 1789754046,
   "description": "Bonsai 2 27B is a 27B-parameter reasoning model from PrismML derived from Qwen3.8-27B. It supports coding, mathematics, tool calling, and image understanding with a 262K-token context window. Ternary compression shrinks...",

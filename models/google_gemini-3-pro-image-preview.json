@@ -2,6 +2,7 @@
   "id": "google/gemini-3-pro-image-preview",
   "canonical_slug": "google/gemini-3-pro-image-preview-20251120",
   "hugging_face_id": "",
+  "is_open_weight": false,
   "name": "Google: Nano Banana Pro (Gemini 3 Pro Image Preview)",
   "created": 1763653797,
   "description": "Nano Banana Pro is Google\u2019s most advanced image-generation and editing model, built on Gemini 3 Pro. It extends the original Nano Banana with significantly improved multimodal reasoning, real-world grounding, and...",

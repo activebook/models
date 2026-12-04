@@ -2,10 +2,11 @@
   "id": "~openai/gpt-sol-latest",
   "canonical_slug": "~openai/gpt-sol-latest",
   "alias_target": {
-    "name": "OpenAI: GPT-6.2 Sol",
-    "slug": "openai/gpt-6.2-sol"
+    "slug": "openai/gpt-6.2-sol",
+    "name": "OpenAI: GPT-6.2 Sol"
   },
   "hugging_face_id": null,
+  "is_open_weight": false,
   "name": "OpenAI: GPT Sol Latest",
   "created": 1789130928,
   "description": "This model always redirects to the latest model in the GPT Sol family.",
@@ -26,7 +27,6 @@
   "pricing": {
     "prompt": "0.000002",
     "completion": "0.00001",
-    "web_search": "0.01",
     "input_cache_read": "0.0000001",
     "input_cache_write": "0.0000025",
     "overrides": [

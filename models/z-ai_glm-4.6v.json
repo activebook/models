@@ -2,6 +2,7 @@
   "id": "z-ai/glm-4.6v",
   "canonical_slug": "z-ai/glm-4.6-20251208",
   "hugging_face_id": "zai-org/GLM-4.6V",
+  "is_open_weight": true,
   "name": "Z.ai: GLM 4.6V",
   "created": 1765207462,
   "description": "GLM-4.6V is a large multimodal model designed for high-fidelity visual understanding and long-context reasoning across images, documents, and mixed media. It supports up to 128K tokens, processes complex page layouts...",
@@ -71,7 +72,7 @@
       "economics_index": null,
       "cyber_index": null,
       "openness_index": null,
-      "multilingual_index": 0.81,
+      "multilingual_index": 81,
       "decision_index": null
     }
   },

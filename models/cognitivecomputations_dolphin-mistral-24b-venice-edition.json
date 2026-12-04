@@ -2,6 +2,7 @@
   "id": "cognitivecomputations/dolphin-mistral-24b-venice-edition",
   "canonical_slug": "venice/uncensored",
   "hugging_face_id": "cognitivecomputations/Dolphin-Mistral-24B-Venice-Edition",
+  "is_open_weight": true,
   "name": "Venice: Uncensored",
   "created": 1752094966,
   "description": "Venice Uncensored Dolphin Mistral 24B Venice Edition is a fine-tuned variant of Mistral-Small-24B-Instruct-2501, developed by dphn.ai in collaboration with Venice.ai. This model is designed as an \u201cuncensored\u201d instruct-tuned LLM, preserving...",

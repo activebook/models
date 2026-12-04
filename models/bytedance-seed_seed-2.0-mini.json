@@ -2,6 +2,7 @@
   "id": "bytedance-seed/seed-2.0-mini",
   "canonical_slug": "bytedance-seed/seed-2.0-mini-20260224",
   "hugging_face_id": "",
+  "is_open_weight": false,
   "name": "ByteDance Seed: Seed-2.0-Mini",
   "created": 1772131107,
   "description": "Seed-2.0-mini targets latency-sensitive, high-concurrency, and cost-sensitive scenarios, emphasizing fast response and flexible inference deployment. It delivers performance comparable to ByteDance-Seed-1.6, supports 256k context, four reasoning effort modes (minimal/low/medium/high), multimodal understanding,...",

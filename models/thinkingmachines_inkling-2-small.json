@@ -2,6 +2,7 @@
   "id": "thinkingmachines/inkling-2-small",
   "canonical_slug": "thinkingmachines/inkling-2-small-20261107",
   "hugging_face_id": "thinkingmachines/Inkling-2-Small",
+  "is_open_weight": true,
   "name": "Thinking Machines: Inkling 2 Small",
   "created": 1794261847,
   "description": "Inkling 2 Small is an open-weight multimodal mixture-of-experts reasoning model from Thinking Machines Lab, with 17B active parameters out of 594B total. It is the first model in the second...",

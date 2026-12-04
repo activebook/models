@@ -2,10 +2,11 @@
   "id": "~google/gemini-neon-latest",
   "canonical_slug": "~google/gemini-neon-latest",
   "alias_target": {
-    "name": "Google: Gemini 4 Neon",
-    "slug": "google/gemini-4-neon"
+    "slug": "google/gemini-4-neon",
+    "name": "Google: Gemini 4 Neon"
   },
   "hugging_face_id": null,
+  "is_open_weight": false,
   "name": "Google: Gemini Neon Latest",
   "created": 1796075579,
   "description": "This model always redirects to the latest model in the Gemini Neon family.",

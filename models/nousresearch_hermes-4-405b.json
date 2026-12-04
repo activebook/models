@@ -2,6 +2,7 @@
   "id": "nousresearch/hermes-4-405b",
   "canonical_slug": "nousresearch/hermes-4-405b",
   "hugging_face_id": "NousResearch/Hermes-4-405B",
+  "is_open_weight": true,
   "name": "Nous: Hermes 4 405B",
   "created": 1756235463,
   "description": "Hermes 4 is a large-scale reasoning model built on Meta-Llama-3.1-405B and released by Nous Research. It introduces a hybrid reasoning mode, where the model can choose to deliberate internally with...",

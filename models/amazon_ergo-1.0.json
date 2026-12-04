@@ -2,6 +2,7 @@
   "id": "amazon/ergo-1.0",
   "canonical_slug": "amazon/ergo-1.0-20261201",
   "hugging_face_id": "Amazon-FMR/Ergo",
+  "is_open_weight": true,
   "name": "Amazon Ergo",
   "created": 1796147413,
   "description": "Amazon Ergo is an open-weight agentic reasoning model built for enterprise agent and software development work. It is a mixture-of-experts transformer with 1.1T total and 55B active parameters. The weights...",
@@ -20,7 +21,6 @@
   "pricing": {
     "prompt": "0.000001",
     "completion": "0.000003",
-    "web_search": "0.01",
     "input_cache_read": "0.00000003"
   },
   "top_provider": {
@@ -64,6 +64,24 @@
     "/api/v1/messages",
     "/api/v1/responses"
   ],
+  "benchmarks": {
+    "design_arena": [],
+    "artificial_analysis": {
+      "intelligence_index": 38,
+      "coding_index": null,
+      "agentic_index": null,
+      "finance_and_accounting_index": 48,
+      "strategy_and_ops_index": 52,
+      "legal_index": 42,
+      "healthcare_and_medical_index": 46,
+      "engineering_index": 43,
+      "economics_index": 41,
+      "cyber_index": null,
+      "openness_index": 33,
+      "multilingual_index": null,
+      "decision_index": null
+    }
+  },
   "reasoning": {
     "mandatory": true,
     "default_enabled": true

@@ -2,6 +2,7 @@
   "id": "relace/relace-apply-3",
   "canonical_slug": "relace/relace-apply-3",
   "hugging_face_id": "",
+  "is_open_weight": false,
   "name": "Relace: Relace Apply 3",
   "created": 1758891572,
   "description": "Relace Apply 3 is a specialized code-patching LLM that merges AI-suggested edits straight into your source files. It can apply updates from GPT-4o, Claude, and others into your files at...",

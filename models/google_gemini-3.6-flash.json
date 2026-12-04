@@ -2,6 +2,7 @@
   "id": "google/gemini-3.6-flash",
   "canonical_slug": "google/gemini-3.6-flash-20260721",
   "hugging_face_id": null,
+  "is_open_weight": false,
   "name": "Google: Gemini 3.6 Flash",
   "created": 1784646733,
   "description": "Gemini 3.6 Flash is a high-efficiency model from Google for coding, agentic workflows, and web and app development. It is designed to produce polished outputs with fewer unnecessary edits and...",
@@ -84,35 +85,35 @@
       {
         "arena": "agents",
         "category": "androidnative",
-        "elo": 1193,
-        "win_rate": 53.5,
-        "rank": 15
+        "elo": 1178,
+        "win_rate": 53.4,
+        "rank": 16
       },
       {
         "arena": "agents",
         "category": "blender3d",
-        "elo": 1033,
-        "win_rate": 42.7,
-        "rank": 17
+        "elo": 1032,
+        "win_rate": 41.3,
+        "rank": 18
       },
       {
         "arena": "agents",
         "category": "codetovideo",
-        "elo": 1115,
-        "win_rate": 43.5,
-        "rank": 22
+        "elo": 1113,
+        "win_rate": 42.6,
+        "rank": 23
       },
       {
         "arena": "agents",
         "category": "fullstack",
         "elo": 1225,
-        "win_rate": 43.5,
-        "rank": 27
+        "win_rate": 43.3,
+        "rank": 28
       },
       {
         "arena": "agents",
         "category": "htmlslides",
-        "elo": 1049,
+        "elo": 1050,
         "win_rate": 42.1,
         "rank": 19
       },
@@ -120,85 +121,85 @@
         "arena": "agents",
         "category": "mobileapps",
         "elo": 1186,
-        "win_rate": 49.4,
+        "win_rate": 49.2,
         "rank": 26
       },
       {
         "arena": "agents",
         "category": "pdf",
-        "elo": 1154,
-        "win_rate": 43.7,
-        "rank": 32
+        "elo": 1159,
+        "win_rate": 44.5,
+        "rank": 31
       },
       {
         "arena": "agents",
         "category": "python-pptxslides",
-        "elo": 1100,
-        "win_rate": 39,
+        "elo": 1099,
+        "win_rate": 38.9,
         "rank": 26
       },
       {
         "arena": "agents",
         "category": "spreadsheet",
-        "elo": 1045,
-        "win_rate": 26.8,
+        "elo": 1046,
+        "win_rate": 26.4,
         "rank": 27
       },
       {
         "arena": "agents",
         "category": "webapps",
-        "elo": 1164,
-        "win_rate": 44.9,
+        "elo": 1160,
+        "win_rate": 44.7,
         "rank": 30
       },
       {
         "arena": "models",
         "category": "3d",
-        "elo": 1235,
-        "win_rate": 52.2,
-        "rank": 33
+        "elo": 1233,
+        "win_rate": 52.1,
+        "rank": 32
       },
       {
         "arena": "models",
         "category": "asciiart",
-        "elo": 1248,
-        "win_rate": 53.5,
-        "rank": 18
+        "elo": 1246,
+        "win_rate": 53.3,
+        "rank": 19
       },
       {
         "arena": "models",
         "category": "codecategories",
-        "elo": 1333,
-        "win_rate": 52.6,
+        "elo": 1332,
+        "win_rate": 52.5,
         "rank": 27
       },
       {
         "arena": "models",
         "category": "dataviz",
-        "elo": 1284,
+        "elo": 1283,
         "win_rate": 52.3,
         "rank": 20
       },
       {
         "arena": "models",
         "category": "gamedev",
-        "elo": 1236,
+        "elo": 1233,
         "win_rate": 50.3,
         "rank": 38
       },
       {
         "arena": "models",
         "category": "uicomponent",
-        "elo": 1280,
+        "elo": 1279,
         "win_rate": 53.4,
-        "rank": 26
+        "rank": 27
       },
       {
         "arena": "models",
         "category": "website",
-        "elo": 1340,
-        "win_rate": 54.1,
-        "rank": 21
+        "elo": 1339,
+        "win_rate": 54,
+        "rank": 20
       }
     ]
   },

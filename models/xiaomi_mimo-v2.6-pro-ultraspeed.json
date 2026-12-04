@@ -2,6 +2,7 @@
   "id": "xiaomi/mimo-v2.6-pro-ultraspeed",
   "canonical_slug": "xiaomi/mimo-v2.6-pro-ultraspeed-20260921",
   "hugging_face_id": null,
+  "is_open_weight": false,
   "name": "Xiaomi: MiMo-V2.6-Pro-UltraSpeed",
   "created": 1790021267,
   "description": "MiMo-V2.6-Pro-UltraSpeed is the fast speed edition of Xiaomi's flagship foundation model, MiMo-V2.6-Pro. Built from the same 1T MiMo-V2.6-Pro checkpoint, it matches the original model in quality while delivering roughly 10x...",

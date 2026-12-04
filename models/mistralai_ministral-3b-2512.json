@@ -2,6 +2,7 @@
   "id": "mistralai/ministral-3b-2512",
   "canonical_slug": "mistralai/ministral-3b-2512",
   "hugging_face_id": "mistralai/Ministral-3-3B-Instruct-2512",
+  "is_open_weight": true,
   "name": "Mistral: Ministral 3 3B 2512",
   "created": 1764681560,
   "description": "The smallest model in the Ministral 3 family, Ministral 3 3B is a powerful, efficient tiny language model with vision capabilities.",
@@ -64,28 +65,28 @@
       {
         "arena": "models",
         "category": "3d",
-        "elo": 919,
+        "elo": 918,
         "win_rate": 35.9,
         "rank": 131
       },
       {
         "arena": "models",
         "category": "codecategories",
-        "elo": 1051,
+        "elo": 1050,
         "win_rate": 37.3,
         "rank": 132
       },
       {
         "arena": "models",
         "category": "gamedev",
-        "elo": 915,
+        "elo": 912,
         "win_rate": 33,
         "rank": 141
       },
       {
         "arena": "models",
         "category": "website",
-        "elo": 1068,
+        "elo": 1067,
         "win_rate": 38.2,
         "rank": 133
       }
@@ -102,7 +103,7 @@
       "economics_index": null,
       "cyber_index": null,
       "openness_index": 39,
-      "multilingual_index": 0.57,
+      "multilingual_index": 57,
       "decision_index": null
     }
   }

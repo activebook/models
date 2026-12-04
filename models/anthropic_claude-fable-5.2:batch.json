@@ -2,6 +2,7 @@
   "id": "anthropic/claude-fable-5.2:batch",
   "canonical_slug": "anthropic/claude-fable-5.2-20261109",
   "hugging_face_id": null,
+  "is_open_weight": false,
   "name": "Anthropic: Claude Fable 5.2 (batch)",
   "created": 1794253781,
   "description": "Claude Fable 5.2 is Anthropic's most capable model for the most demanding technical work, with gains over Fable 5.1 in coding, reasoning, and vision. In prerelease testing it completed otherwise-infeasible...",
@@ -60,86 +61,86 @@
       {
         "arena": "agents",
         "category": "androidnative",
-        "elo": 1356,
-        "win_rate": 69.9,
+        "elo": 1362,
+        "win_rate": 70,
         "rank": 2
       },
       {
         "arena": "agents",
         "category": "codetovideo",
         "elo": 1455,
-        "win_rate": 83.2,
+        "win_rate": 83.1,
         "rank": 1
       },
       {
         "arena": "agents",
         "category": "fullstack",
-        "elo": 1469,
+        "elo": 1471,
         "win_rate": 72.4,
         "rank": 1
       },
       {
         "arena": "agents",
         "category": "mobileapps",
-        "elo": 1319,
+        "elo": 1323,
         "win_rate": 65.7,
         "rank": 2
       },
       {
         "arena": "agents",
         "category": "pdf",
-        "elo": 1315,
-        "win_rate": 66,
-        "rank": 2
+        "elo": 1310,
+        "win_rate": 65.3,
+        "rank": 3
       },
       {
         "arena": "agents",
         "category": "spreadsheet",
-        "elo": 1423,
+        "elo": 1429,
         "win_rate": 73.7,
         "rank": 1
       },
       {
         "arena": "agents",
         "category": "webapps",
-        "elo": 1333,
-        "win_rate": 64.7,
+        "elo": 1329,
+        "win_rate": 64.2,
         "rank": 1
       },
       {
         "arena": "models",
         "category": "3d",
         "elo": 1500,
-        "win_rate": 74.3,
+        "win_rate": 74,
         "rank": 1
       },
       {
         "arena": "models",
         "category": "codecategories",
-        "elo": 1462,
-        "win_rate": 66.2,
+        "elo": 1460,
+        "win_rate": 65.7,
         "rank": 1
       },
       {
         "arena": "models",
         "category": "gamedev",
-        "elo": 1540,
-        "win_rate": 79.4,
+        "elo": 1528,
+        "win_rate": 78.3,
         "rank": 1
       },
       {
         "arena": "models",
         "category": "uicomponent",
-        "elo": 1390,
-        "win_rate": 65.6,
+        "elo": 1393,
+        "win_rate": 66,
         "rank": 1
       },
       {
         "arena": "models",
         "category": "website",
-        "elo": 1406,
-        "win_rate": 61.1,
-        "rank": 3
+        "elo": 1407,
+        "win_rate": 60.8,
+        "rank": 2
       }
     ],
     "artificial_analysis": {

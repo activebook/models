@@ -2,6 +2,7 @@
   "id": "z-ai/glm-4.6",
   "canonical_slug": "z-ai/glm-4.6",
   "hugging_face_id": "zai-org/GLM-4.6",
+  "is_open_weight": true,
   "name": "Z.ai: GLM 4.6",
   "created": 1759235576,
   "description": "Compared with GLM-4.5, this generation brings several key improvements: Longer context window: The context window has been expanded from 128K to 200K tokens, enabling the model to handle more complex...",
@@ -72,7 +73,7 @@
       {
         "arena": "agents",
         "category": "androidnative",
-        "elo": 1073,
+        "elo": 1055,
         "win_rate": 52.8,
         "rank": 38
       },
@@ -81,7 +82,7 @@
         "category": "fullstack",
         "elo": 1075,
         "win_rate": 42.3,
-        "rank": 44
+        "rank": 45
       },
       {
         "arena": "agents",
@@ -93,56 +94,56 @@
       {
         "arena": "agents",
         "category": "mobileapps",
-        "elo": 1084,
+        "elo": 1085,
         "win_rate": 47.2,
         "rank": 45
       },
       {
         "arena": "models",
         "category": "3d",
-        "elo": 1098,
+        "elo": 1096,
         "win_rate": 55.5,
-        "rank": 89
+        "rank": 90
       },
       {
         "arena": "models",
         "category": "codecategories",
-        "elo": 1208,
+        "elo": 1207,
         "win_rate": 54.4,
         "rank": 86
       },
       {
         "arena": "models",
         "category": "dataviz",
-        "elo": 1155,
+        "elo": 1154,
         "win_rate": 52.6,
-        "rank": 84
+        "rank": 85
       },
       {
         "arena": "models",
         "category": "gamedev",
-        "elo": 1120,
+        "elo": 1117,
         "win_rate": 54.9,
         "rank": 85
       },
       {
         "arena": "models",
         "category": "svg",
-        "elo": 1150,
+        "elo": 1149,
         "win_rate": 52.1,
-        "rank": 68
+        "rank": 69
       },
       {
         "arena": "models",
         "category": "uicomponent",
-        "elo": 1131,
+        "elo": 1130,
         "win_rate": 52.5,
         "rank": 92
       },
       {
         "arena": "models",
         "category": "website",
-        "elo": 1214,
+        "elo": 1213,
         "win_rate": 54.3,
         "rank": 88
       }
@@ -159,7 +160,7 @@
       "economics_index": null,
       "cyber_index": null,
       "openness_index": 44,
-      "multilingual_index": 0.86,
+      "multilingual_index": 86,
       "decision_index": null
     }
   },

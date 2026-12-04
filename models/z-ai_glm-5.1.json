@@ -2,6 +2,7 @@
   "id": "z-ai/glm-5.1",
   "canonical_slug": "z-ai/glm-5.1-20260406",
   "hugging_face_id": "zai-org/GLM-5.1",
+  "is_open_weight": true,
   "name": "Z.ai: GLM 5.1",
   "created": 1775578025,
   "description": "GLM-5.1 delivers a major leap in coding capability, with particularly significant gains in handling long-horizon tasks. Unlike previous models built around minute-level interactions, GLM-5.1 can work independently and continuously on...",
@@ -79,14 +80,14 @@
       {
         "arena": "models",
         "category": "asciiart",
-        "elo": 1126,
+        "elo": 1124,
         "win_rate": 43.6,
-        "rank": 53
+        "rank": 54
       },
       {
         "arena": "models",
         "category": "codecategories",
-        "elo": 1313,
+        "elo": 1312,
         "win_rate": 53,
         "rank": 40
       },
@@ -100,14 +101,14 @@
       {
         "arena": "models",
         "category": "gamedev",
-        "elo": 1239,
-        "win_rate": 54.7,
+        "elo": 1236,
+        "win_rate": 54.6,
         "rank": 35
       },
       {
         "arena": "models",
         "category": "svg",
-        "elo": 1259,
+        "elo": 1258,
         "win_rate": 54.8,
         "rank": 29
       },
@@ -121,9 +122,9 @@
       {
         "arena": "models",
         "category": "website",
-        "elo": 1309,
+        "elo": 1308,
         "win_rate": 52.4,
-        "rank": 37
+        "rank": 38
       },
       {
         "arena": "agents",
@@ -163,7 +164,7 @@
       {
         "arena": "agents",
         "category": "androidnative",
-        "elo": 1173,
+        "elo": 1158,
         "win_rate": 51.6,
         "rank": 22
       },
@@ -172,34 +173,34 @@
         "category": "fullstack",
         "elo": 1213,
         "win_rate": 52.9,
-        "rank": 29
+        "rank": 30
       },
       {
         "arena": "agents",
         "category": "godotgamedev",
-        "elo": 1028,
-        "win_rate": 38,
+        "elo": 1030,
+        "win_rate": 37.9,
         "rank": 34
       },
       {
         "arena": "agents",
         "category": "htmlslides",
-        "elo": 1071,
+        "elo": 1072,
         "win_rate": 48.9,
         "rank": 16
       },
       {
         "arena": "agents",
         "category": "mobileapps",
-        "elo": 1150,
-        "win_rate": 49.9,
-        "rank": 33
+        "elo": 1151,
+        "win_rate": 49.8,
+        "rank": 34
       },
       {
         "arena": "agents",
         "category": "pdf",
-        "elo": 1203,
-        "win_rate": 53.1,
+        "elo": 1202,
+        "win_rate": 52.6,
         "rank": 21
       },
       {
@@ -226,8 +227,8 @@
       {
         "arena": "agents",
         "category": "webapps",
-        "elo": 1142,
-        "win_rate": 50.3,
+        "elo": 1139,
+        "win_rate": 50.4,
         "rank": 33
       }
     ],

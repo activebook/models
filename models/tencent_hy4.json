@@ -2,6 +2,7 @@
   "id": "tencent/hy4",
   "canonical_slug": "tencent/hy4-20261104",
   "hugging_face_id": "tencent/Hy4",
+  "is_open_weight": true,
   "name": "Tencent: Hy4",
   "created": 1793766031,
   "description": "The official release of Hy4 delivers comprehensive and substantial improvements over Hy4 Preview, with particularly strong gains in agentic capabilities and performance across a wide range of long-horizon, real-world productivity...",
@@ -70,44 +71,44 @@
       {
         "arena": "agents",
         "category": "pdf",
-        "elo": 1196,
-        "win_rate": 48.1,
-        "rank": 23
+        "elo": 1176,
+        "win_rate": 45.6,
+        "rank": 28
       },
       {
         "arena": "models",
         "category": "3d",
-        "elo": 1249,
+        "elo": 1250,
         "win_rate": 47.2,
-        "rank": 29
+        "rank": 28
       },
       {
         "arena": "models",
         "category": "codecategories",
         "elo": 1311,
-        "win_rate": 47.3,
-        "rank": 42
+        "win_rate": 47.4,
+        "rank": 41
       },
       {
         "arena": "models",
         "category": "dataviz",
-        "elo": 1227,
-        "win_rate": 46.4,
-        "rank": 50
+        "elo": 1222,
+        "win_rate": 46.1,
+        "rank": 52
       },
       {
         "arena": "models",
         "category": "gamedev",
-        "elo": 1248,
-        "win_rate": 47.3,
-        "rank": 32
+        "elo": 1246,
+        "win_rate": 47.4,
+        "rank": 31
       },
       {
         "arena": "models",
         "category": "uicomponent",
-        "elo": 1205,
-        "win_rate": 39.8,
-        "rank": 62
+        "elo": 1211,
+        "win_rate": 40.1,
+        "rank": 60
       },
       {
         "arena": "models",

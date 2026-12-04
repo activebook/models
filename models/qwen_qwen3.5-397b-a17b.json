@@ -2,6 +2,7 @@
   "id": "qwen/qwen3.5-397b-a17b",
   "canonical_slug": "qwen/qwen3.5-397b-a17b-20260216",
   "hugging_face_id": "Qwen/Qwen3.5-397B-A17B",
+  "is_open_weight": true,
   "name": "Qwen: Qwen3.5 397B A17B",
   "created": 1771223018,
   "description": "The Qwen3.5 series 397B-A17B native vision-language model is built on a hybrid architecture that integrates a linear attention mechanism with a sparse mixture-of-experts model, achieving higher inference efficiency. It delivers...",
@@ -76,51 +77,51 @@
       {
         "arena": "models",
         "category": "3d",
-        "elo": 1146,
+        "elo": 1144,
         "win_rate": 59.7,
         "rank": 69
       },
       {
         "arena": "models",
         "category": "codecategories",
-        "elo": 1223,
+        "elo": 1222,
         "win_rate": 52.9,
         "rank": 74
       },
       {
         "arena": "models",
         "category": "dataviz",
-        "elo": 1166,
+        "elo": 1165,
         "win_rate": 52.9,
-        "rank": 78
+        "rank": 79
       },
       {
         "arena": "models",
         "category": "gamedev",
-        "elo": 1106,
+        "elo": 1103,
         "win_rate": 49.7,
         "rank": 90
       },
       {
         "arena": "models",
         "category": "svg",
-        "elo": 1181,
+        "elo": 1180,
         "win_rate": 56.3,
-        "rank": 60
+        "rank": 61
       },
       {
         "arena": "models",
         "category": "uicomponent",
-        "elo": 1150,
+        "elo": 1149,
         "win_rate": 51.9,
         "rank": 83
       },
       {
         "arena": "models",
         "category": "website",
-        "elo": 1230,
+        "elo": 1229,
         "win_rate": 52.5,
-        "rank": 76
+        "rank": 77
       }
     ],
     "artificial_analysis": {
@@ -135,7 +136,7 @@
       "economics_index": null,
       "cyber_index": null,
       "openness_index": 39,
-      "multilingual_index": 0.9,
+      "multilingual_index": 90,
       "decision_index": null
     }
   },

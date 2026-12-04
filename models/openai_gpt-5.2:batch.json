@@ -2,6 +2,7 @@
   "id": "openai/gpt-5.2:batch",
   "canonical_slug": "openai/gpt-5.2-20251211",
   "hugging_face_id": "",
+  "is_open_weight": false,
   "name": "OpenAI: GPT-5.2 (batch)",
   "created": 1765389775,
   "description": "GPT-5.2 is the latest frontier-grade model in the GPT-5 series, offering stronger agentic and long context perfomance compared to GPT-5.1. It uses adaptive reasoning to allocate computation dynamically, responding quickly...",
@@ -65,14 +66,14 @@
       {
         "arena": "models",
         "category": "website",
-        "elo": 1235,
+        "elo": 1234,
         "win_rate": 54.4,
         "rank": 72
       },
       {
         "arena": "agents",
         "category": "androidnative",
-        "elo": 1048,
+        "elo": 1028,
         "win_rate": 49.1,
         "rank": 39
       },
@@ -81,7 +82,7 @@
         "category": "fullstack",
         "elo": 1089,
         "win_rate": 44.2,
-        "rank": 41
+        "rank": 42
       },
       {
         "arena": "agents",
@@ -93,28 +94,28 @@
       {
         "arena": "agents",
         "category": "mobileapps",
-        "elo": 1081,
+        "elo": 1083,
         "win_rate": 46.8,
-        "rank": 47
+        "rank": 46
       },
       {
         "arena": "agents",
         "category": "webapps",
-        "elo": 1052,
+        "elo": 1048,
         "win_rate": 45.5,
         "rank": 44
       },
       {
         "arena": "models",
         "category": "3d",
-        "elo": 1028,
+        "elo": 1027,
         "win_rate": 39.7,
-        "rank": 117
+        "rank": 116
       },
       {
         "arena": "models",
         "category": "codecategories",
-        "elo": 1210,
+        "elo": 1209,
         "win_rate": 49.4,
         "rank": 84
       },
@@ -123,35 +124,35 @@
         "category": "dataviz",
         "elo": 1202,
         "win_rate": 56.1,
-        "rank": 64
+        "rank": 65
       },
       {
         "arena": "models",
         "category": "gamedev",
-        "elo": 1166,
+        "elo": 1163,
         "win_rate": 56.2,
         "rank": 67
       },
       {
         "arena": "models",
         "category": "uicomponent",
-        "elo": 1173,
+        "elo": 1172,
         "win_rate": 51.3,
         "rank": 74
       },
       {
         "arena": "models",
         "category": "asciiart",
-        "elo": 1131,
+        "elo": 1129,
         "win_rate": 50.5,
-        "rank": 49
+        "rank": 50
       },
       {
         "arena": "models",
         "category": "svg",
         "elo": 1180,
         "win_rate": 53.8,
-        "rank": 62
+        "rank": 60
       }
     ],
     "artificial_analysis": {
@@ -166,7 +167,7 @@
       "economics_index": null,
       "cyber_index": null,
       "openness_index": null,
-      "multilingual_index": 0.9,
+      "multilingual_index": 90,
       "decision_index": null
     }
   },

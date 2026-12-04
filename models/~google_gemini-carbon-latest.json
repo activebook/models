@@ -2,10 +2,11 @@
   "id": "~google/gemini-carbon-latest",
   "canonical_slug": "~google/gemini-carbon-latest",
   "alias_target": {
-    "name": "Google: Gemini 4 Carbon",
-    "slug": "google/gemini-4-carbon"
+    "slug": "google/gemini-4-carbon",
+    "name": "Google: Gemini 4 Carbon"
   },
   "hugging_face_id": null,
+  "is_open_weight": false,
   "name": "Google: Gemini Carbon Latest",
   "created": 1796076156,
   "description": "This model always redirects to the latest model in the Gemini Carbon family.",

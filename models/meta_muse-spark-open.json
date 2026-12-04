@@ -2,6 +2,7 @@
   "id": "meta/muse-spark-open",
   "canonical_slug": "meta/muse-spark-open-20261015",
   "hugging_face_id": "meta-models/Muse-Spark-Open-816B-A42B",
+  "is_open_weight": true,
   "name": "Meta: Muse Spark Open",
   "created": 1792087069,
   "description": "Muse Spark Open is a coding-optimized open-weight model. Trained specifically for agentic coding workflows, it delivers higher first-attempt accuracy, reliable tool calling, and deep codebase understanding across the repos developers...",
@@ -72,56 +73,56 @@
       {
         "arena": "agents",
         "category": "codetovideo",
-        "elo": 1070,
-        "win_rate": 35.9,
+        "elo": 1075,
+        "win_rate": 36.3,
         "rank": 30
       },
       {
         "arena": "agents",
         "category": "pdf",
-        "elo": 1152,
-        "win_rate": 42.9,
-        "rank": 33
+        "elo": 1139,
+        "win_rate": 41.2,
+        "rank": 37
       },
       {
         "arena": "models",
         "category": "3d",
-        "elo": 1218,
+        "elo": 1223,
         "win_rate": 42.6,
-        "rank": 40
+        "rank": 36
       },
       {
         "arena": "models",
         "category": "codecategories",
         "elo": 1348,
-        "win_rate": 50.7,
+        "win_rate": 50.6,
         "rank": 20
       },
       {
         "arena": "models",
         "category": "dataviz",
-        "elo": 1340,
-        "win_rate": 62.3,
-        "rank": 7
+        "elo": 1341,
+        "win_rate": 61.8,
+        "rank": 6
       },
       {
         "arena": "models",
         "category": "gamedev",
-        "elo": 1246,
-        "win_rate": 47.4,
-        "rank": 33
+        "elo": 1242,
+        "win_rate": 46.8,
+        "rank": 34
       },
       {
         "arena": "models",
         "category": "uicomponent",
         "elo": 1291,
-        "win_rate": 49,
-        "rank": 23
+        "win_rate": 49.3,
+        "rank": 22
       },
       {
         "arena": "models",
         "category": "website",
-        "elo": 1352,
+        "elo": 1351,
         "win_rate": 51.7,
         "rank": 18
       }

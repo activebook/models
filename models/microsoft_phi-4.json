@@ -2,6 +2,7 @@
   "id": "microsoft/phi-4",
   "canonical_slug": "microsoft/phi-4",
   "hugging_face_id": "microsoft/phi-4",
+  "is_open_weight": true,
   "name": "Microsoft: Phi 4",
   "created": 1736489872,
   "description": "[Microsoft Research](/microsoft) Phi-4 is designed to perform well in complex reasoning tasks and can operate efficiently in situations with limited memory or where quick responses are needed. At 14 billion...",

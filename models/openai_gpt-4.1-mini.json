@@ -2,6 +2,7 @@
   "id": "openai/gpt-4.1-mini",
   "canonical_slug": "openai/gpt-4.1-mini-2025-04-14",
   "hugging_face_id": "",
+  "is_open_weight": false,
   "name": "OpenAI: GPT-4.1 Mini",
   "created": 1744651381,
   "description": "GPT-4.1 Mini is a mid-sized model delivering performance competitive with GPT-4o at substantially lower latency and cost. It retains a 1 million token context window and scores 45.1% on hard...",
@@ -60,14 +61,14 @@
       {
         "arena": "models",
         "category": "3d",
-        "elo": 799,
+        "elo": 797,
         "win_rate": 30.5,
         "rank": 139
       },
       {
         "arena": "models",
         "category": "codecategories",
-        "elo": 1035,
+        "elo": 1034,
         "win_rate": 47.5,
         "rank": 137
       },
@@ -76,26 +77,26 @@
         "category": "dataviz",
         "elo": 1034,
         "win_rate": 49.2,
-        "rank": 122
+        "rank": 123
       },
       {
         "arena": "models",
         "category": "gamedev",
-        "elo": 1037,
+        "elo": 1034,
         "win_rate": 58.5,
         "rank": 118
       },
       {
         "arena": "models",
         "category": "uicomponent",
-        "elo": 944,
+        "elo": 943,
         "win_rate": 45.4,
         "rank": 132
       },
       {
         "arena": "models",
         "category": "website",
-        "elo": 1037,
+        "elo": 1036,
         "win_rate": 47.8,
         "rank": 139
       }

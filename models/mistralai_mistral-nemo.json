@@ -2,6 +2,7 @@
   "id": "mistralai/mistral-nemo",
   "canonical_slug": "mistralai/mistral-nemo",
   "hugging_face_id": "mistralai/Mistral-Nemo-Instruct-2407",
+  "is_open_weight": true,
   "name": "Mistral: Mistral Nemo",
   "created": 1721347200,
   "description": "A 12B parameter model with a 128k token context length built by Mistral in collaboration with NVIDIA. The model is multilingual, supporting English, French, German, Spanish, Italian, Portuguese, Chinese, Japanese,...",

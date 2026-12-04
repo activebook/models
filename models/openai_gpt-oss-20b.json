@@ -2,6 +2,7 @@
   "id": "openai/gpt-oss-20b",
   "canonical_slug": "openai/gpt-oss-20b",
   "hugging_face_id": "openai/gpt-oss-20b",
+  "is_open_weight": true,
   "name": "OpenAI: gpt-oss-20b",
   "created": 1754414229,
   "description": "gpt-oss-20b is an open-weight 21B parameter model released by OpenAI under the Apache 2.0 license. It uses a Mixture-of-Experts (MoE) architecture with 3.6B active parameters per forward pass, optimized for...",
@@ -74,7 +75,7 @@
         "category": "dataviz",
         "elo": 933,
         "win_rate": 39.7,
-        "rank": 135
+        "rank": 136
       },
       {
         "arena": "models",
@@ -96,7 +97,7 @@
       "economics_index": null,
       "cyber_index": null,
       "openness_index": 39,
-      "multilingual_index": 0.75,
+      "multilingual_index": 75,
       "decision_index": null
     }
   },

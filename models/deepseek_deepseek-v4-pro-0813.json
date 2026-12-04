@@ -2,6 +2,7 @@
   "id": "deepseek/deepseek-v4-pro-0813",
   "canonical_slug": "deepseek/deepseek-v4-pro-20260813",
   "hugging_face_id": "deepseek-ai/DeepSeek-V4-Pro-0813",
+  "is_open_weight": true,
   "name": "DeepSeek: DeepSeek V4 Pro 0813",
   "created": 1786549364,
   "description": "DeepSeek V4 Pro 0813 is a large-scale mixture-of-experts model from DeepSeek. This is the GA release of DeepSeek V4 Pro.",
@@ -18,13 +19,13 @@
     "instruct_type": null
   },
   "pricing": {
-    "prompt": "0.000000275",
-    "completion": "0.0000043",
-    "input_cache_read": "0.000000274"
+    "prompt": "0.0000002552",
+    "completion": "0.0000044",
+    "input_cache_read": "0.00000026"
   },
   "top_provider": {
     "context_length": 1048576,
-    "max_completion_tokens": 943718,
+    "max_completion_tokens": 393216,
     "is_moderated": false
   },
   "per_request_limits": null,

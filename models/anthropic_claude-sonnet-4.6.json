@@ -2,6 +2,7 @@
   "id": "anthropic/claude-sonnet-4.6",
   "canonical_slug": "anthropic/claude-4.6-sonnet-20260217",
   "hugging_face_id": "",
+  "is_open_weight": false,
   "name": "Anthropic: Claude Sonnet 4.6",
   "created": 1771342990,
   "description": "Sonnet 4.6 is Anthropic's most capable Sonnet-class model yet, with frontier performance across coding, agents, and professional work. It excels at iterative development, complex codebase navigation, end-to-end project management with...",
@@ -74,16 +75,16 @@
       {
         "arena": "agents",
         "category": "androidnative",
-        "elo": 1183,
+        "elo": 1165,
         "win_rate": 61.8,
-        "rank": 19
+        "rank": 20
       },
       {
         "arena": "agents",
         "category": "fullstack",
         "elo": 1259,
         "win_rate": 64.3,
-        "rank": 20
+        "rank": 21
       },
       {
         "arena": "agents",
@@ -102,63 +103,63 @@
       {
         "arena": "agents",
         "category": "webapps",
-        "elo": 1156,
+        "elo": 1152,
         "win_rate": 56.9,
         "rank": 32
       },
       {
         "arena": "models",
         "category": "3d",
-        "elo": 1200,
+        "elo": 1199,
         "win_rate": 57.9,
         "rank": 48
       },
       {
         "arena": "models",
         "category": "asciiart",
-        "elo": 1216,
+        "elo": 1215,
         "win_rate": 60,
-        "rank": 24
+        "rank": 25
       },
       {
         "arena": "models",
         "category": "codecategories",
-        "elo": 1319,
+        "elo": 1318,
         "win_rate": 59.5,
         "rank": 34
       },
       {
         "arena": "models",
         "category": "dataviz",
-        "elo": 1270,
+        "elo": 1269,
         "win_rate": 58.1,
         "rank": 30
       },
       {
         "arena": "models",
         "category": "gamedev",
-        "elo": 1230,
+        "elo": 1228,
         "win_rate": 58.8,
         "rank": 43
       },
       {
         "arena": "models",
         "category": "svg",
-        "elo": 1238,
+        "elo": 1237,
         "win_rate": 58.7,
         "rank": 35
       },
       {
         "arena": "models",
         "category": "uicomponent",
-        "elo": 1256,
+        "elo": 1255,
         "win_rate": 58.4,
         "rank": 39
       },
       {
         "arena": "models",
         "category": "website",
-        "elo": 1325,
+        "elo": 1324,
         "win_rate": 60.1,
         "rank": 26
       }
@@ -175,7 +176,7 @@
       "economics_index": null,
       "cyber_index": null,
       "openness_index": null,
-      "multilingual_index": 0.9,
+      "multilingual_index": 90,
       "decision_index": null
     }
   },

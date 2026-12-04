@@ -2,6 +2,7 @@
   "id": "xiaomi/mimo-v2.6-pro",
   "canonical_slug": "xiaomi/mimo-v2.6-pro-20260921",
   "hugging_face_id": "XiaomiMiMo/MiMo-V2.6-Pro-RL",
+  "is_open_weight": true,
   "name": "Xiaomi: MiMo-V2.6-Pro",
   "created": 1790021259,
   "description": "MiMo-V2.6-Pro is the flagship foundation model developed by Xiaomi. Built at a scale of over 1T parameters, it is designed to push the ceiling of capability for the most demanding...",
@@ -74,21 +75,21 @@
       {
         "arena": "agents",
         "category": "webapps",
-        "elo": 1258,
+        "elo": 1255,
         "win_rate": 58.2,
         "rank": 14
       },
       {
         "arena": "models",
         "category": "3d",
-        "elo": 1304,
+        "elo": 1302,
         "win_rate": 57.3,
         "rank": 20
       },
       {
         "arena": "models",
         "category": "codecategories",
-        "elo": 1369,
+        "elo": 1368,
         "win_rate": 53.4,
         "rank": 16
       },
@@ -102,28 +103,28 @@
       {
         "arena": "models",
         "category": "gamedev",
-        "elo": 1295,
+        "elo": 1292,
         "win_rate": 53.4,
-        "rank": 19
+        "rank": 20
       },
       {
         "arena": "models",
         "category": "svg",
-        "elo": 1333,
-        "win_rate": 53.2,
+        "elo": 1331,
+        "win_rate": 53,
         "rank": 14
       },
       {
         "arena": "models",
         "category": "uicomponent",
-        "elo": 1328,
+        "elo": 1327,
         "win_rate": 58.2,
         "rank": 12
       },
       {
         "arena": "models",
         "category": "website",
-        "elo": 1359,
+        "elo": 1358,
         "win_rate": 51.8,
         "rank": 14
       }

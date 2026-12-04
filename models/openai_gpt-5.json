@@ -2,6 +2,7 @@
   "id": "openai/gpt-5",
   "canonical_slug": "openai/gpt-5-2025-08-07",
   "hugging_face_id": "",
+  "is_open_weight": false,
   "name": "OpenAI: GPT-5",
   "created": 1754587413,
   "description": "GPT-5 is OpenAI\u2019s most advanced model, offering major improvements in reasoning, code quality, and user experience. It is optimized for complex tasks that require step-by-step reasoning, instruction following, and accuracy...",
@@ -69,35 +70,35 @@
       {
         "arena": "models",
         "category": "3d",
-        "elo": 993,
+        "elo": 991,
         "win_rate": 37.9,
         "rank": 119
       },
       {
         "arena": "models",
         "category": "asciiart",
-        "elo": 1129,
+        "elo": 1127,
         "win_rate": 49.3,
-        "rank": 51
+        "rank": 52
       },
       {
         "arena": "models",
         "category": "codecategories",
-        "elo": 1208,
+        "elo": 1207,
         "win_rate": 54.4,
         "rank": 87
       },
       {
         "arena": "models",
         "category": "dataviz",
-        "elo": 1213,
+        "elo": 1212,
         "win_rate": 60,
-        "rank": 59
+        "rank": 60
       },
       {
         "arena": "models",
         "category": "gamedev",
-        "elo": 1154,
+        "elo": 1151,
         "win_rate": 59.4,
         "rank": 70
       },
@@ -111,7 +112,7 @@
       {
         "arena": "models",
         "category": "uicomponent",
-        "elo": 1164,
+        "elo": 1163,
         "win_rate": 57.5,
         "rank": 76
       },
@@ -135,7 +136,7 @@
       "economics_index": null,
       "cyber_index": null,
       "openness_index": 6,
-      "multilingual_index": 0.91,
+      "multilingual_index": 91,
       "decision_index": null
     }
   },

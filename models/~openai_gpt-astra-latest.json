@@ -2,10 +2,11 @@
   "id": "~openai/gpt-astra-latest",
   "canonical_slug": "~openai/gpt-astra-latest",
   "alias_target": {
-    "name": "OpenAI: GPT-6.2 Astra",
-    "slug": "openai/gpt-6.2-astra"
+    "slug": "openai/gpt-6.2-astra",
+    "name": "OpenAI: GPT-6.2 Astra"
   },
   "hugging_face_id": null,
+  "is_open_weight": false,
   "name": "OpenAI: GPT Astra Latest",
   "created": 1789130932,
   "description": "This model always redirects to the latest model in the GPT Astra family.",
@@ -26,7 +27,6 @@
   "pricing": {
     "prompt": "0.000008",
     "completion": "0.00004",
-    "web_search": "0.01",
     "input_cache_read": "0.0000004",
     "input_cache_write": "0.00001",
     "overrides": [

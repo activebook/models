@@ -2,6 +2,7 @@
   "id": "openrouter/free",
   "canonical_slug": "openrouter/free",
   "hugging_face_id": "",
+  "is_open_weight": false,
   "name": "Free Models Router",
   "created": 1769917427,
   "description": "The simplest way to get free inference. openrouter/free is a router that selects free models at random from the models available on OpenRouter. The router smartly filters for models that...",

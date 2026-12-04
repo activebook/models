@@ -2,6 +2,7 @@
   "id": "sakana/sakana-namazu",
   "canonical_slug": "sakana/namazu-20260811",
   "hugging_face_id": null,
+  "is_open_weight": false,
   "name": "Sakana: Sakana Namazu",
   "created": 1786410129,
   "description": "Sakana Namazu is a Japanese-specialized reasoning model from Sakana AI, based on Kimi K2.6 with additional training for Japanese language and business contexts. It is suited for Japanese instruction following,...",
@@ -20,10 +21,10 @@
     "instruct_type": null
   },
   "pricing": {
-    "prompt": "0.00000095",
-    "completion": "0.000004",
+    "prompt": "0.0000019",
+    "completion": "0.000006",
     "web_search": "0.007",
-    "input_cache_read": "0.00000015"
+    "input_cache_read": "0.0000003"
   },
   "top_provider": {
     "context_length": 262144,

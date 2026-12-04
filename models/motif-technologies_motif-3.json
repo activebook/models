@@ -2,6 +2,7 @@
   "id": "motif-technologies/motif-3",
   "canonical_slug": "motif-technologies/motif-3",
   "hugging_face_id": "Motif-Technologies/Motif-3",
+  "is_open_weight": true,
   "name": "Motif Technologies: Motif 3",
   "created": 1793655334,
   "description": "Motif 3 is a Mixture-of-Experts language model from Motif Technologies, with 314B total and 13.2B active parameters. It is a general-purpose multilingual model for English and Korean, particularly strong at...",

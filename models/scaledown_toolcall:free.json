@@ -2,6 +2,7 @@
   "id": "scaledown/toolcall:free",
   "canonical_slug": "scaledown/toolcall-20261201",
   "hugging_face_id": null,
+  "is_open_weight": false,
   "name": "ScaleDown: Toolcall (free)",
   "created": 1796133865,
   "description": "Toolcall is a Constrained Decoding Model (CDM) from ScaleDown. ScaleDown Toolcall is constrained to the tools you supply, so it never generates text or content: it only returns the tool...",

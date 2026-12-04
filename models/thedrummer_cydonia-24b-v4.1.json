@@ -2,6 +2,7 @@
   "id": "thedrummer/cydonia-24b-v4.1",
   "canonical_slug": "thedrummer/cydonia-24b-v4.1",
   "hugging_face_id": "thedrummer/cydonia-24b-v4.1",
+  "is_open_weight": true,
   "name": "TheDrummer: Cydonia 24B V4.1",
   "created": 1758931878,
   "description": "Uncensored and creative writing model based on Mistral Small 3.2 24B with good recall, prompt adherence, and intelligence.",

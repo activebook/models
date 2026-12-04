@@ -2,6 +2,7 @@
   "id": "deepseek/deepseek-chat-v3.1",
   "canonical_slug": "deepseek/deepseek-chat-v3.1",
   "hugging_face_id": "deepseek-ai/DeepSeek-V3.1",
+  "is_open_weight": true,
   "name": "DeepSeek: DeepSeek V3.1",
   "created": 1755779628,
   "description": "DeepSeek-V3.1 is a large hybrid reasoning model (671B parameters, 37B active) that supports both thinking and non-thinking modes via prompt templates. It extends the DeepSeek-V3 base with a two-phase long-context...",
@@ -67,28 +68,28 @@
       {
         "arena": "models",
         "category": "3d",
-        "elo": 1040,
+        "elo": 1038,
         "win_rate": 48.3,
         "rank": 109
       },
       {
         "arena": "models",
         "category": "codecategories",
-        "elo": 1153,
+        "elo": 1152,
         "win_rate": 47.9,
         "rank": 110
       },
       {
         "arena": "models",
         "category": "dataviz",
-        "elo": 1091,
+        "elo": 1090,
         "win_rate": 46.3,
-        "rank": 112
+        "rank": 113
       },
       {
         "arena": "models",
         "category": "gamedev",
-        "elo": 1053,
+        "elo": 1050,
         "win_rate": 47.3,
         "rank": 113
       },
@@ -97,12 +98,12 @@
         "category": "svg",
         "elo": 1007,
         "win_rate": 38.1,
-        "rank": 102
+        "rank": 103
       },
       {
         "arena": "models",
         "category": "uicomponent",
-        "elo": 1068,
+        "elo": 1067,
         "win_rate": 47,
         "rank": 113
       },

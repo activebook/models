@@ -2,6 +2,7 @@
   "id": "openai/gpt-4o-mini",
   "canonical_slug": "openai/gpt-4o-mini",
   "hugging_face_id": null,
+  "is_open_weight": false,
   "name": "OpenAI: GPT-4o-mini",
   "created": 1721260800,
   "description": "GPT-4o mini is OpenAI's newest model after [GPT-4 Omni](/models/openai/gpt-4o), supporting both text and image inputs with text outputs. As their most advanced small model, it is many multiples more affordable...",

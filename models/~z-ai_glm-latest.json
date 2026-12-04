@@ -2,10 +2,11 @@
   "id": "~z-ai/glm-latest",
   "canonical_slug": "~z-ai/glm-latest",
   "alias_target": {
-    "name": "Z.ai: GLM 5.4",
-    "slug": "z-ai/glm-5.4"
+    "slug": "z-ai/glm-5.4",
+    "name": "Z.ai: GLM 5.4"
   },
   "hugging_face_id": null,
+  "is_open_weight": false,
   "name": "Z.ai: GLM Latest",
   "created": 1787151053,
   "description": "This model always redirects to the latest GLM model from Z.ai.",
@@ -26,7 +27,7 @@
   "pricing": {
     "prompt": "0.0000012",
     "completion": "0.000004",
-    "input_cache_read": "0.0000001"
+    "input_cache_read": "0.00000022"
   },
   "top_provider": {
     "context_length": 1048576,

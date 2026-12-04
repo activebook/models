@@ -2,6 +2,7 @@
   "id": "inference-net/schematron-v2-small",
   "canonical_slug": "inference-net/schematron-v2-small-20260902",
   "hugging_face_id": "inference-net/schematron-v2-llama-3.2-3b",
+  "is_open_weight": true,
   "name": "Inference.net: Schematron V2 Small",
   "created": 1789176933,
   "description": "Schematron V2 Small is a 3B-parameter HTML-to-JSON extraction model from Inference.net. It prioritizes extraction quality for complex schemas and long pages. Extraction instructions must be supplied through a JSON schema...",

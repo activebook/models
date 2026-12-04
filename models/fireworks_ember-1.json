@@ -2,6 +2,7 @@
   "id": "fireworks/ember-1",
   "canonical_slug": "fireworks/ember-1-20260923",
   "hugging_face_id": null,
+  "is_open_weight": false,
   "name": "Fireworks: Ember-1",
   "created": 1790208461,
   "description": "Ember-1 is a specialized reasoning model from Fireworks Research, built on [Kimi K3](https://openrouter.ai/moonshotai/kimi-k3). It is designed to make every token go further: it produces shorter reasoning traces, using roughly 40%...",

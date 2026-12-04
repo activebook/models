@@ -2,10 +2,11 @@
   "id": "~deepseek/deepseek-flash-latest",
   "canonical_slug": "~deepseek/deepseek-flash-latest",
   "alias_target": {
-    "name": "DeepSeek: DeepSeek V4.1 Flash 1017",
-    "slug": "deepseek/deepseek-v4.1-flash-1017"
+    "slug": "deepseek/deepseek-v4.1-flash-1017",
+    "name": "DeepSeek: DeepSeek V4.1 Flash 1017"
   },
   "hugging_face_id": null,
+  "is_open_weight": false,
   "name": "DeepSeek: DeepSeek Flash Latest",
   "created": 1789399150,
   "description": "This model always redirects to the latest model in the DeepSeek Flash family.",
@@ -49,6 +50,7 @@
     "response_format",
     "seed",
     "stop",
+    "strict_tool_schemas",
     "structured_outputs",
     "temperature",
     "tool_choice",

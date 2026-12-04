@@ -2,6 +2,7 @@
   "id": "qwen/qwen3.5-122b-a10b",
   "canonical_slug": "qwen/qwen3.5-122b-a10b-20260224",
   "hugging_face_id": "Qwen/Qwen3.5-122B-A10B",
+  "is_open_weight": true,
   "name": "Qwen: Qwen3.5-122B-A10B",
   "created": 1772053789,
   "description": "The Qwen3.5 122B-A10B native vision-language model is built on a hybrid architecture that integrates a linear attention mechanism with a sparse mixture-of-experts model, achieving higher inference efficiency. In terms of...",
@@ -81,7 +82,7 @@
       "economics_index": null,
       "cyber_index": null,
       "openness_index": 39,
-      "multilingual_index": 0.89,
+      "multilingual_index": 89,
       "decision_index": null
     }
   },

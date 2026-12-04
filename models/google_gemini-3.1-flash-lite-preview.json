@@ -2,6 +2,7 @@
   "id": "google/gemini-3.1-flash-lite-preview",
   "canonical_slug": "google/gemini-3.1-flash-lite-preview-20260303",
   "hugging_face_id": "",
+  "is_open_weight": false,
   "name": "Google: Gemini 3.1 Flash Lite Preview",
   "created": 1772512673,
   "description": "Gemini 3.1 Flash Lite Preview is Google's high-efficiency model optimized for high-volume use cases. It outperforms Gemini 2.5 Flash Lite on overall quality and approaches Gemini 2.5 Flash performance across...",
@@ -76,49 +77,49 @@
       {
         "arena": "models",
         "category": "3d",
-        "elo": 1015,
+        "elo": 1013,
         "win_rate": 39.2,
         "rank": 118
       },
       {
         "arena": "models",
         "category": "asciiart",
-        "elo": 1147,
+        "elo": 1145,
         "win_rate": 50.8,
-        "rank": 40
+        "rank": 41
       },
       {
         "arena": "models",
         "category": "codecategories",
-        "elo": 1114,
+        "elo": 1113,
         "win_rate": 36.5,
         "rank": 120
       },
       {
         "arena": "models",
         "category": "dataviz",
-        "elo": 1039,
+        "elo": 1038,
         "win_rate": 33.4,
-        "rank": 121
+        "rank": 122
       },
       {
         "arena": "models",
         "category": "gamedev",
-        "elo": 998,
+        "elo": 995,
         "win_rate": 33.6,
         "rank": 129
       },
       {
         "arena": "models",
         "category": "svg",
-        "elo": 1094,
+        "elo": 1093,
         "win_rate": 42.5,
-        "rank": 82
+        "rank": 83
       },
       {
         "arena": "models",
         "category": "uicomponent",
-        "elo": 1054,
+        "elo": 1053,
         "win_rate": 37.7,
         "rank": 116
       },
