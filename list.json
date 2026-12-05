@@ -140,6 +140,18 @@
     "file": "models/~anthropic_claude-haiku-latest.json"
   },
   {
+    "name": "claude-mythos-5",
+    "file": "models/anthropic_claude-mythos-5.json"
+  },
+  {
+    "name": "claude-mythos-5.1",
+    "file": "models/anthropic_claude-mythos-5.1.json"
+  },
+  {
+    "name": "claude-mythos-5.2",
+    "file": "models/anthropic_claude-mythos-5.2.json"
+  },
+  {
     "name": "claude-opus-4",
     "file": "models/anthropic_claude-opus-4.json"
   },
@@ -1210,6 +1222,10 @@
   {
     "name": "gpt-5.5:batch",
     "file": "models/openai_gpt-5.5:batch.json"
+  },
+  {
+    "name": "gpt-5.6-cyber",
+    "file": "models/openai_gpt-5.6-cyber.json"
   },
   {
     "name": "gpt-5.6-luna",
@@ -2924,6 +2940,10 @@
     "file": "models/qwen_qwen3.8-omni-flash.json"
   },
   {
+    "name": "qwen4-35b-a3b",
+    "file": "models/qwen_qwen4-35b-a3b.json"
+  },
+  {
     "name": "qwen4-max",
     "file": "models/qwen_qwen4-max.json"
   },
@@ -3102,6 +3122,10 @@
   {
     "name": "ternary-bonsai-2-9b",
     "file": "models/prism-ml_ternary-bonsai-2-9b.json"
+  },
+  {
+    "name": "tinsel-alpha",
+    "file": "models/stealth_tinsel-alpha.json"
   },
   {
     "name": "tongyi-deepresearch-30b-a3b",

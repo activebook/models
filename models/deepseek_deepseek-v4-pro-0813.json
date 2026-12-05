@@ -19,9 +19,9 @@
     "instruct_type": null
   },
   "pricing": {
-    "prompt": "0.0000002552",
+    "prompt": "0.0000001307",
     "completion": "0.0000044",
-    "input_cache_read": "0.00000026"
+    "input_cache_read": "0.00000013"
   },
   "top_provider": {
     "context_length": 1048576,

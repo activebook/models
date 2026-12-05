@@ -37,6 +37,7 @@
     "max_completion_tokens",
     "max_tokens",
     "min_p",
+    "parallel_tool_calls",
     "presence_penalty",
     "reasoning",
     "reasoning_effort",
@@ -48,7 +49,6 @@
     "temperature",
     "tool_choice",
     "tools",
-    "top_a",
     "top_k",
     "top_logprobs",
     "top_p"
@@ -71,7 +71,7 @@
       {
         "arena": "models",
         "category": "3d",
-        "elo": 1150,
+        "elo": 1148,
         "win_rate": 49.4,
         "rank": 67
       },
@@ -85,21 +85,21 @@
       {
         "arena": "models",
         "category": "codecategories",
-        "elo": 1247,
+        "elo": 1248,
         "win_rate": 48.9,
         "rank": 67
       },
       {
         "arena": "models",
         "category": "dataviz",
-        "elo": 1120,
+        "elo": 1119,
         "win_rate": 40.6,
-        "rank": 103
+        "rank": 104
       },
       {
         "arena": "models",
         "category": "gamedev",
-        "elo": 1164,
+        "elo": 1163,
         "win_rate": 50.2,
         "rank": 66
       },
@@ -113,7 +113,7 @@
       {
         "arena": "models",
         "category": "uicomponent",
-        "elo": 1146,
+        "elo": 1143,
         "win_rate": 44.6,
         "rank": 85
       },

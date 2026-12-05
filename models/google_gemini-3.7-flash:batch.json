@@ -73,65 +73,65 @@
       {
         "arena": "agents",
         "category": "androidnative",
-        "elo": 1217,
-        "win_rate": 53.1,
+        "elo": 1223,
+        "win_rate": 53.2,
         "rank": 10
       },
       {
         "arena": "agents",
         "category": "blender3d",
-        "elo": 1093,
-        "win_rate": 47.3,
-        "rank": 12
+        "elo": 1089,
+        "win_rate": 47.1,
+        "rank": 13
       },
       {
         "arena": "agents",
         "category": "codetovideo",
-        "elo": 1169,
-        "win_rate": 50.9,
-        "rank": 17
+        "elo": 1165,
+        "win_rate": 51,
+        "rank": 16
       },
       {
         "arena": "agents",
         "category": "fullstack",
-        "elo": 1254,
-        "win_rate": 43.4,
+        "elo": 1253,
+        "win_rate": 43.3,
         "rank": 22
       },
       {
         "arena": "agents",
         "category": "godotgamedev",
-        "elo": 1232,
-        "win_rate": 50.6,
+        "elo": 1227,
+        "win_rate": 50.7,
         "rank": 6
       },
       {
         "arena": "agents",
         "category": "mobileapps",
-        "elo": 1224,
+        "elo": 1223,
         "win_rate": 52.8,
         "rank": 13
       },
       {
         "arena": "agents",
         "category": "pdf",
-        "elo": 1168,
-        "win_rate": 46.6,
-        "rank": 29
+        "elo": 1169,
+        "win_rate": 46.8,
+        "rank": 30
       },
       {
         "arena": "agents",
         "category": "python-pptxslides",
-        "elo": 1065,
-        "win_rate": 37.7,
+        "elo": 1066,
+        "win_rate": 37.8,
         "rank": 28
       },
       {
         "arena": "agents",
         "category": "spreadsheet",
-        "elo": 1047,
-        "win_rate": 25.2,
-        "rank": 26
+        "elo": 1055,
+        "win_rate": 25.7,
+        "rank": 27
       },
       {
         "arena": "agents",
@@ -143,9 +143,9 @@
       {
         "arena": "models",
         "category": "3d",
-        "elo": 1271,
-        "win_rate": 53.1,
-        "rank": 25
+        "elo": 1268,
+        "win_rate": 53,
+        "rank": 24
       },
       {
         "arena": "models",
@@ -157,43 +157,43 @@
       {
         "arena": "models",
         "category": "codecategories",
-        "elo": 1350,
+        "elo": 1352,
         "win_rate": 53.4,
-        "rank": 19
+        "rank": 20
       },
       {
         "arena": "models",
         "category": "dataviz",
-        "elo": 1304,
+        "elo": 1303,
         "win_rate": 54.3,
         "rank": 15
       },
       {
         "arena": "models",
         "category": "gamedev",
-        "elo": 1292,
+        "elo": 1290,
         "win_rate": 53.1,
-        "rank": 19
+        "rank": 21
       },
       {
         "arena": "models",
         "category": "svg",
         "elo": 1326,
-        "win_rate": 53.8,
+        "win_rate": 53.7,
         "rank": 16
       },
       {
         "arena": "models",
         "category": "uicomponent",
-        "elo": 1280,
+        "elo": 1277,
         "win_rate": 51.7,
         "rank": 25
       },
       {
         "arena": "models",
         "category": "website",
-        "elo": 1342,
-        "win_rate": 53.6,
+        "elo": 1343,
+        "win_rate": 53.5,
         "rank": 19
       }
     ]

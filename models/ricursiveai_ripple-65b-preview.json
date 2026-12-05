@@ -6,7 +6,7 @@
   "name": "Ricursive: Ripple 65B Preview",
   "created": 1793818990,
   "description": "Ripple-65B-Preview by ricursiveAI, a 65B model with native tool calling, served in BF16.",
-  "context_length": 1048576,
+  "context_length": 131072,
   "architecture": {
     "modality": "text->text",
     "input_modalities": [
@@ -19,13 +19,13 @@
     "instruct_type": null
   },
   "pricing": {
-    "prompt": "0.0000001",
-    "completion": "0.0000003",
-    "input_cache_read": "0.000000025"
+    "prompt": "0.0000002",
+    "completion": "0.0000006",
+    "input_cache_read": "0.00000002"
   },
   "top_provider": {
-    "context_length": 1048576,
-    "max_completion_tokens": 131072,
+    "context_length": 131072,
+    "max_completion_tokens": 117964,
     "is_moderated": false
   },
   "per_request_limits": null,
@@ -40,12 +40,9 @@
     "reasoning",
     "repetition_penalty",
     "response_format",
-    "seed",
     "stop",
     "structured_outputs",
     "temperature",
-    "tool_choice",
-    "tools",
     "top_k",
     "top_logprobs",
     "top_p"
