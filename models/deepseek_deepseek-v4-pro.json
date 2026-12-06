@@ -19,9 +19,9 @@
     "instruct_type": null
   },
   "pricing": {
-    "prompt": "0.00000043278",
-    "completion": "0.0000015356",
-    "input_cache_read": "0.00000023"
+    "prompt": "0.00000089",
+    "completion": "0.0000015069",
+    "input_cache_read": "0.0000002"
   },
   "top_provider": {
     "context_length": 1048576,
@@ -73,7 +73,7 @@
         "category": "fullstack",
         "elo": 948,
         "win_rate": 22.1,
-        "rank": 50
+        "rank": 51
       },
       {
         "arena": "agents",
@@ -87,7 +87,7 @@
         "category": "webapps",
         "elo": 1000,
         "win_rate": 26.4,
-        "rank": 48
+        "rank": 49
       },
       {
         "arena": "models",
@@ -99,9 +99,9 @@
       {
         "arena": "models",
         "category": "asciiart",
-        "elo": 1126,
+        "elo": 1124,
         "win_rate": 46,
-        "rank": 53
+        "rank": 52
       },
       {
         "arena": "models",

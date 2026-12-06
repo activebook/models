@@ -123,7 +123,7 @@
       {
         "arena": "agents",
         "category": "androidnative",
-        "elo": 1027,
+        "elo": 1028,
         "win_rate": 41.1,
         "rank": 40
       },
@@ -138,7 +138,7 @@
         "arena": "agents",
         "category": "codetovideo",
         "elo": 1082,
-        "win_rate": 40.2,
+        "win_rate": 40,
         "rank": 28
       },
       {
@@ -146,34 +146,34 @@
         "category": "fullstack",
         "elo": 1114,
         "win_rate": 40.3,
-        "rank": 37
+        "rank": 38
       },
       {
         "arena": "agents",
         "category": "godotgamedev",
-        "elo": 1130,
-        "win_rate": 53.3,
+        "elo": 1129,
+        "win_rate": 52.9,
         "rank": 24
       },
       {
         "arena": "agents",
         "category": "htmlslides",
         "elo": 1056,
-        "win_rate": 48.3,
+        "win_rate": 48.2,
         "rank": 18
       },
       {
         "arena": "agents",
         "category": "mobileapps",
-        "elo": 1082,
+        "elo": 1083,
         "win_rate": 42.1,
         "rank": 46
       },
       {
         "arena": "agents",
         "category": "pdf",
-        "elo": 1107,
-        "win_rate": 38.3,
+        "elo": 1113,
+        "win_rate": 39.1,
         "rank": 43
       },
       {
@@ -193,16 +193,16 @@
       {
         "arena": "agents",
         "category": "spreadsheet",
-        "elo": 980,
-        "win_rate": 32.7,
+        "elo": 984,
+        "win_rate": 34,
         "rank": 35
       },
       {
         "arena": "agents",
         "category": "webapps",
-        "elo": 1088,
+        "elo": 1087,
         "win_rate": 43.9,
-        "rank": 38
+        "rank": 39
       },
       {
         "arena": "models",
@@ -214,9 +214,9 @@
       {
         "arena": "models",
         "category": "asciiart",
-        "elo": 1248,
+        "elo": 1245,
         "win_rate": 63.4,
-        "rank": 18
+        "rank": 19
       },
       {
         "arena": "models",
@@ -228,7 +228,7 @@
       {
         "arena": "models",
         "category": "dataviz",
-        "elo": 1234,
+        "elo": 1233,
         "win_rate": 62.2,
         "rank": 46
       },
