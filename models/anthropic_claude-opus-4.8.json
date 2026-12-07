@@ -101,27 +101,27 @@
         "arena": "agents",
         "category": "androidnative",
         "elo": 1212,
-        "win_rate": 55.1,
+        "win_rate": 55,
         "rank": 12
       },
       {
         "arena": "agents",
         "category": "blender3d",
-        "elo": 1043,
-        "win_rate": 42.7,
+        "elo": 1046,
+        "win_rate": 43,
         "rank": 15
       },
       {
         "arena": "agents",
         "category": "codetovideo",
-        "elo": 1159,
-        "win_rate": 51.5,
+        "elo": 1157,
+        "win_rate": 51.1,
         "rank": 18
       },
       {
         "arena": "agents",
         "category": "fullstack",
-        "elo": 1296,
+        "elo": 1297,
         "win_rate": 54.9,
         "rank": 16
       },
@@ -149,8 +149,8 @@
       {
         "arena": "agents",
         "category": "pdf",
-        "elo": 1190,
-        "win_rate": 50.9,
+        "elo": 1192,
+        "win_rate": 51,
         "rank": 24
       },
       {
@@ -186,21 +186,21 @@
         "category": "3d",
         "elo": 1181,
         "win_rate": 50.5,
-        "rank": 53
+        "rank": 54
       },
       {
         "arena": "models",
         "category": "asciiart",
-        "elo": 1246,
-        "win_rate": 60,
-        "rank": 18
+        "elo": 1247,
+        "win_rate": 60.1,
+        "rank": 17
       },
       {
         "arena": "models",
         "category": "codecategories",
         "elo": 1297,
-        "win_rate": 52,
-        "rank": 47
+        "win_rate": 51.9,
+        "rank": 48
       },
       {
         "arena": "models",
@@ -219,7 +219,7 @@
       {
         "arena": "models",
         "category": "svg",
-        "elo": 1232,
+        "elo": 1233,
         "win_rate": 50.1,
         "rank": 40
       },
@@ -228,14 +228,14 @@
         "category": "uicomponent",
         "elo": 1236,
         "win_rate": 52.5,
-        "rank": 47
+        "rank": 48
       },
       {
         "arena": "models",
         "category": "website",
         "elo": 1299,
         "win_rate": 52.8,
-        "rank": 46
+        "rank": 47
       }
     ]
   },

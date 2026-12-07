@@ -85,22 +85,22 @@
       {
         "arena": "agents",
         "category": "blender3d",
-        "elo": 1085,
+        "elo": 1086,
         "win_rate": 47.1,
-        "rank": 12
+        "rank": 13
       },
       {
         "arena": "agents",
         "category": "codetovideo",
-        "elo": 1165,
-        "win_rate": 50.9,
-        "rank": 16
+        "elo": 1164,
+        "win_rate": 50.7,
+        "rank": 17
       },
       {
         "arena": "agents",
         "category": "fullstack",
         "elo": 1252,
-        "win_rate": 43.3,
+        "win_rate": 43.1,
         "rank": 24
       },
       {
@@ -115,42 +115,42 @@
         "category": "mobileapps",
         "elo": 1224,
         "win_rate": 52.8,
-        "rank": 13
+        "rank": 12
       },
       {
         "arena": "agents",
         "category": "pdf",
-        "elo": 1167,
-        "win_rate": 46.5,
-        "rank": 30
+        "elo": 1170,
+        "win_rate": 47,
+        "rank": 28
       },
       {
         "arena": "agents",
         "category": "python-pptxslides",
-        "elo": 1066,
+        "elo": 1067,
         "win_rate": 37.8,
         "rank": 28
       },
       {
         "arena": "agents",
         "category": "spreadsheet",
-        "elo": 1061,
-        "win_rate": 25.7,
+        "elo": 1060,
+        "win_rate": 25.5,
         "rank": 27
       },
       {
         "arena": "agents",
         "category": "webapps",
-        "elo": 1190,
+        "elo": 1191,
         "win_rate": 47.3,
         "rank": 22
       },
       {
         "arena": "models",
         "category": "3d",
-        "elo": 1268,
+        "elo": 1269,
         "win_rate": 53,
-        "rank": 24
+        "rank": 25
       },
       {
         "arena": "models",
@@ -183,7 +183,7 @@
       {
         "arena": "models",
         "category": "svg",
-        "elo": 1326,
+        "elo": 1327,
         "win_rate": 53.7,
         "rank": 16
       },
@@ -192,7 +192,7 @@
         "category": "uicomponent",
         "elo": 1277,
         "win_rate": 51.7,
-        "rank": 25
+        "rank": 26
       },
       {
         "arena": "models",

@@ -94,7 +94,7 @@
       {
         "arena": "agents",
         "category": "fullstack",
-        "elo": 1240,
+        "elo": 1241,
         "win_rate": 47.1,
         "rank": 28
       },
@@ -115,16 +115,16 @@
       {
         "arena": "agents",
         "category": "mobileapps",
-        "elo": 1146,
+        "elo": 1145,
         "win_rate": 44.4,
         "rank": 35
       },
       {
         "arena": "agents",
         "category": "pdf",
-        "elo": 1151,
-        "win_rate": 45.5,
-        "rank": 35
+        "elo": 1153,
+        "win_rate": 45.8,
+        "rank": 34
       },
       {
         "arena": "agents",
@@ -136,9 +136,9 @@
       {
         "arena": "agents",
         "category": "spreadsheet",
-        "elo": 1129,
-        "win_rate": 48.1,
-        "rank": 20
+        "elo": 1133,
+        "win_rate": 49.1,
+        "rank": 21
       },
       {
         "arena": "agents",
@@ -152,7 +152,7 @@
         "category": "3d",
         "elo": 1226,
         "win_rate": 53.6,
-        "rank": 35
+        "rank": 36
       },
       {
         "arena": "models",
@@ -166,7 +166,7 @@
         "category": "codecategories",
         "elo": 1317,
         "win_rate": 53.5,
-        "rank": 36
+        "rank": 37
       },
       {
         "arena": "models",
@@ -185,7 +185,7 @@
       {
         "arena": "models",
         "category": "svg",
-        "elo": 1257,
+        "elo": 1258,
         "win_rate": 54.5,
         "rank": 30
       },
@@ -194,13 +194,13 @@
         "category": "uicomponent",
         "elo": 1251,
         "win_rate": 53.3,
-        "rank": 40
+        "rank": 41
       },
       {
         "arena": "models",
         "category": "website",
         "elo": 1315,
-        "win_rate": 54.4,
+        "win_rate": 54.3,
         "rank": 33
       }
     ]

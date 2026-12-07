@@ -21,39 +21,21 @@
   "pricing": {
     "prompt": "0.000000834",
     "completion": "0.000002501",
-    "input_cache_read": "0.000000042",
-    "overrides": [
-      {
-        "utc_start": 0,
-        "utc_end": 1600,
-        "prompt": "0.000000834",
-        "completion": "0.000002501",
-        "input_cache_read": "0.000000042"
-      },
-      {
-        "utc_start": 1600,
-        "utc_end": 0,
-        "prompt": "0.0000007506",
-        "completion": "0.0000022509",
-        "input_cache_read": "0.0000000378"
-      }
-    ]
+    "input_cache_read": "0.000000042"
   },
   "top_provider": {
     "context_length": 1048576,
-    "max_completion_tokens": 64000,
+    "max_completion_tokens": 262144,
     "is_moderated": false
   },
   "per_request_limits": null,
   "supported_parameters": [
     "frequency_penalty",
     "include_reasoning",
-    "max_completion_tokens",
     "max_tokens",
     "reasoning",
     "reasoning_effort",
     "response_format",
-    "stop",
     "structured_outputs",
     "temperature",
     "tool_choice",
