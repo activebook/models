@@ -73,45 +73,66 @@
     "design_arena": [
       {
         "arena": "agents",
-        "category": "pdf",
-        "elo": 1298,
-        "win_rate": 64.9,
+        "category": "codetovideo",
+        "elo": 1217,
+        "win_rate": 57.4,
+        "rank": 12
+      },
+      {
+        "arena": "agents",
+        "category": "mobileapps",
+        "elo": 1283,
+        "win_rate": 60.6,
         "rank": 4
+      },
+      {
+        "arena": "agents",
+        "category": "pdf",
+        "elo": 1272,
+        "win_rate": 61.9,
+        "rank": 6
+      },
+      {
+        "arena": "agents",
+        "category": "spreadsheet",
+        "elo": 1064,
+        "win_rate": 40,
+        "rank": 27
       },
       {
         "arena": "models",
         "category": "3d",
-        "elo": 1334,
-        "win_rate": 57.1,
-        "rank": 16
+        "elo": 1317,
+        "win_rate": 55.7,
+        "rank": 17
       },
       {
         "arena": "models",
         "category": "codecategories",
-        "elo": 1345,
-        "win_rate": 50.1,
-        "rank": 22
+        "elo": 1344,
+        "win_rate": 50,
+        "rank": 23
       },
       {
         "arena": "models",
         "category": "gamedev",
-        "elo": 1300,
-        "win_rate": 51.8,
+        "elo": 1301,
+        "win_rate": 51.7,
         "rank": 18
       },
       {
         "arena": "models",
         "category": "uicomponent",
-        "elo": 1317,
-        "win_rate": 52,
+        "elo": 1311,
+        "win_rate": 51.2,
         "rank": 17
       },
       {
         "arena": "models",
         "category": "website",
-        "elo": 1300,
-        "win_rate": 46.2,
-        "rank": 46
+        "elo": 1303,
+        "win_rate": 46.5,
+        "rank": 44
       }
     ],
     "artificial_analysis": {
@@ -121,7 +142,7 @@
       "finance_and_accounting_index": 51,
       "strategy_and_ops_index": 52,
       "legal_index": 43,
-      "healthcare_and_medical_index": null,
+      "healthcare_and_medical_index": 44,
       "engineering_index": 48,
       "economics_index": 47,
       "cyber_index": null,

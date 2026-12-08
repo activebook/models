@@ -49,7 +49,7 @@
   },
   "supported_voices": null,
   "knowledge_cutoff": "2025-03-31",
-  "expiration_date": null,
+  "expiration_date": "2026-12-31",
   "links": {
     "details": "/api/v1/models/mistralai/codestral-2508/endpoints"
   },
@@ -71,7 +71,7 @@
       {
         "arena": "models",
         "category": "dataviz",
-        "elo": 1010,
+        "elo": 1009,
         "win_rate": 41.1,
         "rank": 126
       },

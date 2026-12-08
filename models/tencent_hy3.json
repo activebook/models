@@ -97,7 +97,7 @@
       {
         "arena": "models",
         "category": "dataviz",
-        "elo": 1117,
+        "elo": 1116,
         "win_rate": 36.1,
         "rank": 106
       },
@@ -122,7 +122,22 @@
         "win_rate": 41.1,
         "rank": 85
       }
-    ]
+    ],
+    "artificial_analysis": {
+      "intelligence_index": null,
+      "coding_index": null,
+      "agentic_index": null,
+      "finance_and_accounting_index": null,
+      "strategy_and_ops_index": null,
+      "legal_index": null,
+      "healthcare_and_medical_index": null,
+      "engineering_index": null,
+      "economics_index": null,
+      "cyber_index": null,
+      "openness_index": 44,
+      "multilingual_index": null,
+      "decision_index": null
+    }
   },
   "reasoning": {
     "mandatory": false,

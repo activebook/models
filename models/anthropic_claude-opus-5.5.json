@@ -65,8 +65,8 @@
       {
         "arena": "agents",
         "category": "androidnative",
-        "elo": 1390,
-        "win_rate": 74.2,
+        "elo": 1389,
+        "win_rate": 74.3,
         "rank": 1
       },
       {
@@ -79,14 +79,14 @@
       {
         "arena": "agents",
         "category": "codetovideo",
-        "elo": 1333,
-        "win_rate": 73,
+        "elo": 1335,
+        "win_rate": 73.1,
         "rank": 3
       },
       {
         "arena": "agents",
         "category": "fullstack",
-        "elo": 1445,
+        "elo": 1446,
         "win_rate": 68.6,
         "rank": 2
       },
@@ -107,7 +107,7 @@
       {
         "arena": "agents",
         "category": "spreadsheet",
-        "elo": 1306,
+        "elo": 1307,
         "win_rate": 53.4,
         "rank": 6
       },
@@ -122,13 +122,13 @@
         "arena": "models",
         "category": "3d",
         "elo": 1447,
-        "win_rate": 65.2,
+        "win_rate": 65.3,
         "rank": 4
       },
       {
         "arena": "models",
         "category": "asciiart",
-        "elo": 1325,
+        "elo": 1329,
         "win_rate": 63.1,
         "rank": 8
       },

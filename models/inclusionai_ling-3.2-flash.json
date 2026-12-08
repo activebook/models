@@ -2,10 +2,11 @@
   "id": "inclusionai/ling-3.2-flash",
   "canonical_slug": "inclusionai/ling-3.2-flash-20261113",
   "hugging_face_id": "inclusionAI/Ling-3.2-flash",
+  "is_open_weight": true,
   "name": "inclusionAI: Ling 3.2 Flash",
   "created": 1794591958,
   "description": "Ling 3.2 Flash is a hybrid reasoning model from inclusionAI that accepts text and image input, with a 1M-token context window and up to 200 images per request. Thinking can...",
-  "context_length": 1048576,
+  "context_length": 262144,
   "architecture": {
     "modality": "text+image->text",
     "input_modalities": [
@@ -24,18 +25,20 @@
     "input_cache_read": "0.00000006"
   },
   "top_provider": {
-    "context_length": 1048576,
-    "max_completion_tokens": 262144,
+    "context_length": 262144,
+    "max_completion_tokens": 235929,
     "is_moderated": false
   },
   "per_request_limits": null,
   "supported_parameters": [
     "frequency_penalty",
     "include_reasoning",
+    "logit_bias",
     "max_tokens",
+    "min_p",
     "presence_penalty",
     "reasoning",
-    "response_format",
+    "repetition_penalty",
     "seed",
     "stop",
     "structured_outputs",
@@ -58,6 +61,24 @@
     "/api/v1/messages",
     "/api/v1/responses"
   ],
+  "benchmarks": {
+    "design_arena": [],
+    "artificial_analysis": {
+      "intelligence_index": 33,
+      "coding_index": null,
+      "agentic_index": null,
+      "finance_and_accounting_index": 45,
+      "strategy_and_ops_index": 49,
+      "legal_index": 38,
+      "healthcare_and_medical_index": 39,
+      "engineering_index": 37,
+      "economics_index": 41,
+      "cyber_index": null,
+      "openness_index": null,
+      "multilingual_index": null,
+      "decision_index": null
+    }
+  },
   "reasoning": {
     "mandatory": false,
     "default_enabled": true

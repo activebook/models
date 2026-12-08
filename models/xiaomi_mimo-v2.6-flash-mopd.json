@@ -22,9 +22,9 @@
     "instruct_type": null
   },
   "pricing": {
-    "prompt": "0.00000025",
-    "completion": "0.0000005",
-    "input_cache_read": "0.000000025"
+    "prompt": "0.0000005",
+    "completion": "0.000001",
+    "input_cache_read": "0.00000005"
   },
   "top_provider": {
     "context_length": 1048576,
@@ -40,10 +40,8 @@
     "presence_penalty",
     "reasoning",
     "repetition_penalty",
-    "response_format",
     "seed",
     "stop",
-    "structured_outputs",
     "temperature",
     "tool_choice",
     "tools",

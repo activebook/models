@@ -644,6 +644,10 @@
     "file": "models/google_gemini-3.1-flash-lite-image.json"
   },
   {
+    "name": "gemini-3.1-flash-lite-image:batch",
+    "file": "models/google_gemini-3.1-flash-lite-image:batch.json"
+  },
+  {
     "name": "gemini-3.1-flash-lite-preview",
     "file": "models/google_gemini-3.1-flash-lite-preview.json"
   },
@@ -752,6 +756,10 @@
     "file": "models/google_gemini-nano-banana-2.1.json"
   },
   {
+    "name": "gemini-nano-banana-2.1:batch",
+    "file": "models/google_gemini-nano-banana-2.1:batch.json"
+  },
+  {
     "name": "gemini-neon-latest",
     "file": "models/~google_gemini-neon-latest.json"
   },
@@ -820,6 +828,10 @@
     "file": "models/google_gemma-4-26b-a4b-it:free.json"
   },
   {
+    "name": "gemma-4-26b-a4b-it:tee",
+    "file": "models/google_gemma-4-26b-a4b-it:tee.json"
+  },
+  {
     "name": "gemma-4-31b-it",
     "file": "models/google_gemma-4-31b-it.json"
   },
@@ -884,6 +896,10 @@
     "file": "models/z-ai_glm-5.1.json"
   },
   {
+    "name": "glm-5.1:tee",
+    "file": "models/z-ai_glm-5.1:tee.json"
+  },
+  {
     "name": "glm-5.2",
     "file": "models/z-ai_glm-5.2.json"
   },
@@ -894,6 +910,10 @@
   {
     "name": "glm-5.2:free",
     "file": "models/z-ai_glm-5.2:free.json"
+  },
+  {
+    "name": "glm-5.2:tee",
+    "file": "models/z-ai_glm-5.2:tee.json"
   },
   {
     "name": "glm-5.3",
@@ -1642,6 +1662,10 @@
   {
     "name": "inkling-2-mini",
     "file": "models/thinkingmachines_inkling-2-mini.json"
+  },
+  {
+    "name": "inkling-2-mini:tee",
+    "file": "models/thinkingmachines_inkling-2-mini:tee.json"
   },
   {
     "name": "inkling-2-small",
@@ -2942,6 +2966,10 @@
   {
     "name": "qwen4-35b-a3b",
     "file": "models/qwen_qwen4-35b-a3b.json"
+  },
+  {
+    "name": "qwen4-35b-a3b:tee",
+    "file": "models/qwen_qwen4-35b-a3b:tee.json"
   },
   {
     "name": "qwen4-max",

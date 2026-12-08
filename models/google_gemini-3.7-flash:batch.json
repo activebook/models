@@ -73,23 +73,23 @@
       {
         "arena": "agents",
         "category": "androidnative",
-        "elo": 1223,
-        "win_rate": 53.2,
+        "elo": 1221,
+        "win_rate": 53.1,
         "rank": 10
       },
       {
         "arena": "agents",
         "category": "blender3d",
-        "elo": 1086,
-        "win_rate": 47.1,
-        "rank": 13
+        "elo": 1088,
+        "win_rate": 47.3,
+        "rank": 12
       },
       {
         "arena": "agents",
         "category": "codetovideo",
         "elo": 1164,
-        "win_rate": 50.7,
-        "rank": 17
+        "win_rate": 50.6,
+        "rank": 18
       },
       {
         "arena": "agents",
@@ -108,30 +108,30 @@
       {
         "arena": "agents",
         "category": "mobileapps",
-        "elo": 1224,
+        "elo": 1223,
         "win_rate": 52.8,
-        "rank": 12
+        "rank": 13
       },
       {
         "arena": "agents",
         "category": "pdf",
-        "elo": 1170,
-        "win_rate": 47,
+        "elo": 1172,
+        "win_rate": 47.4,
         "rank": 28
       },
       {
         "arena": "agents",
         "category": "python-pptxslides",
-        "elo": 1067,
+        "elo": 1068,
         "win_rate": 37.8,
         "rank": 28
       },
       {
         "arena": "agents",
         "category": "spreadsheet",
-        "elo": 1060,
-        "win_rate": 25.5,
-        "rank": 27
+        "elo": 1058,
+        "win_rate": 25.3,
+        "rank": 28
       },
       {
         "arena": "agents",
@@ -150,7 +150,7 @@
       {
         "arena": "models",
         "category": "asciiart",
-        "elo": 1250,
+        "elo": 1252,
         "win_rate": 52.6,
         "rank": 15
       },
@@ -178,14 +178,14 @@
       {
         "arena": "models",
         "category": "svg",
-        "elo": 1327,
+        "elo": 1326,
         "win_rate": 53.7,
         "rank": 16
       },
       {
         "arena": "models",
         "category": "uicomponent",
-        "elo": 1277,
+        "elo": 1278,
         "win_rate": 51.7,
         "rank": 26
       },

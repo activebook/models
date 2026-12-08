@@ -1,0 +1,234 @@
+{
+  "id": "z-ai/glm-5.2:tee",
+  "canonical_slug": "z-ai/glm-5.2-20260616",
+  "hugging_face_id": "zai-org/GLM-5.2",
+  "is_open_weight": true,
+  "name": "Z.ai: GLM 5.2 (TEE)",
+  "created": 1781631930,
+  "description": "GLM 5.2 is a large-scale reasoning model from Z.ai. It supports text input and output with a 1M-token context window, and is suited for long-horizon agent workflows, project-level software engineering,...",
+  "context_length": 1048576,
+  "architecture": {
+    "modality": "text->text",
+    "input_modalities": [
+      "text"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "tokenizer": "Other",
+    "instruct_type": null
+  },
+  "pricing": {
+    "prompt": "0.00000055",
+    "completion": "0.00000175",
+    "input_cache_read": "0.000000055"
+  },
+  "top_provider": {
+    "context_length": 1048576,
+    "max_completion_tokens": 65535,
+    "is_moderated": false
+  },
+  "per_request_limits": null,
+  "supported_parameters": [
+    "frequency_penalty",
+    "include_reasoning",
+    "logprobs",
+    "max_tokens",
+    "presence_penalty",
+    "reasoning",
+    "reasoning_effort",
+    "repetition_penalty",
+    "response_format",
+    "seed",
+    "stop",
+    "structured_outputs",
+    "temperature",
+    "tool_choice",
+    "tools",
+    "top_k",
+    "top_logprobs",
+    "top_p"
+  ],
+  "default_parameters": {
+    "temperature": 1,
+    "top_p": 0.95,
+    "top_k": null,
+    "frequency_penalty": null,
+    "presence_penalty": null,
+    "repetition_penalty": null
+  },
+  "supported_voices": null,
+  "knowledge_cutoff": null,
+  "expiration_date": null,
+  "links": {
+    "details": "/api/v1/models/z-ai/glm-5.2-20260616/endpoints"
+  },
+  "endpoints": [
+    "/api/v1/chat/completions",
+    "/api/v1/completions",
+    "/api/v1/messages",
+    "/api/v1/responses"
+  ],
+  "benchmarks": {
+    "design_arena": [
+      {
+        "arena": "agents",
+        "category": "agenticgamedev",
+        "elo": 1156,
+        "win_rate": 49.7,
+        "rank": 9
+      },
+      {
+        "arena": "agents",
+        "category": "androidnative",
+        "elo": 1161,
+        "win_rate": 52.8,
+        "rank": 24
+      },
+      {
+        "arena": "agents",
+        "category": "blender3d",
+        "elo": 983,
+        "win_rate": 36.1,
+        "rank": 20
+      },
+      {
+        "arena": "agents",
+        "category": "fullstack",
+        "elo": 1288,
+        "win_rate": 59.9,
+        "rank": 19
+      },
+      {
+        "arena": "agents",
+        "category": "godotgamedev",
+        "elo": 1142,
+        "win_rate": 40.1,
+        "rank": 19
+      },
+      {
+        "arena": "agents",
+        "category": "htmlslides",
+        "elo": 1078,
+        "win_rate": 49.5,
+        "rank": 15
+      },
+      {
+        "arena": "agents",
+        "category": "mobileapps",
+        "elo": 1151,
+        "win_rate": 47.4,
+        "rank": 35
+      },
+      {
+        "arena": "agents",
+        "category": "pdf",
+        "elo": 1236,
+        "win_rate": 57.2,
+        "rank": 15
+      },
+      {
+        "arena": "agents",
+        "category": "python-pptxslides",
+        "elo": 1160,
+        "win_rate": 48.3,
+        "rank": 18
+      },
+      {
+        "arena": "agents",
+        "category": "spreadsheet",
+        "elo": 1133,
+        "win_rate": 48.8,
+        "rank": 22
+      },
+      {
+        "arena": "agents",
+        "category": "webapps",
+        "elo": 1185,
+        "win_rate": 55.5,
+        "rank": 23
+      },
+      {
+        "arena": "models",
+        "category": "3d",
+        "elo": 1247,
+        "win_rate": 52.7,
+        "rank": 30
+      },
+      {
+        "arena": "models",
+        "category": "asciiart",
+        "elo": 1177,
+        "win_rate": 46.9,
+        "rank": 34
+      },
+      {
+        "arena": "models",
+        "category": "codecategories",
+        "elo": 1328,
+        "win_rate": 50.3,
+        "rank": 31
+      },
+      {
+        "arena": "models",
+        "category": "dataviz",
+        "elo": 1275,
+        "win_rate": 51.6,
+        "rank": 24
+      },
+      {
+        "arena": "models",
+        "category": "gamedev",
+        "elo": 1234,
+        "win_rate": 48.8,
+        "rank": 38
+      },
+      {
+        "arena": "models",
+        "category": "svg",
+        "elo": 1245,
+        "win_rate": 47,
+        "rank": 33
+      },
+      {
+        "arena": "models",
+        "category": "uicomponent",
+        "elo": 1272,
+        "win_rate": 54.7,
+        "rank": 30
+      },
+      {
+        "arena": "models",
+        "category": "website",
+        "elo": 1323,
+        "win_rate": 49.5,
+        "rank": 29
+      }
+    ],
+    "artificial_analysis": {
+      "intelligence_index": null,
+      "coding_index": null,
+      "agentic_index": null,
+      "finance_and_accounting_index": 32,
+      "strategy_and_ops_index": 30,
+      "legal_index": 29,
+      "healthcare_and_medical_index": 29,
+      "engineering_index": null,
+      "economics_index": 32,
+      "cyber_index": null,
+      "openness_index": 44,
+      "multilingual_index": null,
+      "decision_index": null
+    }
+  },
+  "reasoning": {
+    "mandatory": false,
+    "default_enabled": true,
+    "supported_efforts": [
+      "xhigh",
+      "high",
+      "none"
+    ],
+    "default_effort": "high"
+  }
+}
