@@ -68,7 +68,7 @@
       {
         "arena": "agents",
         "category": "androidnative",
-        "elo": 1200,
+        "elo": 1202,
         "win_rate": 52.8,
         "rank": 13
       },
@@ -76,13 +76,13 @@
         "arena": "agents",
         "category": "blender3d",
         "elo": 958,
-        "win_rate": 30.7,
+        "win_rate": 30.6,
         "rank": 22
       },
       {
         "arena": "agents",
         "category": "codetovideo",
-        "elo": 1083,
+        "elo": 1082,
         "win_rate": 40.5,
         "rank": 28
       },
@@ -96,7 +96,7 @@
       {
         "arena": "agents",
         "category": "godotgamedev",
-        "elo": 1188,
+        "elo": 1189,
         "win_rate": 53.4,
         "rank": 14
       },
@@ -110,30 +110,30 @@
       {
         "arena": "agents",
         "category": "mobileapps",
-        "elo": 1199,
+        "elo": 1198,
         "win_rate": 50,
         "rank": 24
       },
       {
         "arena": "agents",
         "category": "pdf",
-        "elo": 1212,
+        "elo": 1211,
         "win_rate": 52.9,
         "rank": 19
       },
       {
         "arena": "agents",
         "category": "python-pptxslides",
-        "elo": 1175,
-        "win_rate": 47.8,
+        "elo": 1176,
+        "win_rate": 47.9,
         "rank": 15
       },
       {
         "arena": "agents",
         "category": "spreadsheet",
-        "elo": 1044,
+        "elo": 1047,
         "win_rate": 23.5,
-        "rank": 30
+        "rank": 32
       },
       {
         "arena": "agents",
@@ -152,7 +152,7 @@
       {
         "arena": "models",
         "category": "asciiart",
-        "elo": 1185,
+        "elo": 1179,
         "win_rate": 50.5,
         "rank": 31
       },
@@ -180,15 +180,15 @@
       {
         "arena": "models",
         "category": "svg",
-        "elo": 1235,
+        "elo": 1236,
         "win_rate": 48.7,
-        "rank": 38
+        "rank": 37
       },
       {
         "arena": "models",
         "category": "uicomponent",
         "elo": 1255,
-        "win_rate": 53.2,
+        "win_rate": 53.1,
         "rank": 39
       },
       {

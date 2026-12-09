@@ -19,9 +19,9 @@
     "instruct_type": null
   },
   "pricing": {
-    "prompt": "0.00000025",
-    "completion": "0.000002",
-    "input_cache_read": "0.0000001"
+    "prompt": "0.0000006",
+    "completion": "0.0000024",
+    "input_cache_read": "0.00000012"
   },
   "top_provider": {
     "context_length": 262144,
@@ -76,9 +76,16 @@
       {
         "arena": "agents",
         "category": "pdf",
-        "elo": 1114,
-        "win_rate": 37.4,
+        "elo": 1115,
+        "win_rate": 37.6,
         "rank": 43
+      },
+      {
+        "arena": "agents",
+        "category": "spreadsheet",
+        "elo": 1160,
+        "win_rate": 47.6,
+        "rank": 20
       },
       {
         "arena": "models",
@@ -90,9 +97,9 @@
       {
         "arena": "models",
         "category": "asciiart",
-        "elo": 1094,
+        "elo": 1088,
         "win_rate": 39.2,
-        "rank": 66
+        "rank": 67
       },
       {
         "arena": "models",
@@ -105,7 +112,7 @@
         "arena": "models",
         "category": "dataviz",
         "elo": 1135,
-        "win_rate": 37.4,
+        "win_rate": 37.5,
         "rank": 94
       },
       {
@@ -134,7 +141,7 @@
         "category": "website",
         "elo": 1178,
         "win_rate": 34.3,
-        "rank": 104
+        "rank": 105
       }
     ],
     "artificial_analysis": {
