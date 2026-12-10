@@ -6,7 +6,7 @@
   "name": "inclusionAI: Ling 3.2 Flash",
   "created": 1794591958,
   "description": "Ling 3.2 Flash is a hybrid reasoning model from inclusionAI that accepts text and image input, with a 1M-token context window and up to 200 images per request. Thinking can...",
-  "context_length": 262144,
+  "context_length": 1048576,
   "architecture": {
     "modality": "text+image->text",
     "input_modalities": [
@@ -34,11 +34,13 @@
     "frequency_penalty",
     "include_reasoning",
     "logit_bias",
+    "logprobs",
     "max_tokens",
     "min_p",
     "presence_penalty",
     "reasoning",
     "repetition_penalty",
+    "response_format",
     "seed",
     "stop",
     "structured_outputs",
@@ -46,6 +48,7 @@
     "tool_choice",
     "tools",
     "top_k",
+    "top_logprobs",
     "top_p"
   ],
   "default_parameters": {},
@@ -74,7 +77,7 @@
       "engineering_index": 37,
       "economics_index": 41,
       "cyber_index": null,
-      "openness_index": null,
+      "openness_index": 39,
       "multilingual_index": null,
       "decision_index": null
     }

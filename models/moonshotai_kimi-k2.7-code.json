@@ -83,7 +83,7 @@
       {
         "arena": "agents",
         "category": "androidnative",
-        "elo": 1121,
+        "elo": 1119,
         "win_rate": 46,
         "rank": 32
       },
@@ -92,7 +92,7 @@
         "category": "fullstack",
         "elo": 1223,
         "win_rate": 50.9,
-        "rank": 30
+        "rank": 31
       },
       {
         "arena": "agents",
@@ -104,7 +104,7 @@
       {
         "arena": "agents",
         "category": "htmlslides",
-        "elo": 1106,
+        "elo": 1107,
         "win_rate": 53.9,
         "rank": 11
       },
@@ -120,7 +120,7 @@
         "category": "python-pptxslides",
         "elo": 1118,
         "win_rate": 44.5,
-        "rank": 24
+        "rank": 25
       },
       {
         "arena": "agents",
@@ -139,15 +139,15 @@
       {
         "arena": "models",
         "category": "asciiart",
-        "elo": 1165,
+        "elo": 1161,
         "win_rate": 47.5,
         "rank": 36
       },
       {
         "arena": "models",
         "category": "codecategories",
-        "elo": 1295,
-        "win_rate": 49.5,
+        "elo": 1296,
+        "win_rate": 49.4,
         "rank": 49
       },
       {
@@ -160,15 +160,15 @@
       {
         "arena": "models",
         "category": "gamedev",
-        "elo": 1190,
-        "win_rate": 46.1,
-        "rank": 57
+        "elo": 1189,
+        "win_rate": 46,
+        "rank": 56
       },
       {
         "arena": "models",
         "category": "svg",
         "elo": 1214,
-        "win_rate": 43.2,
+        "win_rate": 43.3,
         "rank": 47
       },
       {
@@ -181,9 +181,9 @@
       {
         "arena": "models",
         "category": "website",
-        "elo": 1305,
-        "win_rate": 51.2,
-        "rank": 42
+        "elo": 1303,
+        "win_rate": 50.9,
+        "rank": 46
       }
     ],
     "artificial_analysis": {

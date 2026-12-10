@@ -59,6 +59,17 @@
     "/api/v1/responses",
     "/api/v1/images"
   ],
+  "benchmarks": {
+    "design_arena": [
+      {
+        "arena": "models",
+        "category": "image",
+        "elo": 1394,
+        "win_rate": 64.7,
+        "rank": 3
+      }
+    ]
+  },
   "reasoning": {
     "mandatory": false,
     "default_enabled": true,

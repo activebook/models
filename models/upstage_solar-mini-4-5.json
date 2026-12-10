@@ -62,16 +62,16 @@
       {
         "arena": "models",
         "category": "3d",
-        "elo": 1129,
-        "win_rate": 33.7,
-        "rank": 78
+        "elo": 1128,
+        "win_rate": 33.5,
+        "rank": 79
       },
       {
         "arena": "models",
         "category": "codecategories",
-        "elo": 1226,
-        "win_rate": 35.7,
-        "rank": 74
+        "elo": 1227,
+        "win_rate": 35.8,
+        "rank": 73
       },
       {
         "arena": "models",
@@ -83,8 +83,8 @@
       {
         "arena": "models",
         "category": "gamedev",
-        "elo": 1105,
-        "win_rate": 29.7,
+        "elo": 1103,
+        "win_rate": 29.5,
         "rank": 90
       },
       {
@@ -97,11 +97,26 @@
       {
         "arena": "models",
         "category": "website",
-        "elo": 1233,
-        "win_rate": 38.1,
-        "rank": 76
+        "elo": 1239,
+        "win_rate": 38.8,
+        "rank": 71
       }
-    ]
+    ],
+    "artificial_analysis": {
+      "intelligence_index": 24,
+      "coding_index": null,
+      "agentic_index": null,
+      "finance_and_accounting_index": 39,
+      "strategy_and_ops_index": 44,
+      "legal_index": 33,
+      "healthcare_and_medical_index": 35,
+      "engineering_index": 32,
+      "economics_index": 34,
+      "cyber_index": null,
+      "openness_index": null,
+      "multilingual_index": null,
+      "decision_index": null
+    }
   },
   "reasoning": {
     "mandatory": false,

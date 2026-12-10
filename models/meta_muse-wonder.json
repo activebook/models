@@ -73,50 +73,50 @@
       {
         "arena": "agents",
         "category": "codetovideo",
-        "elo": 1181,
-        "win_rate": 52.5,
+        "elo": 1184,
+        "win_rate": 52.9,
         "rank": 15
       },
       {
         "arena": "agents",
         "category": "htmlslides",
-        "elo": 1137,
+        "elo": 1138,
         "win_rate": 14.7,
         "rank": 7
       },
       {
         "arena": "agents",
         "category": "mobileapps",
-        "elo": 1219,
-        "win_rate": 50.8,
-        "rank": 18
+        "elo": 1220,
+        "win_rate": 51.4,
+        "rank": 17
       },
       {
         "arena": "agents",
         "category": "pdf",
-        "elo": 1196,
-        "win_rate": 49.4,
-        "rank": 24
+        "elo": 1201,
+        "win_rate": 49.7,
+        "rank": 22
       },
       {
         "arena": "agents",
         "category": "python-pptxslides",
         "elo": 1047,
         "win_rate": 16.3,
-        "rank": 29
+        "rank": 30
       },
       {
         "arena": "agents",
         "category": "spreadsheet",
-        "elo": 1257,
+        "elo": 1255,
         "win_rate": 44,
-        "rank": 13
+        "rank": 14
       },
       {
         "arena": "models",
         "category": "3d",
-        "elo": 1416,
-        "win_rate": 60.9,
+        "elo": 1415,
+        "win_rate": 60.8,
         "rank": 6
       },
       {
@@ -136,16 +136,16 @@
       {
         "arena": "models",
         "category": "gamedev",
-        "elo": 1394,
+        "elo": 1393,
         "win_rate": 61.8,
         "rank": 6
       },
       {
         "arena": "models",
         "category": "svg",
-        "elo": 1341,
-        "win_rate": 54.7,
-        "rank": 11
+        "elo": 1343,
+        "win_rate": 55,
+        "rank": 10
       },
       {
         "arena": "models",
@@ -157,8 +157,8 @@
       {
         "arena": "models",
         "category": "website",
-        "elo": 1427,
-        "win_rate": 63.8,
+        "elo": 1426,
+        "win_rate": 63.6,
         "rank": 1
       }
     ],

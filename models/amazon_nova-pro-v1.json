@@ -51,7 +51,15 @@
     "/api/v1/responses"
   ],
   "benchmarks": {
-    "design_arena": [],
+    "design_arena": [
+      {
+        "arena": "models",
+        "category": "website",
+        "elo": 840,
+        "win_rate": 21.7,
+        "rank": 155
+      }
+    ],
     "artificial_analysis": {
       "intelligence_index": null,
       "coding_index": null,
