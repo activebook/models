@@ -23,19 +23,17 @@
   "pricing": {
     "prompt": "0.00000025",
     "completion": "0.000002",
-    "web_search": "0.01",
-    "input_cache_read": "0.000000025"
+    "input_cache_read": "0.00000003"
   },
   "top_provider": {
     "context_length": 400000,
-    "max_completion_tokens": 128000,
-    "is_moderated": true
+    "max_completion_tokens": 360000,
+    "is_moderated": false
   },
   "per_request_limits": null,
   "supported_parameters": [
     "include_reasoning",
     "max_completion_tokens",
-    "max_tokens",
     "reasoning",
     "reasoning_effort",
     "response_format",
@@ -55,7 +53,7 @@
   },
   "supported_voices": null,
   "knowledge_cutoff": "2024-05-31",
-  "expiration_date": "2026-12-11",
+  "expiration_date": null,
   "links": {
     "details": "/api/v1/models/openai/gpt-5-mini-2025-08-07/endpoints"
   },
@@ -70,14 +68,14 @@
       {
         "arena": "models",
         "category": "3d",
-        "elo": 977,
+        "elo": 976,
         "win_rate": 34.5,
         "rank": 123
       },
       {
         "arena": "models",
         "category": "asciiart",
-        "elo": 1097,
+        "elo": 1093,
         "win_rate": 45.1,
         "rank": 60
       },
@@ -98,21 +96,21 @@
       {
         "arena": "models",
         "category": "gamedev",
-        "elo": 1093,
+        "elo": 1092,
         "win_rate": 46.1,
-        "rank": 97
+        "rank": 99
       },
       {
         "arena": "models",
         "category": "svg",
         "elo": 1132,
         "win_rate": 45.8,
-        "rank": 75
+        "rank": 76
       },
       {
         "arena": "models",
         "category": "uicomponent",
-        "elo": 1085,
+        "elo": 1084,
         "win_rate": 41.9,
         "rank": 106
       },

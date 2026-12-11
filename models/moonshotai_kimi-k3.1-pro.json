@@ -74,7 +74,7 @@
       {
         "arena": "agents",
         "category": "androidnative",
-        "elo": 1154,
+        "elo": 1153,
         "win_rate": 44.9,
         "rank": 26
       },
@@ -82,14 +82,14 @@
         "arena": "agents",
         "category": "codetovideo",
         "elo": 1227,
-        "win_rate": 59.1,
+        "win_rate": 59.4,
         "rank": 11
       },
       {
         "arena": "agents",
         "category": "fullstack",
-        "elo": 1391,
-        "win_rate": 61.5,
+        "elo": 1389,
+        "win_rate": 61.4,
         "rank": 4
       },
       {
@@ -102,14 +102,14 @@
       {
         "arena": "agents",
         "category": "pdf",
-        "elo": 1237,
-        "win_rate": 56.8,
+        "elo": 1233,
+        "win_rate": 56.4,
         "rank": 14
       },
       {
         "arena": "agents",
         "category": "python-pptxslides",
-        "elo": 1287,
+        "elo": 1288,
         "win_rate": 60.8,
         "rank": 3
       },
@@ -131,14 +131,14 @@
         "arena": "models",
         "category": "3d",
         "elo": 1410,
-        "win_rate": 66.8,
+        "win_rate": 66.9,
         "rank": 7
       },
       {
         "arena": "models",
         "category": "asciiart",
         "elo": 1272,
-        "win_rate": 56.6,
+        "win_rate": 55.9,
         "rank": 11
       },
       {
@@ -167,20 +167,20 @@
         "category": "svg",
         "elo": 1365,
         "win_rate": 60,
-        "rank": 5
+        "rank": 6
       },
       {
         "arena": "models",
         "category": "uicomponent",
         "elo": 1345,
         "win_rate": 59.1,
-        "rank": 6
+        "rank": 7
       },
       {
         "arena": "models",
         "category": "website",
-        "elo": 1373,
-        "win_rate": 57,
+        "elo": 1374,
+        "win_rate": 57.1,
         "rank": 9
       }
     ],

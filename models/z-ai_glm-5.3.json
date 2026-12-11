@@ -74,22 +74,22 @@
       {
         "arena": "agents",
         "category": "pdf",
-        "elo": 1223,
-        "win_rate": 55.2,
-        "rank": 16
+        "elo": 1221,
+        "win_rate": 55,
+        "rank": 18
       },
       {
         "arena": "models",
         "category": "3d",
-        "elo": 1277,
+        "elo": 1275,
         "win_rate": 55.4,
-        "rank": 23
+        "rank": 24
       },
       {
         "arena": "models",
         "category": "asciiart",
-        "elo": 1181,
-        "win_rate": 46.1,
+        "elo": 1178,
+        "win_rate": 46,
         "rank": 29
       },
       {
@@ -97,7 +97,7 @@
         "category": "codecategories",
         "elo": 1337,
         "win_rate": 52,
-        "rank": 27
+        "rank": 26
       },
       {
         "arena": "models",
@@ -118,19 +118,19 @@
         "category": "svg",
         "elo": 1291,
         "win_rate": 50.6,
-        "rank": 21
+        "rank": 22
       },
       {
         "arena": "models",
         "category": "uicomponent",
         "elo": 1275,
         "win_rate": 53.2,
-        "rank": 28
+        "rank": 27
       },
       {
         "arena": "models",
         "category": "website",
-        "elo": 1327,
+        "elo": 1328,
         "win_rate": 52.1,
         "rank": 26
       },

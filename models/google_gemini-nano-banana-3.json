@@ -37,9 +37,7 @@
     "max_tokens",
     "reasoning",
     "reasoning_effort",
-    "response_format",
     "seed",
-    "structured_outputs",
     "temperature",
     "tool_choice",
     "tools",
@@ -64,9 +62,16 @@
       {
         "arena": "models",
         "category": "image",
-        "elo": 1394,
-        "win_rate": 64.7,
-        "rank": 3
+        "elo": 1374,
+        "win_rate": 62.3,
+        "rank": 4
+      },
+      {
+        "arena": "models",
+        "category": "imageediting",
+        "elo": 1362,
+        "win_rate": 66.3,
+        "rank": 1
       }
     ]
   },

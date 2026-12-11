@@ -23,8 +23,7 @@
   "pricing": {
     "prompt": "0.0000002",
     "completion": "0.0000008",
-    "web_search": "0.01",
-    "input_cache_read": "0.00000005"
+    "web_search": "0.01"
   },
   "top_provider": {
     "context_length": 1047576,
@@ -57,7 +56,7 @@
       {
         "arena": "models",
         "category": "3d",
-        "elo": 796,
+        "elo": 794,
         "win_rate": 30.5,
         "rank": 140
       },
@@ -85,7 +84,7 @@
       {
         "arena": "models",
         "category": "uicomponent",
-        "elo": 940,
+        "elo": 939,
         "win_rate": 45.4,
         "rank": 134
       },
