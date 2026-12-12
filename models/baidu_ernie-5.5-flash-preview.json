@@ -55,7 +55,22 @@
     "/api/v1/responses"
   ],
   "benchmarks": {
-    "design_arena": [],
+    "design_arena": [
+      {
+        "arena": "agents",
+        "category": "pdf",
+        "elo": 1198,
+        "win_rate": 52,
+        "rank": 23
+      },
+      {
+        "arena": "models",
+        "category": "gamedev",
+        "elo": 1152,
+        "win_rate": 38.8,
+        "rank": 62
+      }
+    ],
     "artificial_analysis": {
       "intelligence_index": 31,
       "coding_index": null,

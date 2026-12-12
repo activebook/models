@@ -1424,6 +1424,14 @@
     "file": "models/openai_gpt-6.2-sol:batch.json"
   },
   {
+    "name": "gpt-6.3-astra",
+    "file": "models/openai_gpt-6.3-astra.json"
+  },
+  {
+    "name": "gpt-6.3-astra:batch",
+    "file": "models/openai_gpt-6.3-astra:batch.json"
+  },
+  {
     "name": "gpt-astra-latest",
     "file": "models/~openai_gpt-astra-latest.json"
   },

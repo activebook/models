@@ -2,8 +2,8 @@
   "id": "~openai/gpt-astra-latest",
   "canonical_slug": "~openai/gpt-astra-latest",
   "alias_target": {
-    "slug": "openai/gpt-6.2-astra",
-    "name": "OpenAI: GPT-6.2 Astra"
+    "slug": "openai/gpt-6.3-astra",
+    "name": "OpenAI: GPT-6.3 Astra"
   },
   "hugging_face_id": null,
   "is_open_weight": false,
@@ -12,11 +12,12 @@
   "description": "This model always redirects to the latest model in the GPT Astra family.",
   "context_length": 1050000,
   "architecture": {
-    "modality": "text+image+file->text",
+    "modality": "text+image+file+audio->text",
     "input_modalities": [
       "file",
       "image",
-      "text"
+      "text",
+      "audio"
     ],
     "output_modalities": [
       "text"
@@ -27,6 +28,7 @@
   "pricing": {
     "prompt": "0.000008",
     "completion": "0.00004",
+    "web_search": "0.01",
     "input_cache_read": "0.0000004",
     "input_cache_write": "0.00001",
     "overrides": [
@@ -42,12 +44,11 @@
   "top_provider": {
     "context_length": 1050000,
     "max_completion_tokens": 128000,
-    "is_moderated": false
+    "is_moderated": true
   },
   "per_request_limits": null,
   "supported_parameters": [
     "include_reasoning",
-    "max_completion_tokens",
     "max_tokens",
     "reasoning",
     "reasoning_effort",

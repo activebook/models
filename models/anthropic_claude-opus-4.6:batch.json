@@ -70,29 +70,29 @@
       {
         "arena": "agents",
         "category": "androidnative",
-        "elo": 1173,
+        "elo": 1172,
         "win_rate": 60.9,
         "rank": 20
       },
       {
         "arena": "agents",
         "category": "blender3d",
-        "elo": 941,
-        "win_rate": 31.2,
+        "elo": 923,
+        "win_rate": 31.3,
         "rank": 24
       },
       {
         "arena": "agents",
         "category": "codetovideo",
-        "elo": 1106,
-        "win_rate": 42.9,
+        "elo": 1095,
+        "win_rate": 42.6,
         "rank": 25
       },
       {
         "arena": "agents",
         "category": "fullstack",
         "elo": 1265,
-        "win_rate": 58.6,
+        "win_rate": 58.5,
         "rank": 22
       },
       {
@@ -100,28 +100,28 @@
         "category": "mobileapps",
         "elo": 1192,
         "win_rate": 56.5,
-        "rank": 25
-      },
-      {
-        "arena": "agents",
-        "category": "pdf",
-        "elo": 1177,
-        "win_rate": 49.1,
         "rank": 26
       },
       {
         "arena": "agents",
+        "category": "pdf",
+        "elo": 1168,
+        "win_rate": 48.9,
+        "rank": 28
+      },
+      {
+        "arena": "agents",
         "category": "spreadsheet",
-        "elo": 990,
-        "win_rate": 18.2,
+        "elo": 997,
+        "win_rate": 18.8,
         "rank": 43
       },
       {
         "arena": "agents",
         "category": "webapps",
-        "elo": 1166,
+        "elo": 1165,
         "win_rate": 55.1,
-        "rank": 28
+        "rank": 29
       },
       {
         "arena": "models",
@@ -154,9 +154,9 @@
       {
         "arena": "models",
         "category": "gamedev",
-        "elo": 1246,
+        "elo": 1223,
         "win_rate": 61.2,
-        "rank": 31
+        "rank": 32
       },
       {
         "arena": "models",
@@ -177,7 +177,7 @@
         "category": "website",
         "elo": 1332,
         "win_rate": 61,
-        "rank": 25
+        "rank": 24
       }
     ],
     "artificial_analysis": {

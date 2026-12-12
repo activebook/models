@@ -52,7 +52,7 @@
   "default_parameters": {},
   "supported_voices": null,
   "knowledge_cutoff": null,
-  "expiration_date": null,
+  "expiration_date": "2027-01-10",
   "links": {
     "details": "/api/v1/models/inclusionai/lingsante-3.1-air-vl-20261126/endpoints"
   },

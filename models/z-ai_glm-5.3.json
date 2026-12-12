@@ -73,10 +73,17 @@
     "design_arena": [
       {
         "arena": "agents",
+        "category": "mobileapps",
+        "elo": 1180,
+        "win_rate": 52.2,
+        "rank": 29
+      },
+      {
+        "arena": "agents",
         "category": "pdf",
-        "elo": 1221,
-        "win_rate": 55,
-        "rank": 18
+        "elo": 1209,
+        "win_rate": 54.5,
+        "rank": 19
       },
       {
         "arena": "models",
@@ -88,7 +95,7 @@
       {
         "arena": "models",
         "category": "asciiart",
-        "elo": 1178,
+        "elo": 1177,
         "win_rate": 46,
         "rank": 29
       },
@@ -109,14 +116,14 @@
       {
         "arena": "models",
         "category": "gamedev",
-        "elo": 1266,
+        "elo": 1244,
         "win_rate": 50.4,
         "rank": 26
       },
       {
         "arena": "models",
         "category": "svg",
-        "elo": 1291,
+        "elo": 1290,
         "win_rate": 50.6,
         "rank": 22
       },
@@ -140,13 +147,6 @@
         "elo": 1189,
         "win_rate": 39.1,
         "rank": 2
-      },
-      {
-        "arena": "agents",
-        "category": "mobileapps",
-        "elo": 1180,
-        "win_rate": 52.2,
-        "rank": 28
       },
       {
         "arena": "agents",
