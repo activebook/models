@@ -72,9 +72,23 @@
     "design_arena": [
       {
         "arena": "agents",
+        "category": "codetovideo",
+        "elo": 1494,
+        "win_rate": 86.7,
+        "rank": 1
+      },
+      {
+        "arena": "agents",
         "category": "pdf",
-        "elo": 1437,
-        "win_rate": 82.3,
+        "elo": 1384,
+        "win_rate": 77.4,
+        "rank": 1
+      },
+      {
+        "arena": "models",
+        "category": "gamedev",
+        "elo": 1639,
+        "win_rate": 87.8,
         "rank": 1
       }
     ],
