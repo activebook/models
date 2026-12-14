@@ -59,16 +59,23 @@
       {
         "arena": "agents",
         "category": "pdf",
-        "elo": 1175,
-        "win_rate": 50,
-        "rank": 27
+        "elo": 1159,
+        "win_rate": 46.3,
+        "rank": 32
       },
       {
         "arena": "models",
         "category": "gamedev",
-        "elo": 1170,
-        "win_rate": 38.4,
-        "rank": 61
+        "elo": 1167,
+        "win_rate": 37.9,
+        "rank": 64
+      },
+      {
+        "arena": "models",
+        "category": "website",
+        "elo": 1280,
+        "win_rate": 44,
+        "rank": 58
       }
     ],
     "artificial_analysis": {

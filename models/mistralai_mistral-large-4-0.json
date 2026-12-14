@@ -66,8 +66,8 @@
       {
         "arena": "models",
         "category": "3d",
-        "elo": 1254,
-        "win_rate": 45,
+        "elo": 1252,
+        "win_rate": 45.1,
         "rank": 27
       },
       {
@@ -80,8 +80,8 @@
       {
         "arena": "models",
         "category": "codecategories",
-        "elo": 1346,
-        "win_rate": 47.4,
+        "elo": 1347,
+        "win_rate": 47.5,
         "rank": 21
       },
       {
@@ -94,9 +94,9 @@
       {
         "arena": "models",
         "category": "gamedev",
-        "elo": 1279,
-        "win_rate": 47.1,
-        "rank": 23
+        "elo": 1284,
+        "win_rate": 47.4,
+        "rank": 21
       },
       {
         "arena": "models",
@@ -115,9 +115,9 @@
       {
         "arena": "models",
         "category": "website",
-        "elo": 1332,
+        "elo": 1333,
         "win_rate": 48.1,
-        "rank": 25
+        "rank": 24
       }
     ],
     "artificial_analysis": {

@@ -74,14 +74,14 @@
       {
         "arena": "agents",
         "category": "pdf",
-        "elo": 1175,
+        "elo": 1176,
         "win_rate": 49.5,
-        "rank": 28
+        "rank": 27
       },
       {
         "arena": "models",
         "category": "3d",
-        "elo": 1269,
+        "elo": 1267,
         "win_rate": 54.9,
         "rank": 24
       },
@@ -97,7 +97,7 @@
         "category": "codecategories",
         "elo": 1321,
         "win_rate": 48.3,
-        "rank": 33
+        "rank": 32
       },
       {
         "arena": "models",
@@ -109,7 +109,7 @@
       {
         "arena": "models",
         "category": "gamedev",
-        "elo": 1241,
+        "elo": 1243,
         "win_rate": 46.8,
         "rank": 31
       },

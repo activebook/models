@@ -452,6 +452,10 @@
     "file": "models/deepseek_deepseek-v4.1-flash-1017:tee.json"
   },
   {
+    "name": "deepseek-v4.1-flash-1214",
+    "file": "models/deepseek_deepseek-v4.1-flash-1214.json"
+  },
+  {
     "name": "deepseek-v4.1-flash:batch",
     "file": "models/deepseek_deepseek-v4.1-flash:batch.json"
   },
@@ -960,6 +964,10 @@
     "file": "models/z-ai_glm-5.3:batch.json"
   },
   {
+    "name": "glm-5.3:free",
+    "file": "models/z-ai_glm-5.3:free.json"
+  },
+  {
     "name": "glm-5.4",
     "file": "models/z-ai_glm-5.4.json"
   },
@@ -978,6 +986,10 @@
   {
     "name": "glm-latest",
     "file": "models/~z-ai_glm-latest.json"
+  },
+  {
+    "name": "glm-latest:free",
+    "file": "models/~z-ai_glm-latest:free.json"
   },
   {
     "name": "goliath-120b",

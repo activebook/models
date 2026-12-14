@@ -72,23 +72,51 @@
     "design_arena": [
       {
         "arena": "agents",
+        "category": "androidnative",
+        "elo": 1386,
+        "win_rate": 73.6,
+        "rank": 1
+      },
+      {
+        "arena": "agents",
+        "category": "blender3d",
+        "elo": 1586,
+        "win_rate": 92.6,
+        "rank": 1
+      },
+      {
+        "arena": "agents",
         "category": "codetovideo",
-        "elo": 1494,
-        "win_rate": 86.7,
+        "elo": 1508,
+        "win_rate": 87.5,
+        "rank": 1
+      },
+      {
+        "arena": "agents",
+        "category": "mobileapps",
+        "elo": 1371,
+        "win_rate": 69.4,
         "rank": 1
       },
       {
         "arena": "agents",
         "category": "pdf",
-        "elo": 1384,
-        "win_rate": 77.4,
+        "elo": 1380,
+        "win_rate": 76.6,
         "rank": 1
+      },
+      {
+        "arena": "agents",
+        "category": "spreadsheet",
+        "elo": 1073,
+        "win_rate": 50,
+        "rank": 31
       },
       {
         "arena": "models",
         "category": "gamedev",
-        "elo": 1639,
-        "win_rate": 87.8,
+        "elo": 1607,
+        "win_rate": 85.4,
         "rank": 1
       }
     ],
