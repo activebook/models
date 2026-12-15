@@ -77,36 +77,36 @@
       {
         "arena": "agents",
         "category": "androidnative",
-        "elo": 1260,
-        "win_rate": 60.2,
+        "elo": 1262,
+        "win_rate": 60.3,
         "rank": 6
       },
       {
         "arena": "agents",
         "category": "blender3d",
         "elo": 1094,
-        "win_rate": 41.6,
+        "win_rate": 41.8,
         "rank": 13
       },
       {
         "arena": "agents",
         "category": "codetovideo",
         "elo": 1109,
-        "win_rate": 46.4,
+        "win_rate": 46.3,
         "rank": 22
       },
       {
         "arena": "agents",
         "category": "fullstack",
-        "elo": 1310,
+        "elo": 1309,
         "win_rate": 54.8,
         "rank": 16
       },
       {
         "arena": "agents",
         "category": "godotgamedev",
-        "elo": 1243,
-        "win_rate": 53.3,
+        "elo": 1235,
+        "win_rate": 53.2,
         "rank": 4
       },
       {
@@ -126,15 +126,15 @@
       {
         "arena": "agents",
         "category": "pdf",
-        "elo": 1227,
-        "win_rate": 56.4,
-        "rank": 17
+        "elo": 1229,
+        "win_rate": 56.3,
+        "rank": 18
       },
       {
         "arena": "agents",
         "category": "python-pptxslides",
-        "elo": 1211,
-        "win_rate": 50.4,
+        "elo": 1196,
+        "win_rate": 47.5,
         "rank": 11
       },
       {
@@ -142,21 +142,21 @@
         "category": "spreadsheet",
         "elo": 1253,
         "win_rate": 47.9,
-        "rank": 11
+        "rank": 12
       },
       {
         "arena": "agents",
         "category": "webapps",
-        "elo": 1207,
+        "elo": 1210,
         "win_rate": 55.1,
-        "rank": 18
+        "rank": 19
       },
       {
         "arena": "models",
         "category": "3d",
-        "elo": 1226,
+        "elo": 1228,
         "win_rate": 51.7,
-        "rank": 32
+        "rank": 34
       },
       {
         "arena": "models",
@@ -170,7 +170,7 @@
         "category": "codecategories",
         "elo": 1332,
         "win_rate": 51.6,
-        "rank": 30
+        "rank": 32
       },
       {
         "arena": "models",
@@ -182,16 +182,16 @@
       {
         "arena": "models",
         "category": "gamedev",
-        "elo": 1250,
+        "elo": 1248,
         "win_rate": 52.5,
-        "rank": 29
+        "rank": 31
       },
       {
         "arena": "models",
         "category": "svg",
         "elo": 1270,
         "win_rate": 47.3,
-        "rank": 28
+        "rank": 30
       },
       {
         "arena": "models",
@@ -205,7 +205,7 @@
         "category": "website",
         "elo": 1328,
         "win_rate": 51.2,
-        "rank": 27
+        "rank": 29
       }
     ],
     "artificial_analysis": {

@@ -456,6 +456,10 @@
     "file": "models/deepseek_deepseek-v4.1-flash-1214.json"
   },
   {
+    "name": "deepseek-v4.1-flash-1214:batch",
+    "file": "models/deepseek_deepseek-v4.1-flash-1214:batch.json"
+  },
+  {
     "name": "deepseek-v4.1-flash:batch",
     "file": "models/deepseek_deepseek-v4.1-flash:batch.json"
   },

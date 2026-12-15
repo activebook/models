@@ -109,21 +109,21 @@
       {
         "arena": "agents",
         "category": "fullstack",
-        "elo": 1196,
+        "elo": 1195,
         "win_rate": 52.1,
         "rank": 36
       },
       {
         "arena": "agents",
         "category": "godotgamedev",
-        "elo": 922,
+        "elo": 914,
         "win_rate": 26.9,
-        "rank": 35
+        "rank": 36
       },
       {
         "arena": "agents",
         "category": "htmlslides",
-        "elo": 1026,
+        "elo": 1027,
         "win_rate": 44.6,
         "rank": 23
       },
@@ -132,7 +132,7 @@
         "category": "mobileapps",
         "elo": 1120,
         "win_rate": 50.5,
-        "rank": 47
+        "rank": 49
       },
       {
         "arena": "agents",
@@ -146,21 +146,21 @@
         "category": "python-pptxslides",
         "elo": 1165,
         "win_rate": 51.9,
-        "rank": 16
+        "rank": 17
       },
       {
         "arena": "agents",
         "category": "webapps",
-        "elo": 1084,
+        "elo": 1087,
         "win_rate": 45.1,
-        "rank": 39
+        "rank": 40
       },
       {
         "arena": "models",
         "category": "3d",
-        "elo": 1160,
+        "elo": 1162,
         "win_rate": 52.1,
-        "rank": 59
+        "rank": 61
       },
       {
         "arena": "models",
@@ -172,9 +172,9 @@
       {
         "arena": "models",
         "category": "codecategories",
-        "elo": 1270,
+        "elo": 1271,
         "win_rate": 49.1,
-        "rank": 62
+        "rank": 64
       },
       {
         "arena": "models",
@@ -186,16 +186,16 @@
       {
         "arena": "models",
         "category": "gamedev",
-        "elo": 1173,
+        "elo": 1171,
         "win_rate": 48.4,
-        "rank": 59
+        "rank": 61
       },
       {
         "arena": "models",
         "category": "svg",
-        "elo": 1193,
+        "elo": 1192,
         "win_rate": 47.9,
-        "rank": 57
+        "rank": 59
       },
       {
         "arena": "models",
@@ -209,7 +209,7 @@
         "category": "website",
         "elo": 1270,
         "win_rate": 48.5,
-        "rank": 63
+        "rank": 65
       }
     ]
   },

@@ -55,7 +55,7 @@
   },
   "supported_voices": null,
   "knowledge_cutoff": null,
-  "expiration_date": null,
+  "expiration_date": "2027-01-20",
   "links": {
     "details": "/api/v1/models/openai/gpt-audio-mini/endpoints"
   },

@@ -55,7 +55,7 @@
   },
   "supported_voices": null,
   "knowledge_cutoff": "2025-01-31",
-  "expiration_date": null,
+  "expiration_date": "2026-12-28",
   "links": {
     "details": "/api/v1/models/anthropic/claude-4.1-opus-20250805/endpoints"
   },
@@ -67,9 +67,9 @@
       {
         "arena": "models",
         "category": "3d",
-        "elo": 1104,
+        "elo": 1107,
         "win_rate": 52.2,
-        "rank": 85
+        "rank": 87
       },
       {
         "arena": "models",
@@ -83,7 +83,7 @@
         "category": "codecategories",
         "elo": 1213,
         "win_rate": 55.9,
-        "rank": 82
+        "rank": 84
       },
       {
         "arena": "models",
@@ -95,7 +95,7 @@
       {
         "arena": "models",
         "category": "gamedev",
-        "elo": 1128,
+        "elo": 1126,
         "win_rate": 58.6,
         "rank": 82
       },
@@ -104,7 +104,7 @@
         "category": "svg",
         "elo": 1194,
         "win_rate": 60.8,
-        "rank": 56
+        "rank": 58
       },
       {
         "arena": "models",
@@ -118,7 +118,7 @@
         "category": "website",
         "elo": 1217,
         "win_rate": 55.3,
-        "rank": 87
+        "rank": 89
       }
     ]
   },

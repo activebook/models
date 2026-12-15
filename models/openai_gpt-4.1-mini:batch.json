@@ -44,7 +44,7 @@
   "default_parameters": {},
   "supported_voices": null,
   "knowledge_cutoff": "2024-06-30",
-  "expiration_date": null,
+  "expiration_date": "2027-01-14",
   "links": {
     "details": "/api/v1/models/openai/gpt-4.1-mini-2025-04-14/endpoints"
   },
@@ -56,16 +56,16 @@
       {
         "arena": "models",
         "category": "3d",
-        "elo": 786,
+        "elo": 788,
         "win_rate": 30.5,
-        "rank": 140
+        "rank": 142
       },
       {
         "arena": "models",
         "category": "codecategories",
-        "elo": 1034,
+        "elo": 1035,
         "win_rate": 47.5,
-        "rank": 138
+        "rank": 140
       },
       {
         "arena": "models",
@@ -77,9 +77,9 @@
       {
         "arena": "models",
         "category": "gamedev",
-        "elo": 1025,
+        "elo": 1022,
         "win_rate": 58.5,
-        "rank": 123
+        "rank": 125
       },
       {
         "arena": "models",
@@ -93,7 +93,7 @@
         "category": "website",
         "elo": 1040,
         "win_rate": 47.9,
-        "rank": 140
+        "rank": 142
       }
     ]
   }

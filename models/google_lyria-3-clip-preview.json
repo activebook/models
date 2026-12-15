@@ -22,7 +22,8 @@
   },
   "pricing": {
     "prompt": "0",
-    "completion": "0"
+    "completion": "0",
+    "request": "0.04"
   },
   "top_provider": {
     "context_length": 1048576,
