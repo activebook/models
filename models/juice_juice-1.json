@@ -1,0 +1,46 @@
+{
+  "id": "juice/juice-1",
+  "canonical_slug": "juice/juice-1-20261215",
+  "hugging_face_id": null,
+  "is_open_weight": false,
+  "name": "MagicPath: Juice 1",
+  "created": 1797368414,
+  "description": "Juice 1 is a design model from MagicPath. Given a prompt describing a page, and optionally up to four reference images such as screenshots or logos, it returns one complete...",
+  "context_length": 32000,
+  "architecture": {
+    "modality": "text+image->text",
+    "input_modalities": [
+      "text",
+      "image"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "tokenizer": "Other",
+    "instruct_type": null
+  },
+  "pricing": {
+    "prompt": "0.000004",
+    "completion": "0.000022"
+  },
+  "top_provider": {
+    "context_length": 32000,
+    "max_completion_tokens": 28800,
+    "is_moderated": false
+  },
+  "per_request_limits": null,
+  "supported_parameters": [],
+  "default_parameters": {},
+  "supported_voices": null,
+  "knowledge_cutoff": null,
+  "expiration_date": null,
+  "links": {
+    "details": "/api/v1/models/juice/juice-1-20261215/endpoints"
+  },
+  "endpoints": [
+    "/api/v1/chat/completions",
+    "/api/v1/completions",
+    "/api/v1/messages",
+    "/api/v1/responses"
+  ]
+}

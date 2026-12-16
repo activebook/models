@@ -75,6 +75,7 @@
   "reasoning": {
     "mandatory": true,
     "default_enabled": true,
+    "persistent": true,
     "supported_efforts": [
       "max",
       "xhigh",

@@ -113,23 +113,23 @@
       {
         "arena": "agents",
         "category": "androidnative",
-        "elo": 1136,
+        "elo": 1134,
         "win_rate": 50.8,
         "rank": 30
       },
       {
         "arena": "agents",
         "category": "fullstack",
-        "elo": 1135,
+        "elo": 1136,
         "win_rate": 43.1,
         "rank": 39
       },
       {
         "arena": "agents",
         "category": "godotgamedev",
-        "elo": 1129,
+        "elo": 1137,
         "win_rate": 52.3,
-        "rank": 23
+        "rank": 22
       },
       {
         "arena": "agents",
@@ -141,7 +141,7 @@
       {
         "arena": "agents",
         "category": "mobileapps",
-        "elo": 1127,
+        "elo": 1126,
         "win_rate": 50.4,
         "rank": 44
       },
@@ -157,21 +157,21 @@
         "category": "python-pptxslides",
         "elo": 1152,
         "win_rate": 43.3,
-        "rank": 21
+        "rank": 22
       },
       {
         "arena": "agents",
         "category": "webapps",
-        "elo": 1077,
+        "elo": 1076,
         "win_rate": 42.6,
-        "rank": 43
+        "rank": 44
       },
       {
         "arena": "models",
         "category": "3d",
-        "elo": 1146,
+        "elo": 1144,
         "win_rate": 48,
-        "rank": 68
+        "rank": 69
       },
       {
         "arena": "models",
@@ -184,7 +184,7 @@
         "arena": "models",
         "category": "codecategories",
         "elo": 1303,
-        "win_rate": 52.5,
+        "win_rate": 52.4,
         "rank": 49
       },
       {
@@ -197,8 +197,8 @@
       {
         "arena": "models",
         "category": "gamedev",
-        "elo": 1251,
-        "win_rate": 55.8,
+        "elo": 1250,
+        "win_rate": 55.7,
         "rank": 30
       },
       {
@@ -219,7 +219,7 @@
         "arena": "models",
         "category": "website",
         "elo": 1298,
-        "win_rate": 52.1,
+        "win_rate": 52,
         "rank": 50
       }
     ]

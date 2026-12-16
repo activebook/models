@@ -1744,6 +1744,10 @@
     "file": "models/typesafe_jev-router.json"
   },
   {
+    "name": "juice-1",
+    "file": "models/juice_juice-1.json"
+  },
+  {
     "name": "kat-coder-air-v2.5",
     "file": "models/kwaipilot_kat-coder-air-v2.5.json"
   },
@@ -2084,6 +2088,10 @@
     "file": "models/google_lyria-3-pro-preview.json"
   },
   {
+    "name": "lyria-4",
+    "file": "models/google_lyria-4.json"
+  },
+  {
     "name": "maestro-reasoning",
     "file": "models/arcee-ai_maestro-reasoning.json"
   },
@@ -2362,6 +2370,10 @@
   {
     "name": "muse-ember",
     "file": "models/meta_muse-ember.json"
+  },
+  {
+    "name": "muse-ember-1.1",
+    "file": "models/meta_muse-ember-1.1.json"
   },
   {
     "name": "muse-ember-1.1:free",
@@ -2996,6 +3008,10 @@
     "file": "models/qwen_qwen3.8-flash.json"
   },
   {
+    "name": "qwen3.8-flash-next",
+    "file": "models/qwen_qwen3.8-flash-next.json"
+  },
+  {
     "name": "qwen3.8-max",
     "file": "models/qwen_qwen3.8-max.json"
   },
@@ -3210,6 +3226,10 @@
   {
     "name": "tongyi-deepresearch-30b-a3b",
     "file": "models/alibaba_tongyi-deepresearch-30b-a3b.json"
+  },
+  {
+    "name": "toolcall-fast:free",
+    "file": "models/scaledown_toolcall-fast:free.json"
   },
   {
     "name": "toolcall:free",

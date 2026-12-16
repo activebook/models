@@ -20,8 +20,8 @@
     "instruct_type": null
   },
   "pricing": {
-    "prompt": "0.0000003",
-    "completion": "0.000001",
+    "prompt": "0.00000015",
+    "completion": "0.0000005",
     "input_cache_read": "0.00000003"
   },
   "top_provider": {
@@ -79,26 +79,26 @@
         "category": "python-pptxslides",
         "elo": 1232,
         "win_rate": 48,
-        "rank": 7
+        "rank": 8
       },
       {
         "arena": "agents",
         "category": "spreadsheet",
-        "elo": 1290,
+        "elo": 1291,
         "win_rate": 69.3,
-        "rank": 7
+        "rank": 6
       },
       {
         "arena": "agents",
         "category": "webapps",
-        "elo": 1274,
+        "elo": 1273,
         "win_rate": 55.4,
-        "rank": 8
+        "rank": 9
       },
       {
         "arena": "models",
         "category": "3d",
-        "elo": 1423,
+        "elo": 1421,
         "win_rate": 68.8,
         "rank": 6
       },
@@ -112,7 +112,7 @@
       {
         "arena": "models",
         "category": "gamedev",
-        "elo": 1395,
+        "elo": 1394,
         "win_rate": 64.5,
         "rank": 6
       },
