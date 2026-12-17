@@ -66,7 +66,15 @@
     "/api/v1/responses"
   ],
   "benchmarks": {
-    "design_arena": [],
+    "design_arena": [
+      {
+        "arena": "models",
+        "category": "gamedev",
+        "elo": 1286,
+        "win_rate": 51.9,
+        "rank": 21
+      }
+    ],
     "artificial_analysis": {
       "intelligence_index": 40,
       "coding_index": null,
@@ -80,7 +88,8 @@
       "cyber_index": 55,
       "openness_index": null,
       "multilingual_index": null,
-      "decision_index": null
+      "decision_index": null,
+      "coding_agent_index": null
     }
   },
   "reasoning": {

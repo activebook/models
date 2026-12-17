@@ -82,7 +82,7 @@
         "category": "website",
         "elo": 905,
         "win_rate": 29.2,
-        "rank": 154
+        "rank": 155
       }
     ],
     "artificial_analysis": {
@@ -98,7 +98,8 @@
       "cyber_index": null,
       "openness_index": 39,
       "multilingual_index": 75,
-      "decision_index": null
+      "decision_index": null,
+      "coding_agent_index": null
     }
   },
   "reasoning": {

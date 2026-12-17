@@ -5,7 +5,7 @@
   "is_open_weight": false,
   "name": "Auto Router (Beta)",
   "created": 1784311165,
-  "description": "The experimental version of our Auto Router where we test new improvements. Use it to get the latest and greatest version of our general purpose auto router, but expect beta...",
+  "description": "The experimental version of our Auto Router where we test new improvements. Each request bills at the routed model's rate (API pricing shows -1). Use it to get the latest...",
   "context_length": 2000000,
   "architecture": {
     "modality": "text+image+file+audio+video->text+image",

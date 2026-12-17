@@ -70,22 +70,22 @@
       {
         "arena": "agents",
         "category": "androidnative",
-        "elo": 1396,
-        "win_rate": 74.7,
+        "elo": 1395,
+        "win_rate": 74.8,
         "rank": 1
       },
       {
         "arena": "agents",
         "category": "blender3d",
-        "elo": 1594,
-        "win_rate": 92.4,
+        "elo": 1601,
+        "win_rate": 92.5,
         "rank": 1
       },
       {
         "arena": "agents",
         "category": "codetovideo",
-        "elo": 1503,
-        "win_rate": 87.4,
+        "elo": 1496,
+        "win_rate": 86.7,
         "rank": 1
       },
       {
@@ -98,15 +98,15 @@
       {
         "arena": "agents",
         "category": "pdf",
-        "elo": 1308,
-        "win_rate": 68,
+        "elo": 1309,
+        "win_rate": 68.2,
         "rank": 2
       },
       {
         "arena": "agents",
         "category": "python-pptxslides",
-        "elo": 1244,
-        "win_rate": 67.2,
+        "elo": 1245,
+        "win_rate": 67.5,
         "rank": 7
       },
       {
@@ -119,36 +119,36 @@
       {
         "arena": "agents",
         "category": "webapps",
-        "elo": 1361,
-        "win_rate": 62.4,
+        "elo": 1362,
+        "win_rate": 62.5,
         "rank": 1
       },
       {
         "arena": "models",
         "category": "3d",
-        "elo": 1585,
-        "win_rate": 71.8,
+        "elo": 1584,
+        "win_rate": 71.9,
         "rank": 1
       },
       {
         "arena": "models",
         "category": "codecategories",
-        "elo": 1524,
-        "win_rate": 66.6,
+        "elo": 1526,
+        "win_rate": 66.9,
         "rank": 1
       },
       {
         "arena": "models",
         "category": "gamedev",
         "elo": 1651,
-        "win_rate": 88,
+        "win_rate": 88.1,
         "rank": 1
       },
       {
         "arena": "models",
         "category": "website",
-        "elo": 1435,
-        "win_rate": 59.7,
+        "elo": 1434,
+        "win_rate": 59.8,
         "rank": 1
       }
     ],
@@ -165,7 +165,8 @@
       "cyber_index": null,
       "openness_index": null,
       "multilingual_index": null,
-      "decision_index": null
+      "decision_index": null,
+      "coding_agent_index": 55
     }
   },
   "reasoning": {

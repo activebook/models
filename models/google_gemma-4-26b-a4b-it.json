@@ -21,9 +21,9 @@
     "instruct_type": null
   },
   "pricing": {
-    "prompt": "0.00000009",
-    "completion": "0.00000027",
-    "input_cache_read": "0.000000045"
+    "prompt": "0.0000000765",
+    "completion": "0.0000002295",
+    "input_cache_read": "0.00000003825"
   },
   "top_provider": {
     "context_length": 262144,
@@ -85,7 +85,8 @@
       "cyber_index": null,
       "openness_index": 39,
       "multilingual_index": null,
-      "decision_index": null
+      "decision_index": null,
+      "coding_agent_index": null
     }
   },
   "reasoning": {

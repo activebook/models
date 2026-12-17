@@ -5,7 +5,7 @@
   "is_open_weight": false,
   "name": "Auto Code",
   "created": 1793884321,
-  "description": "Auto Code is OpenRouter\u2019s router built specifically for coding agents and harnesses. It uses the same routing engine as the [Auto Router](https://openrouter.ai/openrouter/auto), with every request treated as part of an...",
+  "description": "Auto Code is OpenRouter\u2019s router built specifically for coding agents and harnesses. Each request bills at the routed model's rate (API pricing shows -1). It uses the same routing engine...",
   "context_length": 2000000,
   "architecture": {
     "modality": "text+image+file+audio+video->text+image",

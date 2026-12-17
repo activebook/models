@@ -35,6 +35,7 @@
     "include_reasoning",
     "logit_bias",
     "logprobs",
+    "max_completion_tokens",
     "max_tokens",
     "parallel_tool_calls",
     "presence_penalty",
@@ -83,37 +84,37 @@
       {
         "arena": "agents",
         "category": "androidnative",
-        "elo": 1110,
+        "elo": 1108,
         "win_rate": 46.1,
-        "rank": 35
+        "rank": 36
       },
       {
         "arena": "agents",
         "category": "fullstack",
-        "elo": 1223,
+        "elo": 1225,
         "win_rate": 50.9,
-        "rank": 32
+        "rank": 31
       },
       {
         "arena": "agents",
         "category": "godotgamedev",
-        "elo": 1110,
+        "elo": 1111,
         "win_rate": 49.2,
         "rank": 27
       },
       {
         "arena": "agents",
         "category": "htmlslides",
-        "elo": 1108,
+        "elo": 1105,
         "win_rate": 53.9,
         "rank": 11
       },
       {
         "arena": "agents",
         "category": "mobileapps",
-        "elo": 1126,
+        "elo": 1125,
         "win_rate": 46.1,
-        "rank": 46
+        "rank": 48
       },
       {
         "arena": "agents",
@@ -132,7 +133,7 @@
       {
         "arena": "models",
         "category": "3d",
-        "elo": 1191,
+        "elo": 1190,
         "win_rate": 49.4,
         "rank": 51
       },
@@ -146,9 +147,9 @@
       {
         "arena": "models",
         "category": "codecategories",
-        "elo": 1295,
+        "elo": 1296,
         "win_rate": 49.4,
-        "rank": 51
+        "rank": 52
       },
       {
         "arena": "models",
@@ -162,7 +163,7 @@
         "category": "gamedev",
         "elo": 1177,
         "win_rate": 45.8,
-        "rank": 60
+        "rank": 61
       },
       {
         "arena": "models",
@@ -183,7 +184,7 @@
         "category": "website",
         "elo": 1303,
         "win_rate": 50.9,
-        "rank": 48
+        "rank": 49
       }
     ],
     "artificial_analysis": {
@@ -199,7 +200,8 @@
       "cyber_index": null,
       "openness_index": 28,
       "multilingual_index": null,
-      "decision_index": null
+      "decision_index": null,
+      "coding_agent_index": null
     }
   },
   "reasoning": {

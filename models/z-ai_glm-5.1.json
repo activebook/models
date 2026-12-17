@@ -75,7 +75,7 @@
         "category": "3d",
         "elo": 1336,
         "win_rate": 62.6,
-        "rank": 16
+        "rank": 17
       },
       {
         "arena": "models",
@@ -87,7 +87,7 @@
       {
         "arena": "models",
         "category": "codecategories",
-        "elo": 1314,
+        "elo": 1315,
         "win_rate": 52.8,
         "rank": 43
       },
@@ -101,9 +101,9 @@
       {
         "arena": "models",
         "category": "gamedev",
-        "elo": 1226,
-        "win_rate": 54.6,
-        "rank": 38
+        "elo": 1225,
+        "win_rate": 54.5,
+        "rank": 39
       },
       {
         "arena": "models",
@@ -124,7 +124,7 @@
         "category": "website",
         "elo": 1310,
         "win_rate": 52.2,
-        "rank": 40
+        "rank": 41
       },
       {
         "arena": "agents",
@@ -164,14 +164,14 @@
       {
         "arena": "agents",
         "category": "androidnative",
-        "elo": 1155,
+        "elo": 1154,
         "win_rate": 51.7,
         "rank": 24
       },
       {
         "arena": "agents",
         "category": "fullstack",
-        "elo": 1214,
+        "elo": 1216,
         "win_rate": 52.9,
         "rank": 33
       },
@@ -179,28 +179,28 @@
         "arena": "agents",
         "category": "godotgamedev",
         "elo": 1020,
-        "win_rate": 37.9,
+        "win_rate": 38,
         "rank": 34
       },
       {
         "arena": "agents",
         "category": "htmlslides",
-        "elo": 1076,
+        "elo": 1074,
         "win_rate": 48.7,
         "rank": 16
       },
       {
         "arena": "agents",
         "category": "mobileapps",
-        "elo": 1146,
+        "elo": 1145,
         "win_rate": 49.8,
-        "rank": 38
+        "rank": 40
       },
       {
         "arena": "agents",
         "category": "pdf",
-        "elo": 1183,
-        "win_rate": 51,
+        "elo": 1185,
+        "win_rate": 50.9,
         "rank": 25
       },
       {
@@ -215,7 +215,7 @@
         "category": "python-pptxslides",
         "elo": 1258,
         "win_rate": 54.2,
-        "rank": 5
+        "rank": 4
       },
       {
         "arena": "agents",
@@ -245,7 +245,8 @@
       "cyber_index": null,
       "openness_index": 44,
       "multilingual_index": null,
-      "decision_index": null
+      "decision_index": null,
+      "coding_agent_index": null
     }
   },
   "reasoning": {

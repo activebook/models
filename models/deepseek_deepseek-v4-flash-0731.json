@@ -70,14 +70,14 @@
       {
         "arena": "models",
         "category": "3d",
-        "elo": 1158,
+        "elo": 1157,
         "win_rate": 48.6,
-        "rank": 62
+        "rank": 63
       },
       {
         "arena": "models",
         "category": "asciiart",
-        "elo": 1064,
+        "elo": 1065,
         "win_rate": 34,
         "rank": 71
       },
@@ -86,7 +86,7 @@
         "category": "codecategories",
         "elo": 1272,
         "win_rate": 46.5,
-        "rank": 63
+        "rank": 64
       },
       {
         "arena": "models",
@@ -121,7 +121,7 @@
         "category": "website",
         "elo": 1276,
         "win_rate": 46.4,
-        "rank": 62
+        "rank": 63
       }
     ],
     "artificial_analysis": {
@@ -137,7 +137,8 @@
       "cyber_index": null,
       "openness_index": 44,
       "multilingual_index": null,
-      "decision_index": null
+      "decision_index": null,
+      "coding_agent_index": null
     }
   },
   "reasoning": {

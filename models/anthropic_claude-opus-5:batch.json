@@ -69,8 +69,8 @@
         "arena": "agents",
         "category": "androidnative",
         "elo": 1226,
-        "win_rate": 55.8,
-        "rank": 10
+        "win_rate": 55.9,
+        "rank": 11
       },
       {
         "arena": "agents",
@@ -82,21 +82,21 @@
       {
         "arena": "agents",
         "category": "codetovideo",
-        "elo": 1222,
-        "win_rate": 61.2,
+        "elo": 1225,
+        "win_rate": 61.3,
         "rank": 11
       },
       {
         "arena": "agents",
         "category": "fullstack",
         "elo": 1354,
-        "win_rate": 57.1,
+        "win_rate": 56.9,
         "rank": 10
       },
       {
         "arena": "agents",
         "category": "godotgamedev",
-        "elo": 1245,
+        "elo": 1246,
         "win_rate": 54.6,
         "rank": 3
       },
@@ -110,14 +110,14 @@
       {
         "arena": "agents",
         "category": "pdf",
-        "elo": 1260,
-        "win_rate": 59.5,
+        "elo": 1261,
+        "win_rate": 59.3,
         "rank": 10
       },
       {
         "arena": "agents",
         "category": "python-pptxslides",
-        "elo": 1214,
+        "elo": 1213,
         "win_rate": 49.5,
         "rank": 9
       },
@@ -140,21 +140,21 @@
         "category": "3d",
         "elo": 1297,
         "win_rate": 59.7,
-        "rank": 20
+        "rank": 21
       },
       {
         "arena": "models",
         "category": "asciiart",
-        "elo": 1327,
+        "elo": 1328,
         "win_rate": 67.4,
-        "rank": 6
+        "rank": 5
       },
       {
         "arena": "models",
         "category": "codecategories",
         "elo": 1370,
         "win_rate": 56.8,
-        "rank": 17
+        "rank": 18
       },
       {
         "arena": "models",
@@ -166,8 +166,8 @@
       {
         "arena": "models",
         "category": "gamedev",
-        "elo": 1301,
-        "win_rate": 57.6,
+        "elo": 1300,
+        "win_rate": 57.5,
         "rank": 17
       },
       {
@@ -188,8 +188,8 @@
         "arena": "models",
         "category": "website",
         "elo": 1355,
-        "win_rate": 55.7,
-        "rank": 19
+        "win_rate": 55.6,
+        "rank": 20
       }
     ],
     "artificial_analysis": {
@@ -205,7 +205,8 @@
       "cyber_index": null,
       "openness_index": null,
       "multilingual_index": null,
-      "decision_index": null
+      "decision_index": null,
+      "coding_agent_index": null
     }
   },
   "reasoning": {
