@@ -1,0 +1,92 @@
+{
+  "id": "mistralai/mistral-5-flash",
+  "canonical_slug": "mistralai/mistral-5-flash-20261217",
+  "hugging_face_id": null,
+  "is_open_weight": false,
+  "name": "Mistral: Mistral 5 Flash",
+  "created": 1797522689,
+  "description": "Mistral 5 Flash aka NemoChonk is a frontier multimodal (text and image input) model from Mistral AI built for reasoning, coding, and agentic workloads. It offers a 1M-token context window...",
+  "context_length": 1048576,
+  "architecture": {
+    "modality": "text+image->text",
+    "input_modalities": [
+      "text",
+      "image"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "tokenizer": "Mistral",
+    "instruct_type": null
+  },
+  "pricing": {
+    "prompt": "0.000000084",
+    "completion": "0.00000024",
+    "input_cache_read": "0.00000001"
+  },
+  "top_provider": {
+    "context_length": 1048576,
+    "max_completion_tokens": 262144,
+    "is_moderated": false
+  },
+  "per_request_limits": null,
+  "supported_parameters": [
+    "frequency_penalty",
+    "include_reasoning",
+    "logprobs",
+    "max_tokens",
+    "presence_penalty",
+    "reasoning",
+    "reasoning_effort",
+    "response_format",
+    "seed",
+    "stop",
+    "structured_outputs",
+    "tool_choice",
+    "tools",
+    "top_logprobs",
+    "top_p"
+  ],
+  "default_parameters": {},
+  "supported_voices": null,
+  "knowledge_cutoff": null,
+  "expiration_date": null,
+  "links": {
+    "details": "/api/v1/models/mistralai/mistral-5-flash-20261217/endpoints"
+  },
+  "endpoints": [
+    "/api/v1/chat/completions",
+    "/api/v1/completions",
+    "/api/v1/messages",
+    "/api/v1/responses"
+  ],
+  "benchmarks": {
+    "design_arena": [],
+    "artificial_analysis": {
+      "intelligence_index": 40,
+      "coding_index": null,
+      "agentic_index": null,
+      "finance_and_accounting_index": 48,
+      "strategy_and_ops_index": 55,
+      "legal_index": 44,
+      "healthcare_and_medical_index": 46,
+      "engineering_index": 45,
+      "economics_index": 45,
+      "cyber_index": 65,
+      "openness_index": null,
+      "multilingual_index": null,
+      "decision_index": null,
+      "coding_agent_index": 43
+    }
+  },
+  "reasoning": {
+    "mandatory": true,
+    "default_enabled": true,
+    "supported_efforts": [
+      "max",
+      "high",
+      "low"
+    ],
+    "default_effort": "high"
+  }
+}

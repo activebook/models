@@ -72,9 +72,9 @@
       {
         "arena": "agents",
         "category": "androidnative",
-        "elo": 1149,
-        "win_rate": 47.2,
-        "rank": 27
+        "elo": 1151,
+        "win_rate": 47.3,
+        "rank": 26
       },
       {
         "arena": "agents",
@@ -86,8 +86,8 @@
       {
         "arena": "agents",
         "category": "codetovideo",
-        "elo": 1060,
-        "win_rate": 39.3,
+        "elo": 1061,
+        "win_rate": 39,
         "rank": 31
       },
       {
@@ -100,7 +100,7 @@
       {
         "arena": "agents",
         "category": "godotgamedev",
-        "elo": 1068,
+        "elo": 1067,
         "win_rate": 39.6,
         "rank": 30
       },
@@ -116,19 +116,19 @@
         "category": "mobileapps",
         "elo": 1158,
         "win_rate": 45.7,
-        "rank": 39
+        "rank": 38
       },
       {
         "arena": "agents",
         "category": "pdf",
-        "elo": 1166,
-        "win_rate": 48.1,
-        "rank": 31
+        "elo": 1169,
+        "win_rate": 48.3,
+        "rank": 30
       },
       {
         "arena": "agents",
         "category": "python-pptxslides",
-        "elo": 1113,
+        "elo": 1115,
         "win_rate": 44.4,
         "rank": 26
       },
@@ -149,23 +149,23 @@
       {
         "arena": "models",
         "category": "3d",
-        "elo": 1209,
+        "elo": 1208,
         "win_rate": 48.6,
-        "rank": 41
+        "rank": 43
       },
       {
         "arena": "models",
         "category": "asciiart",
-        "elo": 1226,
+        "elo": 1225,
         "win_rate": 52.5,
         "rank": 20
       },
       {
         "arena": "models",
         "category": "codecategories",
-        "elo": 1320,
+        "elo": 1319,
         "win_rate": 51.1,
-        "rank": 38
+        "rank": 40
       },
       {
         "arena": "models",
@@ -177,7 +177,7 @@
       {
         "arena": "models",
         "category": "gamedev",
-        "elo": 1223,
+        "elo": 1224,
         "win_rate": 47.4,
         "rank": 40
       },

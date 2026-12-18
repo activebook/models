@@ -2,8 +2,8 @@
   "id": "~deepseek/deepseek-flash-latest:tee",
   "canonical_slug": "~deepseek/deepseek-flash-latest",
   "alias_target": {
-    "slug": "deepseek/deepseek-v4.1-flash-1017",
-    "name": "DeepSeek: DeepSeek V4.1 Flash 1017"
+    "slug": "deepseek/deepseek-v4.1-flash-1214",
+    "name": "DeepSeek: DeepSeek V4.1 Flash 1214"
   },
   "hugging_face_id": null,
   "is_open_weight": false,
@@ -24,9 +24,9 @@
     "instruct_type": null
   },
   "pricing": {
-    "prompt": "0.0000003",
-    "completion": "0.0000012",
-    "input_cache_read": "0.000000006"
+    "prompt": "0.0000006",
+    "completion": "0.00000145",
+    "input_cache_read": "0.00000001"
   },
   "top_provider": {
     "context_length": 1048576,

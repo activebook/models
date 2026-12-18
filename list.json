@@ -460,6 +460,10 @@
     "file": "models/deepseek_deepseek-v4.1-flash-1214:batch.json"
   },
   {
+    "name": "deepseek-v4.1-flash-1214:tee",
+    "file": "models/deepseek_deepseek-v4.1-flash-1214:tee.json"
+  },
+  {
     "name": "deepseek-v4.1-flash:batch",
     "file": "models/deepseek_deepseek-v4.1-flash:batch.json"
   },
@@ -2242,6 +2246,14 @@
   {
     "name": "ministral-8b-2512:batch",
     "file": "models/mistralai_ministral-8b-2512:batch.json"
+  },
+  {
+    "name": "mistral-5-flash",
+    "file": "models/mistralai_mistral-5-flash.json"
+  },
+  {
+    "name": "mistral-5-nano",
+    "file": "models/mistralai_mistral-5-nano.json"
   },
   {
     "name": "mistral-7b-instruct-v0.1",

@@ -19,13 +19,13 @@
     "instruct_type": null
   },
   "pricing": {
-    "prompt": "0.00000028",
-    "completion": "0.00000042",
-    "input_cache_read": "0.000000028"
+    "prompt": "0.00000026",
+    "completion": "0.00000038",
+    "input_cache_read": "0.00000013"
   },
   "top_provider": {
-    "context_length": 131072,
-    "max_completion_tokens": 65536,
+    "context_length": 163840,
+    "max_completion_tokens": 147456,
     "is_moderated": false
   },
   "per_request_limits": null,
@@ -75,7 +75,7 @@
         "category": "3d",
         "elo": 1081,
         "win_rate": 49.5,
-        "rank": 95
+        "rank": 96
       },
       {
         "arena": "models",
@@ -89,7 +89,7 @@
         "category": "codecategories",
         "elo": 1205,
         "win_rate": 49.3,
-        "rank": 93
+        "rank": 94
       },
       {
         "arena": "models",
