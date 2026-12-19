@@ -6,7 +6,7 @@
   "name": "Google: Gemma 4 31B (TEE)",
   "created": 1775148486,
   "description": "Gemma 4 31B Instruct is Google DeepMind's 30.7B dense multimodal model supporting text and image input with text output. Features a 256K token context window, configurable thinking/reasoning mode, native function...",
-  "context_length": 131072,
+  "context_length": 262144,
   "architecture": {
     "modality": "text+image+video->text",
     "input_modalities": [
@@ -21,14 +21,14 @@
     "instruct_type": null
   },
   "pricing": {
-    "prompt": "0.00000012",
-    "completion": "0.00000037",
-    "input_cache_read": "0.0000000708"
+    "prompt": "0.000000096",
+    "completion": "0.000000296",
+    "input_cache_read": "0.00000005664"
   },
   "top_provider": {
-    "context_length": 131072,
-    "max_completion_tokens": 65536,
-    "is_moderated": false
+    "context_length": 262144,
+    "max_completion_tokens": 235929,
+    "is_moderated": true
   },
   "per_request_limits": null,
   "supported_parameters": [
@@ -42,6 +42,7 @@
     "response_format",
     "seed",
     "stop",
+    "strict_tool_schemas",
     "structured_outputs",
     "temperature",
     "tool_choice",
@@ -73,15 +74,15 @@
   "benchmarks": {
     "design_arena": [],
     "artificial_analysis": {
-      "intelligence_index": 4,
+      "intelligence_index": null,
       "coding_index": null,
       "agentic_index": null,
-      "finance_and_accounting_index": 8,
-      "strategy_and_ops_index": 7,
-      "legal_index": 7,
+      "finance_and_accounting_index": null,
+      "strategy_and_ops_index": null,
+      "legal_index": null,
       "healthcare_and_medical_index": null,
-      "engineering_index": 12,
-      "economics_index": 10,
+      "engineering_index": null,
+      "economics_index": null,
       "cyber_index": null,
       "openness_index": 39,
       "multilingual_index": null,

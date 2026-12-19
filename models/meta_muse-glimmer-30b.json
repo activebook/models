@@ -20,13 +20,13 @@
     "instruct_type": null
   },
   "pricing": {
-    "prompt": "0.00000013",
-    "completion": "0.0000009",
-    "input_cache_read": "0.00000002"
+    "prompt": "0.0000003",
+    "completion": "0.0000012",
+    "input_cache_read": "0.00000004"
   },
   "top_provider": {
     "context_length": 131072,
-    "max_completion_tokens": 117964,
+    "max_completion_tokens": 16384,
     "is_moderated": false
   },
   "per_request_limits": null,
@@ -74,23 +74,23 @@
       {
         "arena": "agents",
         "category": "codetovideo",
-        "elo": 896,
-        "win_rate": 20.1,
+        "elo": 881,
+        "win_rate": 19.4,
         "rank": 36
       },
       {
         "arena": "agents",
         "category": "mobileapps",
-        "elo": 1078,
-        "win_rate": 33.7,
+        "elo": 1080,
+        "win_rate": 34.4,
         "rank": 56
       },
       {
         "arena": "agents",
         "category": "pdf",
-        "elo": 1054,
+        "elo": 1055,
         "win_rate": 31.3,
-        "rank": 48
+        "rank": 49
       },
       {
         "arena": "agents",
@@ -103,15 +103,15 @@
         "arena": "models",
         "category": "3d",
         "elo": 1030,
-        "win_rate": 23.4,
-        "rank": 113
+        "win_rate": 23.5,
+        "rank": 114
       },
       {
         "arena": "models",
         "category": "codecategories",
-        "elo": 1202,
-        "win_rate": 33.5,
-        "rank": 97
+        "elo": 1200,
+        "win_rate": 33.4,
+        "rank": 98
       },
       {
         "arena": "models",
@@ -123,15 +123,15 @@
       {
         "arena": "models",
         "category": "gamedev",
-        "elo": 1062,
-        "win_rate": 26.9,
-        "rank": 109
+        "elo": 1059,
+        "win_rate": 26.7,
+        "rank": 111
       },
       {
         "arena": "models",
         "category": "svg",
-        "elo": 1151,
-        "win_rate": 30.9,
+        "elo": 1154,
+        "win_rate": 31.3,
         "rank": 72
       },
       {
@@ -146,7 +146,7 @@
         "category": "website",
         "elo": 1227,
         "win_rate": 38.1,
-        "rank": 86
+        "rank": 87
       }
     ],
     "artificial_analysis": {
@@ -158,7 +158,7 @@
       "legal_index": 13,
       "healthcare_and_medical_index": null,
       "engineering_index": 15,
-      "economics_index": 12,
+      "economics_index": 14,
       "cyber_index": null,
       "openness_index": 44,
       "multilingual_index": null,

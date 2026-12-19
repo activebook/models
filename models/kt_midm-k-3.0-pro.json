@@ -59,25 +59,6 @@
     "/api/v1/messages",
     "/api/v1/responses"
   ],
-  "benchmarks": {
-    "design_arena": [],
-    "artificial_analysis": {
-      "intelligence_index": 11,
-      "coding_index": null,
-      "agentic_index": null,
-      "finance_and_accounting_index": 23,
-      "strategy_and_ops_index": 19,
-      "legal_index": 22,
-      "healthcare_and_medical_index": null,
-      "engineering_index": 21,
-      "economics_index": 22,
-      "cyber_index": null,
-      "openness_index": null,
-      "multilingual_index": null,
-      "decision_index": null,
-      "coding_agent_index": null
-    }
-  },
   "reasoning": {
     "mandatory": false
   }

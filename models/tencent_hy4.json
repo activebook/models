@@ -71,16 +71,16 @@
       {
         "arena": "agents",
         "category": "codetovideo",
-        "elo": 1101,
-        "win_rate": 43.6,
-        "rank": 24
+        "elo": 1092,
+        "win_rate": 43,
+        "rank": 23
       },
       {
         "arena": "agents",
         "category": "pdf",
-        "elo": 1175,
-        "win_rate": 45.5,
-        "rank": 27
+        "elo": 1179,
+        "win_rate": 46.3,
+        "rank": 26
       },
       {
         "arena": "agents",
@@ -93,14 +93,14 @@
         "arena": "models",
         "category": "3d",
         "elo": 1235,
-        "win_rate": 46.6,
+        "win_rate": 46.5,
         "rank": 34
       },
       {
         "arena": "models",
         "category": "codecategories",
-        "elo": 1313,
-        "win_rate": 47.2,
+        "elo": 1311,
+        "win_rate": 47.1,
         "rank": 46
       },
       {
@@ -113,9 +113,9 @@
       {
         "arena": "models",
         "category": "gamedev",
-        "elo": 1234,
-        "win_rate": 46.5,
-        "rank": 37
+        "elo": 1232,
+        "win_rate": 46.3,
+        "rank": 39
       },
       {
         "arena": "models",
@@ -127,21 +127,21 @@
       {
         "arena": "models",
         "category": "website",
-        "elo": 1306,
-        "win_rate": 48.1,
-        "rank": 45
+        "elo": 1305,
+        "win_rate": 48,
+        "rank": 48
       }
     ],
     "artificial_analysis": {
-      "intelligence_index": 35,
+      "intelligence_index": 32,
       "coding_index": null,
       "agentic_index": null,
-      "finance_and_accounting_index": 38,
-      "strategy_and_ops_index": 49,
-      "legal_index": 35,
-      "healthcare_and_medical_index": 43,
-      "engineering_index": 41,
-      "economics_index": 38,
+      "finance_and_accounting_index": 40,
+      "strategy_and_ops_index": 50,
+      "legal_index": 37,
+      "healthcare_and_medical_index": 41,
+      "engineering_index": 38,
+      "economics_index": 41,
       "cyber_index": 58,
       "openness_index": 33,
       "multilingual_index": null,

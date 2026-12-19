@@ -61,8 +61,8 @@
       {
         "arena": "agents",
         "category": "androidnative",
-        "elo": 1371,
-        "win_rate": 73.3,
+        "elo": 1365,
+        "win_rate": 73.1,
         "rank": 2
       },
       {
@@ -75,8 +75,8 @@
       {
         "arena": "agents",
         "category": "codetovideo",
-        "elo": 1324,
-        "win_rate": 73.1,
+        "elo": 1316,
+        "win_rate": 73,
         "rank": 4
       },
       {
@@ -89,15 +89,15 @@
       {
         "arena": "agents",
         "category": "mobileapps",
-        "elo": 1286,
-        "win_rate": 62,
+        "elo": 1284,
+        "win_rate": 61.8,
         "rank": 6
       },
       {
         "arena": "agents",
         "category": "pdf",
-        "elo": 1305,
-        "win_rate": 66,
+        "elo": 1302,
+        "win_rate": 65.7,
         "rank": 3
       },
       {
@@ -131,7 +131,7 @@
       {
         "arena": "models",
         "category": "codecategories",
-        "elo": 1439,
+        "elo": 1438,
         "win_rate": 60,
         "rank": 4
       },
@@ -145,8 +145,8 @@
       {
         "arena": "models",
         "category": "gamedev",
-        "elo": 1421,
-        "win_rate": 66.3,
+        "elo": 1420,
+        "win_rate": 66.4,
         "rank": 3
       },
       {
@@ -167,20 +167,20 @@
         "arena": "models",
         "category": "website",
         "elo": 1381,
-        "win_rate": 55.4,
+        "win_rate": 55.3,
         "rank": 10
       }
     ],
     "artificial_analysis": {
-      "intelligence_index": 59,
+      "intelligence_index": 55,
       "coding_index": null,
       "agentic_index": null,
-      "finance_and_accounting_index": 59,
+      "finance_and_accounting_index": 60,
       "strategy_and_ops_index": 61,
-      "legal_index": 58,
-      "healthcare_and_medical_index": 58,
-      "engineering_index": 65,
-      "economics_index": 60,
+      "legal_index": 59,
+      "healthcare_and_medical_index": 56,
+      "engineering_index": 61,
+      "economics_index": 62,
       "cyber_index": 29,
       "openness_index": null,
       "multilingual_index": null,

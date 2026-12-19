@@ -19,8 +19,9 @@
     "instruct_type": null
   },
   "pricing": {
-    "prompt": "0.00000009",
-    "completion": "0.00000036"
+    "prompt": "0.000000037",
+    "completion": "0.00000017",
+    "input_cache_read": "0.0000000185"
   },
   "top_provider": {
     "context_length": 131072,
@@ -82,7 +83,7 @@
         "category": "codecategories",
         "elo": 1003,
         "win_rate": 33.3,
-        "rank": 146
+        "rank": 147
       },
       {
         "arena": "models",
@@ -94,9 +95,9 @@
       {
         "arena": "models",
         "category": "gamedev",
-        "elo": 944,
+        "elo": 942,
         "win_rate": 40.5,
-        "rank": 139
+        "rank": 141
       },
       {
         "arena": "models",
@@ -110,19 +111,19 @@
         "category": "website",
         "elo": 1009,
         "win_rate": 32.8,
-        "rank": 147
+        "rank": 148
       }
     ],
     "artificial_analysis": {
-      "intelligence_index": 4,
+      "intelligence_index": null,
       "coding_index": null,
       "agentic_index": null,
-      "finance_and_accounting_index": 8,
-      "strategy_and_ops_index": 6,
-      "legal_index": 8,
+      "finance_and_accounting_index": null,
+      "strategy_and_ops_index": null,
+      "legal_index": null,
       "healthcare_and_medical_index": 6,
-      "engineering_index": 11,
-      "economics_index": 9,
+      "engineering_index": null,
+      "economics_index": null,
       "cyber_index": null,
       "openness_index": 39,
       "multilingual_index": 83,

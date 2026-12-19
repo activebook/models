@@ -73,7 +73,7 @@
       {
         "arena": "models",
         "category": "codecategories",
-        "elo": 1408,
+        "elo": 1407,
         "win_rate": 60.3,
         "rank": 11
       },
@@ -87,9 +87,9 @@
       {
         "arena": "models",
         "category": "gamedev",
-        "elo": 1298,
+        "elo": 1296,
         "win_rate": 58.8,
-        "rank": 18
+        "rank": 20
       },
       {
         "arena": "models",
@@ -107,15 +107,15 @@
       }
     ],
     "artificial_analysis": {
-      "intelligence_index": 36,
+      "intelligence_index": null,
       "coding_index": null,
       "agentic_index": null,
-      "finance_and_accounting_index": 45,
-      "strategy_and_ops_index": 49,
-      "legal_index": 38,
-      "healthcare_and_medical_index": 41,
-      "engineering_index": 42,
-      "economics_index": 41,
+      "finance_and_accounting_index": null,
+      "strategy_and_ops_index": null,
+      "legal_index": null,
+      "healthcare_and_medical_index": 39,
+      "engineering_index": 38,
+      "economics_index": null,
       "cyber_index": null,
       "openness_index": null,
       "multilingual_index": null,

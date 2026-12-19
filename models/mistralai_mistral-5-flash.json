@@ -1,8 +1,8 @@
 {
   "id": "mistralai/mistral-5-flash",
   "canonical_slug": "mistralai/mistral-5-flash-20261217",
-  "hugging_face_id": null,
-  "is_open_weight": false,
+  "hugging_face_id": "mistralai/NemoChonk-Flash-422B-A24B-Preview",
+  "is_open_weight": true,
   "name": "Mistral: Mistral 5 Flash",
   "created": 1797522689,
   "description": "Mistral 5 Flash aka NemoChonk is a frontier multimodal (text and image input) model from Mistral AI built for reasoning, coding, and agentic workloads. It offers a 1M-token context window...",
@@ -61,19 +61,27 @@
     "/api/v1/responses"
   ],
   "benchmarks": {
-    "design_arena": [],
+    "design_arena": [
+      {
+        "arena": "models",
+        "category": "gamedev",
+        "elo": 1367,
+        "win_rate": 61,
+        "rank": 10
+      }
+    ],
     "artificial_analysis": {
-      "intelligence_index": 40,
+      "intelligence_index": 37,
       "coding_index": null,
       "agentic_index": null,
-      "finance_and_accounting_index": 48,
-      "strategy_and_ops_index": 55,
-      "legal_index": 44,
-      "healthcare_and_medical_index": 46,
-      "engineering_index": 45,
-      "economics_index": 45,
+      "finance_and_accounting_index": 50,
+      "strategy_and_ops_index": 57,
+      "legal_index": 46,
+      "healthcare_and_medical_index": 45,
+      "engineering_index": 40,
+      "economics_index": 49,
       "cyber_index": 65,
-      "openness_index": null,
+      "openness_index": 44,
       "multilingual_index": null,
       "decision_index": null,
       "coding_agent_index": 43

@@ -61,15 +61,15 @@
       {
         "arena": "agents",
         "category": "androidnative",
-        "elo": 1348,
-        "win_rate": 69.2,
+        "elo": 1341,
+        "win_rate": 68.4,
         "rank": 3
       },
       {
         "arena": "agents",
         "category": "codetovideo",
-        "elo": 1435,
-        "win_rate": 82.4,
+        "elo": 1425,
+        "win_rate": 82.2,
         "rank": 2
       },
       {
@@ -82,15 +82,15 @@
       {
         "arena": "agents",
         "category": "mobileapps",
-        "elo": 1324,
+        "elo": 1323,
         "win_rate": 66.5,
         "rank": 3
       },
       {
         "arena": "agents",
         "category": "pdf",
-        "elo": 1297,
-        "win_rate": 63.9,
+        "elo": 1299,
+        "win_rate": 64.1,
         "rank": 4
       },
       {
@@ -110,22 +110,22 @@
       {
         "arena": "models",
         "category": "3d",
-        "elo": 1488,
-        "win_rate": 65.9,
+        "elo": 1487,
+        "win_rate": 65.8,
         "rank": 2
       },
       {
         "arena": "models",
         "category": "codecategories",
         "elo": 1464,
-        "win_rate": 63,
+        "win_rate": 63.2,
         "rank": 2
       },
       {
         "arena": "models",
         "category": "gamedev",
         "elo": 1499,
-        "win_rate": 75.8,
+        "win_rate": 75.9,
         "rank": 2
       },
       {
@@ -146,20 +146,20 @@
         "arena": "models",
         "category": "website",
         "elo": 1412,
-        "win_rate": 59.2,
+        "win_rate": 59.3,
         "rank": 3
       }
     ],
     "artificial_analysis": {
-      "intelligence_index": 65,
+      "intelligence_index": 62,
       "coding_index": null,
       "agentic_index": null,
       "finance_and_accounting_index": 65,
-      "strategy_and_ops_index": 67,
-      "legal_index": 63,
-      "healthcare_and_medical_index": 65,
-      "engineering_index": 73,
-      "economics_index": 67,
+      "strategy_and_ops_index": 71,
+      "legal_index": 65,
+      "healthcare_and_medical_index": 66,
+      "engineering_index": 68,
+      "economics_index": 69,
       "cyber_index": null,
       "openness_index": null,
       "multilingual_index": null,

@@ -65,7 +65,7 @@
         "arena": "agents",
         "category": "pdf",
         "elo": 1110,
-        "win_rate": 37.2,
+        "win_rate": 37.1,
         "rank": 45
       },
       {
@@ -92,9 +92,9 @@
       {
         "arena": "models",
         "category": "codecategories",
-        "elo": 1183,
+        "elo": 1182,
         "win_rate": 34.9,
-        "rank": 105
+        "rank": 106
       },
       {
         "arena": "models",
@@ -106,9 +106,9 @@
       {
         "arena": "models",
         "category": "gamedev",
-        "elo": 1086,
+        "elo": 1084,
         "win_rate": 34.3,
-        "rank": 100
+        "rank": 103
       },
       {
         "arena": "models",
@@ -129,19 +129,19 @@
         "category": "website",
         "elo": 1180,
         "win_rate": 34.5,
-        "rank": 109
+        "rank": 110
       }
     ],
     "artificial_analysis": {
-      "intelligence_index": 12,
+      "intelligence_index": null,
       "coding_index": null,
       "agentic_index": null,
-      "finance_and_accounting_index": 24,
-      "strategy_and_ops_index": 15,
+      "finance_and_accounting_index": 25,
+      "strategy_and_ops_index": 17,
       "legal_index": 23,
       "healthcare_and_medical_index": 18,
-      "engineering_index": 23,
-      "economics_index": 24,
+      "engineering_index": null,
+      "economics_index": 25,
       "cyber_index": 13,
       "openness_index": 83,
       "multilingual_index": null,

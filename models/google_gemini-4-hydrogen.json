@@ -30,8 +30,7 @@
     "input_audio_cache": "0.000000075",
     "web_search": "0.014",
     "internal_reasoning": "0.0000075",
-    "input_cache_read": "0.000000075",
-    "input_cache_write": "0.0000000833333333333333"
+    "input_cache_read": "0.000000075"
   },
   "top_provider": {
     "context_length": 1048576,
@@ -78,23 +77,23 @@
       {
         "arena": "agents",
         "category": "codetovideo",
-        "elo": 1259,
+        "elo": 1253,
         "win_rate": 63.6,
-        "rank": 6
+        "rank": 7
       },
       {
         "arena": "agents",
         "category": "mobileapps",
-        "elo": 1248,
-        "win_rate": 55.2,
-        "rank": 9
+        "elo": 1244,
+        "win_rate": 54.8,
+        "rank": 11
       },
       {
         "arena": "agents",
         "category": "pdf",
-        "elo": 1255,
-        "win_rate": 59.9,
-        "rank": 11
+        "elo": 1250,
+        "win_rate": 59.3,
+        "rank": 12
       },
       {
         "arena": "agents",
@@ -106,8 +105,8 @@
       {
         "arena": "models",
         "category": "3d",
-        "elo": 1384,
-        "win_rate": 57.6,
+        "elo": 1383,
+        "win_rate": 57.5,
         "rank": 11
       },
       {
@@ -120,8 +119,8 @@
       {
         "arena": "models",
         "category": "codecategories",
-        "elo": 1376,
-        "win_rate": 52.3,
+        "elo": 1375,
+        "win_rate": 52.4,
         "rank": 17
       },
       {
@@ -134,14 +133,14 @@
       {
         "arena": "models",
         "category": "gamedev",
-        "elo": 1314,
-        "win_rate": 50.9,
-        "rank": 14
+        "elo": 1313,
+        "win_rate": 51,
+        "rank": 16
       },
       {
         "arena": "models",
         "category": "svg",
-        "elo": 1366,
+        "elo": 1365,
         "win_rate": 58.5,
         "rank": 8
       },
@@ -161,15 +160,15 @@
       }
     ],
     "artificial_analysis": {
-      "intelligence_index": 54,
+      "intelligence_index": 50,
       "coding_index": null,
       "agentic_index": null,
-      "finance_and_accounting_index": 58,
-      "strategy_and_ops_index": 58,
-      "legal_index": 57,
-      "healthcare_and_medical_index": 53,
-      "engineering_index": 60,
-      "economics_index": 55,
+      "finance_and_accounting_index": 59,
+      "strategy_and_ops_index": 62,
+      "legal_index": 58,
+      "healthcare_and_medical_index": 54,
+      "engineering_index": 55,
+      "economics_index": 57,
       "cyber_index": null,
       "openness_index": null,
       "multilingual_index": null,

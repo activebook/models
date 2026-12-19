@@ -71,9 +71,9 @@
       {
         "arena": "agents",
         "category": "androidnative",
-        "elo": 1071,
-        "win_rate": 35,
-        "rank": 40
+        "elo": 1072,
+        "win_rate": 35.4,
+        "rank": 39
       },
       {
         "arena": "agents",
@@ -85,7 +85,7 @@
       {
         "arena": "agents",
         "category": "codetovideo",
-        "elo": 1166,
+        "elo": 1161,
         "win_rate": 53,
         "rank": 15
       },
@@ -99,7 +99,7 @@
       {
         "arena": "agents",
         "category": "godotgamedev",
-        "elo": 1234,
+        "elo": 1235,
         "win_rate": 52.3,
         "rank": 5
       },
@@ -108,20 +108,20 @@
         "category": "mobileapps",
         "elo": 1213,
         "win_rate": 54.1,
-        "rank": 19
+        "rank": 20
       },
       {
         "arena": "agents",
         "category": "pdf",
-        "elo": 1210,
-        "win_rate": 52.4,
+        "elo": 1214,
+        "win_rate": 52.9,
         "rank": 19
       },
       {
         "arena": "agents",
         "category": "python-pptxslides",
         "elo": 1136,
-        "win_rate": 41.1,
+        "win_rate": 41,
         "rank": 25
       },
       {
@@ -143,7 +143,7 @@
         "category": "3d",
         "elo": 1244,
         "win_rate": 49.2,
-        "rank": 32
+        "rank": 31
       },
       {
         "arena": "models",
@@ -155,7 +155,7 @@
       {
         "arena": "models",
         "category": "codecategories",
-        "elo": 1345,
+        "elo": 1344,
         "win_rate": 49.8,
         "rank": 25
       },
@@ -169,16 +169,16 @@
       {
         "arena": "models",
         "category": "gamedev",
-        "elo": 1263,
+        "elo": 1262,
         "win_rate": 50.9,
-        "rank": 28
+        "rank": 30
       },
       {
         "arena": "models",
         "category": "svg",
         "elo": 1335,
-        "win_rate": 53.7,
-        "rank": 15
+        "win_rate": 53.8,
+        "rank": 16
       },
       {
         "arena": "models",
@@ -192,19 +192,19 @@
         "category": "website",
         "elo": 1339,
         "win_rate": 49.4,
-        "rank": 25
+        "rank": 26
       }
     ],
     "artificial_analysis": {
-      "intelligence_index": 31,
+      "intelligence_index": null,
       "coding_index": null,
       "agentic_index": null,
-      "finance_and_accounting_index": 42,
-      "strategy_and_ops_index": 47,
-      "legal_index": 42,
-      "healthcare_and_medical_index": 38,
-      "engineering_index": 39,
-      "economics_index": 40,
+      "finance_and_accounting_index": null,
+      "strategy_and_ops_index": null,
+      "legal_index": null,
+      "healthcare_and_medical_index": null,
+      "engineering_index": null,
+      "economics_index": null,
       "cyber_index": 25,
       "openness_index": null,
       "multilingual_index": null,

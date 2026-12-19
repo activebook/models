@@ -69,43 +69,43 @@
       {
         "arena": "agents",
         "category": "androidnative",
-        "elo": 1176,
-        "win_rate": 48,
+        "elo": 1172,
+        "win_rate": 47.4,
         "rank": 19
       },
       {
         "arena": "agents",
         "category": "blender3d",
-        "elo": 1218,
+        "elo": 1219,
         "win_rate": 59.6,
         "rank": 3
       },
       {
         "arena": "agents",
         "category": "codetovideo",
-        "elo": 1153,
-        "win_rate": 52.3,
+        "elo": 1146,
+        "win_rate": 52.2,
         "rank": 18
       },
       {
         "arena": "agents",
         "category": "fullstack",
-        "elo": 1298,
-        "win_rate": 46.6,
-        "rank": 18
+        "elo": 1299,
+        "win_rate": 46.7,
+        "rank": 17
       },
       {
         "arena": "agents",
         "category": "mobileapps",
-        "elo": 1211,
-        "win_rate": 51.9,
+        "elo": 1212,
+        "win_rate": 52.1,
         "rank": 21
       },
       {
         "arena": "agents",
         "category": "pdf",
-        "elo": 1160,
-        "win_rate": 46.4,
+        "elo": 1163,
+        "win_rate": 46.8,
         "rank": 32
       },
       {
@@ -125,8 +125,8 @@
       {
         "arena": "models",
         "category": "3d",
-        "elo": 1403,
-        "win_rate": 57.7,
+        "elo": 1402,
+        "win_rate": 57.6,
         "rank": 8
       },
       {
@@ -139,7 +139,7 @@
       {
         "arena": "models",
         "category": "codecategories",
-        "elo": 1411,
+        "elo": 1410,
         "win_rate": 55.4,
         "rank": 9
       },
@@ -153,7 +153,7 @@
       {
         "arena": "models",
         "category": "gamedev",
-        "elo": 1376,
+        "elo": 1375,
         "win_rate": 59,
         "rank": 9
       },
@@ -180,15 +180,15 @@
       }
     ],
     "artificial_analysis": {
-      "intelligence_index": 55,
+      "intelligence_index": null,
       "coding_index": null,
       "agentic_index": null,
-      "finance_and_accounting_index": 56,
-      "strategy_and_ops_index": 58,
-      "legal_index": 54,
-      "healthcare_and_medical_index": 52,
-      "engineering_index": 59,
-      "economics_index": 56,
+      "finance_and_accounting_index": null,
+      "strategy_and_ops_index": null,
+      "legal_index": null,
+      "healthcare_and_medical_index": null,
+      "engineering_index": 54,
+      "economics_index": null,
       "cyber_index": null,
       "openness_index": null,
       "multilingual_index": null,

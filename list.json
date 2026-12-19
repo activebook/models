@@ -504,6 +504,10 @@
     "file": "models/amazon_ergo-1.0.json"
   },
   {
+    "name": "ergo-1.0:batch",
+    "file": "models/amazon_ergo-1.0:batch.json"
+  },
+  {
     "name": "ergo-1.0:tee",
     "file": "models/amazon_ergo-1.0:tee.json"
   },
@@ -762,6 +766,18 @@
   {
     "name": "gemini-flash-latest",
     "file": "models/~google_gemini-flash-latest.json"
+  },
+  {
+    "name": "gemini-helium",
+    "file": "models/google_gemini-helium.json"
+  },
+  {
+    "name": "gemini-helium-latest",
+    "file": "models/~google_gemini-helium-latest.json"
+  },
+  {
+    "name": "gemini-helium:batch",
+    "file": "models/google_gemini-helium:batch.json"
   },
   {
     "name": "gemini-hydrogen-latest",
@@ -1740,6 +1756,10 @@
     "file": "models/prime-intellect_intellect-3.json"
   },
   {
+    "name": "intellect-4",
+    "file": "models/prime-intellect_intellect-4.json"
+  },
+  {
     "name": "jamba-large-1.7",
     "file": "models/ai21_jamba-large-1.7.json"
   },
@@ -1816,8 +1836,16 @@
     "file": "models/moonshotai_kimi-k3:batch.json"
   },
   {
+    "name": "kimi-k3:tee",
+    "file": "models/moonshotai_kimi-k3:tee.json"
+  },
+  {
     "name": "kimi-latest",
     "file": "models/~moonshotai_kimi-latest.json"
+  },
+  {
+    "name": "kimi-latest:tee",
+    "file": "models/~moonshotai_kimi-latest:tee.json"
   },
   {
     "name": "kimi-pro-latest",
@@ -2504,6 +2532,10 @@
     "file": "models/nvidia_nemotron-nano-9b-v2:free.json"
   },
   {
+    "name": "nex-ic",
+    "file": "models/nex-agi_nex-ic.json"
+  },
+  {
     "name": "nex-n2-mini",
     "file": "models/nex-agi_nex-n2-mini.json"
   },
@@ -3061,11 +3093,11 @@
   },
   {
     "name": "reka-edge",
-    "file": "models/rekaai_reka-edge.json"
+    "file": "models/reka_reka-edge.json"
   },
   {
     "name": "reka-edge",
-    "file": "models/reka_reka-edge.json"
+    "file": "models/rekaai_reka-edge.json"
   },
   {
     "name": "reka-flash-3",
