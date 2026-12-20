@@ -73,7 +73,15 @@
     "/api/v1/responses"
   ],
   "benchmarks": {
-    "design_arena": [],
+    "design_arena": [
+      {
+        "arena": "models",
+        "category": "gamedev",
+        "elo": 1318,
+        "win_rate": 54.5,
+        "rank": 15
+      }
+    ],
     "artificial_analysis": {
       "intelligence_index": 55,
       "coding_index": null,

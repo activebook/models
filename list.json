@@ -1760,6 +1760,10 @@
     "file": "models/prime-intellect_intellect-4.json"
   },
   {
+    "name": "intellect-4:free",
+    "file": "models/prime-intellect_intellect-4:free.json"
+  },
+  {
     "name": "jamba-large-1.7",
     "file": "models/ai21_jamba-large-1.7.json"
   },
@@ -2420,6 +2424,10 @@
     "file": "models/meta_muse-ember-1.1:free.json"
   },
   {
+    "name": "muse-glimmer-1.5",
+    "file": "models/meta_muse-glimmer-1.5.json"
+  },
+  {
     "name": "muse-glimmer-30b",
     "file": "models/meta_muse-glimmer-30b.json"
   },
@@ -3078,6 +3086,10 @@
   {
     "name": "qwen4-35b-a3b",
     "file": "models/qwen_qwen4-35b-a3b.json"
+  },
+  {
+    "name": "qwen4-35b-a3b:batch",
+    "file": "models/qwen_qwen4-35b-a3b:batch.json"
   },
   {
     "name": "qwen4-35b-a3b:tee",
