@@ -21,14 +21,14 @@
     "instruct_type": null
   },
   "pricing": {
-    "prompt": "0.000000075",
-    "completion": "0.00000156",
-    "input_cache_read": "0.0000000204"
+    "prompt": "0.00000004",
+    "completion": "0.00000125",
+    "input_cache_read": "0.00000001632"
   },
   "top_provider": {
     "context_length": 262144,
     "max_completion_tokens": 65536,
-    "is_moderated": false
+    "is_moderated": true
   },
   "per_request_limits": null,
   "supported_parameters": [

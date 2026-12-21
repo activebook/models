@@ -67,21 +67,21 @@
       {
         "arena": "agents",
         "category": "codeart",
-        "elo": 1277,
+        "elo": 1280,
         "win_rate": 60.8,
         "rank": 1
       },
       {
         "arena": "agents",
         "category": "codetovideo",
-        "elo": 1340,
-        "win_rate": 75.2,
+        "elo": 1338,
+        "win_rate": 75.1,
         "rank": 3
       },
       {
         "arena": "agents",
         "category": "fullstack",
-        "elo": 1386,
+        "elo": 1387,
         "win_rate": 61.8,
         "rank": 5
       },
@@ -89,21 +89,21 @@
         "arena": "agents",
         "category": "mobileapps",
         "elo": 1292,
-        "win_rate": 61.3,
-        "rank": 4
+        "win_rate": 61.5,
+        "rank": 5
       },
       {
         "arena": "agents",
         "category": "pdf",
-        "elo": 1293,
+        "elo": 1292,
         "win_rate": 64.4,
         "rank": 5
       },
       {
         "arena": "agents",
         "category": "spreadsheet",
-        "elo": 1266,
-        "win_rate": 66.6,
+        "elo": 1265,
+        "win_rate": 66.3,
         "rank": 11
       },
       {
@@ -116,8 +116,8 @@
       {
         "arena": "models",
         "category": "3d",
-        "elo": 1454,
-        "win_rate": 65.7,
+        "elo": 1453,
+        "win_rate": 65.6,
         "rank": 3
       },
       {
@@ -130,9 +130,9 @@
       {
         "arena": "models",
         "category": "codecategories",
-        "elo": 1433,
-        "win_rate": 60,
-        "rank": 6
+        "elo": 1432,
+        "win_rate": 59.9,
+        "rank": 7
       },
       {
         "arena": "models",
@@ -152,7 +152,7 @@
         "arena": "models",
         "category": "svg",
         "elo": 1388,
-        "win_rate": 52.4,
+        "win_rate": 52.5,
         "rank": 5
       },
       {
@@ -165,9 +165,9 @@
       {
         "arena": "models",
         "category": "website",
-        "elo": 1386,
-        "win_rate": 56.1,
-        "rank": 8
+        "elo": 1385,
+        "win_rate": 56,
+        "rank": 9
       }
     ],
     "artificial_analysis": {

@@ -1732,6 +1732,10 @@
     "file": "models/thinkingmachines_inkling-2-small:free.json"
   },
   {
+    "name": "inkling-2-small:tee",
+    "file": "models/thinkingmachines_inkling-2-small:tee.json"
+  },
+  {
     "name": "inkling-small",
     "file": "models/thinkingmachines_inkling-small.json"
   },

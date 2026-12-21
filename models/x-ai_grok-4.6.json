@@ -82,23 +82,23 @@
       {
         "arena": "agents",
         "category": "androidnative",
-        "elo": 1256,
-        "win_rate": 60.2,
+        "elo": 1255,
+        "win_rate": 59.9,
         "rank": 7
       },
       {
         "arena": "agents",
         "category": "blender3d",
-        "elo": 1093,
+        "elo": 1092,
         "win_rate": 41.1,
         "rank": 13
       },
       {
         "arena": "agents",
         "category": "codetovideo",
-        "elo": 1105,
-        "win_rate": 45.9,
-        "rank": 22
+        "elo": 1103,
+        "win_rate": 45.7,
+        "rank": 23
       },
       {
         "arena": "agents",
@@ -110,8 +110,8 @@
       {
         "arena": "agents",
         "category": "godotgamedev",
-        "elo": 1242,
-        "win_rate": 53.2,
+        "elo": 1245,
+        "win_rate": 53.1,
         "rank": 4
       },
       {
@@ -124,21 +124,21 @@
       {
         "arena": "agents",
         "category": "mobileapps",
-        "elo": 1212,
+        "elo": 1211,
         "win_rate": 54.9,
-        "rank": 18
+        "rank": 19
       },
       {
         "arena": "agents",
         "category": "pdf",
-        "elo": 1226,
-        "win_rate": 56.5,
-        "rank": 18
+        "elo": 1230,
+        "win_rate": 57,
+        "rank": 14
       },
       {
         "arena": "agents",
         "category": "python-pptxslides",
-        "elo": 1178,
+        "elo": 1179,
         "win_rate": 46.9,
         "rank": 14
       },
@@ -161,7 +161,7 @@
         "category": "3d",
         "elo": 1222,
         "win_rate": 51.6,
-        "rank": 37
+        "rank": 38
       },
       {
         "arena": "models",
@@ -175,7 +175,7 @@
         "category": "codecategories",
         "elo": 1331,
         "win_rate": 51.6,
-        "rank": 34
+        "rank": 36
       },
       {
         "arena": "models",
@@ -189,7 +189,7 @@
         "category": "gamedev",
         "elo": 1243,
         "win_rate": 52.3,
-        "rank": 36
+        "rank": 34
       },
       {
         "arena": "models",

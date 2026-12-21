@@ -70,15 +70,7 @@
     "/api/v1/batches"
   ],
   "benchmarks": {
-    "design_arena": [
-      {
-        "arena": "models",
-        "category": "gamedev",
-        "elo": 1318,
-        "win_rate": 54.5,
-        "rank": 15
-      }
-    ],
+    "design_arena": [],
     "artificial_analysis": {
       "intelligence_index": 55,
       "coding_index": null,

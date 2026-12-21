@@ -80,23 +80,23 @@
       {
         "arena": "agents",
         "category": "androidnative",
-        "elo": 1201,
+        "elo": 1203,
         "win_rate": 62.8,
         "rank": 15
       },
       {
         "arena": "agents",
         "category": "blender3d",
-        "elo": 1001,
-        "win_rate": 41.4,
+        "elo": 999,
+        "win_rate": 41.3,
         "rank": 21
       },
       {
         "arena": "agents",
         "category": "codetovideo",
-        "elo": 1074,
+        "elo": 1071,
         "win_rate": 41.5,
-        "rank": 28
+        "rank": 29
       },
       {
         "arena": "agents",
@@ -108,8 +108,8 @@
       {
         "arena": "agents",
         "category": "godotgamedev",
-        "elo": 1193,
-        "win_rate": 57.9,
+        "elo": 1195,
+        "win_rate": 57.8,
         "rank": 12
       },
       {
@@ -122,16 +122,16 @@
       {
         "arena": "agents",
         "category": "mobileapps",
-        "elo": 1195,
-        "win_rate": 51,
+        "elo": 1194,
+        "win_rate": 50.9,
         "rank": 25
       },
       {
         "arena": "agents",
         "category": "pdf",
         "elo": 1155,
-        "win_rate": 45.9,
-        "rank": 34
+        "win_rate": 46.1,
+        "rank": 33
       },
       {
         "arena": "agents",
@@ -157,9 +157,9 @@
       {
         "arena": "models",
         "category": "3d",
-        "elo": 1201,
+        "elo": 1202,
         "win_rate": 49.5,
-        "rank": 46
+        "rank": 47
       },
       {
         "arena": "models",
@@ -171,9 +171,9 @@
       {
         "arena": "models",
         "category": "codecategories",
-        "elo": 1317,
+        "elo": 1316,
         "win_rate": 50.4,
-        "rank": 42
+        "rank": 44
       },
       {
         "arena": "models",
@@ -185,9 +185,9 @@
       {
         "arena": "models",
         "category": "gamedev",
-        "elo": 1215,
+        "elo": 1214,
         "win_rate": 47.9,
-        "rank": 49
+        "rank": 48
       },
       {
         "arena": "models",
@@ -206,7 +206,7 @@
       {
         "arena": "models",
         "category": "website",
-        "elo": 1321,
+        "elo": 1320,
         "win_rate": 51.7,
         "rank": 34
       }
