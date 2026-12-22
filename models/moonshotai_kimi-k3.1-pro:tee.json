@@ -1,0 +1,211 @@
+{
+  "id": "moonshotai/kimi-k3.1-pro:tee",
+  "canonical_slug": "moonshotai/kimi-k3.1-pro-20261023",
+  "hugging_face_id": "moonshotai/Kimi-K3.1-Pro",
+  "is_open_weight": true,
+  "name": "MoonshotAI: Kimi K3.1 Pro (TEE)",
+  "created": 1792778188,
+  "description": "Kimi K3.1 Pro is Moonshot AI's flagship open-weight multimodal reasoning model and a post-trained successor to Kimi K3, with a 1M-token context window. It is built for long-horizon coding, 3D...",
+  "context_length": 1048576,
+  "architecture": {
+    "modality": "text+image+video->text",
+    "input_modalities": [
+      "text",
+      "image",
+      "video"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "tokenizer": "Other",
+    "instruct_type": null
+  },
+  "pricing": {
+    "prompt": "0.000004",
+    "completion": "0.00002",
+    "input_cache_read": "0.0000004"
+  },
+  "top_provider": {
+    "context_length": 1048576,
+    "max_completion_tokens": 943718,
+    "is_moderated": false
+  },
+  "per_request_limits": null,
+  "supported_parameters": [
+    "include_reasoning",
+    "logprobs",
+    "max_tokens",
+    "reasoning",
+    "reasoning_effort",
+    "response_format",
+    "structured_outputs",
+    "tool_choice",
+    "tools",
+    "top_logprobs"
+  ],
+  "default_parameters": {
+    "top_p": 0.95
+  },
+  "supported_voices": null,
+  "knowledge_cutoff": null,
+  "expiration_date": null,
+  "links": {
+    "details": "/api/v1/models/moonshotai/kimi-k3.1-pro-20261023/endpoints"
+  },
+  "endpoints": [
+    "/api/v1/chat/completions",
+    "/api/v1/completions",
+    "/api/v1/messages",
+    "/api/v1/responses"
+  ],
+  "benchmarks": {
+    "design_arena": [
+      {
+        "arena": "agents",
+        "category": "androidnative",
+        "elo": 1148,
+        "win_rate": 44.8,
+        "rank": 29
+      },
+      {
+        "arena": "agents",
+        "category": "blender3d",
+        "elo": 1208,
+        "win_rate": 65,
+        "rank": 4
+      },
+      {
+        "arena": "agents",
+        "category": "codetovideo",
+        "elo": 1200,
+        "win_rate": 58.5,
+        "rank": 14
+      },
+      {
+        "arena": "agents",
+        "category": "fullstack",
+        "elo": 1393,
+        "win_rate": 61.8,
+        "rank": 4
+      },
+      {
+        "arena": "agents",
+        "category": "mobileapps",
+        "elo": 1257,
+        "win_rate": 59.4,
+        "rank": 8
+      },
+      {
+        "arena": "agents",
+        "category": "pdf",
+        "elo": 1226,
+        "win_rate": 56.8,
+        "rank": 17
+      },
+      {
+        "arena": "agents",
+        "category": "python-pptxslides",
+        "elo": 1324,
+        "win_rate": 65.1,
+        "rank": 1
+      },
+      {
+        "arena": "agents",
+        "category": "spreadsheet",
+        "elo": 1291,
+        "win_rate": 61.5,
+        "rank": 7
+      },
+      {
+        "arena": "agents",
+        "category": "webapps",
+        "elo": 1284,
+        "win_rate": 59.3,
+        "rank": 8
+      },
+      {
+        "arena": "models",
+        "category": "3d",
+        "elo": 1388,
+        "win_rate": 57.3,
+        "rank": 11
+      },
+      {
+        "arena": "models",
+        "category": "asciiart",
+        "elo": 1279,
+        "win_rate": 56.6,
+        "rank": 11
+      },
+      {
+        "arena": "models",
+        "category": "codecategories",
+        "elo": 1407,
+        "win_rate": 57.9,
+        "rank": 13
+      },
+      {
+        "arena": "models",
+        "category": "dataviz",
+        "elo": 1305,
+        "win_rate": 57.1,
+        "rank": 15
+      },
+      {
+        "arena": "models",
+        "category": "gamedev",
+        "elo": 1360,
+        "win_rate": 60.4,
+        "rank": 11
+      },
+      {
+        "arena": "models",
+        "category": "svg",
+        "elo": 1369,
+        "win_rate": 60.3,
+        "rank": 7
+      },
+      {
+        "arena": "models",
+        "category": "uicomponent",
+        "elo": 1345,
+        "win_rate": 59.1,
+        "rank": 7
+      },
+      {
+        "arena": "models",
+        "category": "website",
+        "elo": 1377,
+        "win_rate": 56.8,
+        "rank": 11
+      }
+    ],
+    "artificial_analysis": {
+      "intelligence_index": 43,
+      "coding_index": null,
+      "agentic_index": null,
+      "finance_and_accounting_index": 54,
+      "strategy_and_ops_index": 58,
+      "legal_index": 50,
+      "healthcare_and_medical_index": 49,
+      "engineering_index": 47,
+      "economics_index": 53,
+      "cyber_index": 64,
+      "openness_index": 33,
+      "multilingual_index": null,
+      "decision_index": null,
+      "coding_agent_index": 49
+    }
+  },
+  "reasoning": {
+    "mandatory": false,
+    "default_enabled": true,
+    "supported_efforts": [
+      "max",
+      "high",
+      "low",
+      "none"
+    ],
+    "default_effort": "max"
+  }
+}

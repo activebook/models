@@ -76,23 +76,23 @@
       {
         "arena": "agents",
         "category": "codetovideo",
-        "elo": 1034,
-        "win_rate": 35.1,
+        "elo": 1021,
+        "win_rate": 34.5,
         "rank": 34
       },
       {
         "arena": "agents",
         "category": "mobileapps",
-        "elo": 1164,
-        "win_rate": 44.4,
-        "rank": 35
+        "elo": 1159,
+        "win_rate": 43.7,
+        "rank": 37
       },
       {
         "arena": "agents",
         "category": "pdf",
-        "elo": 1126,
-        "win_rate": 40.5,
-        "rank": 43
+        "elo": 1121,
+        "win_rate": 40.2,
+        "rank": 45
       },
       {
         "arena": "agents",
@@ -104,9 +104,9 @@
       {
         "arena": "models",
         "category": "3d",
-        "elo": 1186,
+        "elo": 1187,
         "win_rate": 47.5,
-        "rank": 56
+        "rank": 57
       },
       {
         "arena": "models",
@@ -120,7 +120,7 @@
         "category": "codecategories",
         "elo": 1311,
         "win_rate": 49.5,
-        "rank": 49
+        "rank": 50
       },
       {
         "arena": "models",
@@ -155,7 +155,7 @@
         "category": "website",
         "elo": 1312,
         "win_rate": 50.4,
-        "rank": 40
+        "rank": 42
       }
     ]
   },

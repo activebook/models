@@ -1,0 +1,95 @@
+{
+  "id": "subquadratic/subq-savant-1.5",
+  "canonical_slug": "subquadratic/subq-savant-1.5-20261221",
+  "hugging_face_id": null,
+  "is_open_weight": false,
+  "name": "Subquadratic: SubQ Savant 1.5",
+  "created": 1797869677,
+  "description": "SubQ Savant 1.5 is a long-context reasoning model from Subquadratic. It can trace dependencies across a codebase, answer questions about large document collections, and call tools over multiple steps to...",
+  "context_length": 4194304,
+  "architecture": {
+    "modality": "text+image+file->text",
+    "input_modalities": [
+      "text",
+      "image",
+      "file"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "tokenizer": "Other",
+    "instruct_type": null
+  },
+  "pricing": {
+    "prompt": "0.00000005",
+    "completion": "0.00000025",
+    "image_token": "0.0000001",
+    "input_cache_read": "0.000000005"
+  },
+  "top_provider": {
+    "context_length": 4194304,
+    "max_completion_tokens": 32768,
+    "is_moderated": false
+  },
+  "per_request_limits": null,
+  "supported_parameters": [
+    "frequency_penalty",
+    "include_reasoning",
+    "max_tokens",
+    "parallel_tool_calls",
+    "presence_penalty",
+    "reasoning",
+    "reasoning_effort",
+    "response_format",
+    "seed",
+    "stop",
+    "structured_outputs",
+    "tool_choice",
+    "tools",
+    "top_p"
+  ],
+  "default_parameters": {},
+  "supported_voices": null,
+  "knowledge_cutoff": null,
+  "expiration_date": null,
+  "links": {
+    "details": "/api/v1/models/subquadratic/subq-savant-1.5-20261221/endpoints"
+  },
+  "endpoints": [
+    "/api/v1/chat/completions",
+    "/api/v1/completions",
+    "/api/v1/messages",
+    "/api/v1/responses"
+  ],
+  "benchmarks": {
+    "design_arena": [],
+    "artificial_analysis": {
+      "intelligence_index": 37,
+      "coding_index": null,
+      "agentic_index": null,
+      "finance_and_accounting_index": 46,
+      "strategy_and_ops_index": 55,
+      "legal_index": 41,
+      "healthcare_and_medical_index": null,
+      "engineering_index": 40,
+      "economics_index": 44,
+      "cyber_index": null,
+      "openness_index": null,
+      "multilingual_index": null,
+      "decision_index": null,
+      "coding_agent_index": 51
+    }
+  },
+  "reasoning": {
+    "mandatory": true,
+    "supported_efforts": [
+      "max",
+      "xhigh",
+      "high",
+      "medium",
+      "low",
+      "minimal"
+    ],
+    "default_effort": "high"
+  }
+}

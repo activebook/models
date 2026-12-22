@@ -70,7 +70,29 @@
     "/api/v1/batches"
   ],
   "benchmarks": {
-    "design_arena": [],
+    "design_arena": [
+      {
+        "arena": "agents",
+        "category": "pdf",
+        "elo": 1290,
+        "win_rate": 63,
+        "rank": 7
+      },
+      {
+        "arena": "models",
+        "category": "3d",
+        "elo": 1442,
+        "win_rate": 70,
+        "rank": 4
+      },
+      {
+        "arena": "models",
+        "category": "codecategories",
+        "elo": 1425,
+        "win_rate": 59.6,
+        "rank": 8
+      }
+    ],
     "artificial_analysis": {
       "intelligence_index": 55,
       "coding_index": null,

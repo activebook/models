@@ -65,21 +65,21 @@
       {
         "arena": "agents",
         "category": "androidnative",
-        "elo": 1267,
-        "win_rate": 61,
+        "elo": 1273,
+        "win_rate": 61.5,
         "rank": 5
       },
       {
         "arena": "agents",
         "category": "blender3d",
-        "elo": 1207,
-        "win_rate": 58.8,
-        "rank": 4
+        "elo": 1204,
+        "win_rate": 58.6,
+        "rank": 5
       },
       {
         "arena": "agents",
         "category": "codetovideo",
-        "elo": 1296,
+        "elo": 1292,
         "win_rate": 70,
         "rank": 6
       },
@@ -93,16 +93,16 @@
       {
         "arena": "agents",
         "category": "mobileapps",
-        "elo": 1242,
-        "win_rate": 56.8,
+        "elo": 1241,
+        "win_rate": 56.6,
         "rank": 11
       },
       {
         "arena": "agents",
         "category": "pdf",
-        "elo": 1271,
-        "win_rate": 61.4,
-        "rank": 8
+        "elo": 1273,
+        "win_rate": 61.7,
+        "rank": 9
       },
       {
         "arena": "agents",
@@ -121,9 +121,9 @@
       {
         "arena": "models",
         "category": "3d",
-        "elo": 1394,
-        "win_rate": 55.8,
-        "rank": 9
+        "elo": 1395,
+        "win_rate": 55.9,
+        "rank": 10
       },
       {
         "arena": "models",
@@ -137,7 +137,7 @@
         "category": "codecategories",
         "elo": 1415,
         "win_rate": 56.7,
-        "rank": 8
+        "rank": 9
       },
       {
         "arena": "models",
@@ -149,16 +149,16 @@
       {
         "arena": "models",
         "category": "gamedev",
-        "elo": 1408,
+        "elo": 1407,
         "win_rate": 64.7,
         "rank": 4
       },
       {
         "arena": "models",
         "category": "svg",
-        "elo": 1335,
-        "win_rate": 53,
-        "rank": 15
+        "elo": 1334,
+        "win_rate": 52.9,
+        "rank": 16
       },
       {
         "arena": "models",
@@ -170,9 +170,9 @@
       {
         "arena": "models",
         "category": "website",
-        "elo": 1363,
+        "elo": 1362,
         "win_rate": 52.8,
-        "rank": 13
+        "rank": 14
       }
     ],
     "artificial_analysis": {

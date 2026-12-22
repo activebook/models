@@ -19,8 +19,8 @@
     "instruct_type": null
   },
   "pricing": {
-    "prompt": "0.0000002",
-    "completion": "0.0000009"
+    "prompt": "0.0000001",
+    "completion": "0.00000045"
   },
   "top_provider": {
     "context_length": 128000,

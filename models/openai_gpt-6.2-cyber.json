@@ -1,0 +1,66 @@
+{
+  "id": "openai/gpt-6.2-cyber",
+  "canonical_slug": "openai/gpt-6.2-cyber-20261221",
+  "hugging_face_id": null,
+  "is_open_weight": false,
+  "name": "OpenAI: GPT-6.2 Cyber",
+  "created": 1797888342,
+  "description": "GPT-6.2 Cyber is a reasoning model from OpenAI for authorized security research. It can help maintainers review code, write patches, and verify that fixes address reported vulnerabilities. Access is limited...",
+  "context_length": 1050000,
+  "architecture": {
+    "modality": "text->text",
+    "input_modalities": [
+      "text"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "tokenizer": "GPT",
+    "instruct_type": null
+  },
+  "pricing": {
+    "prompt": "0.00004",
+    "completion": "0.0002",
+    "input_cache_read": "0.000002",
+    "input_cache_write": "0.00005",
+    "overrides": [
+      {
+        "min_prompt_tokens": 272000,
+        "prompt": "0.00008",
+        "completion": "0.0003",
+        "input_cache_read": "0.000004",
+        "input_cache_write": "0.0001"
+      }
+    ]
+  },
+  "top_provider": {
+    "context_length": 1050000,
+    "max_completion_tokens": 128000,
+    "is_moderated": true
+  },
+  "per_request_limits": null,
+  "supported_parameters": [
+    "include_reasoning",
+    "max_tokens",
+    "reasoning",
+    "response_format",
+    "seed",
+    "structured_outputs"
+  ],
+  "default_parameters": {},
+  "supported_voices": null,
+  "knowledge_cutoff": null,
+  "expiration_date": null,
+  "links": {
+    "details": "/api/v1/models/openai/gpt-6.2-cyber-20261221/endpoints"
+  },
+  "endpoints": [
+    "/api/v1/chat/completions",
+    "/api/v1/completions",
+    "/api/v1/messages",
+    "/api/v1/responses"
+  ],
+  "reasoning": {
+    "mandatory": false
+  }
+}

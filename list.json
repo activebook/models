@@ -224,6 +224,10 @@
     "file": "models/anthropic_claude-opus-5.5:batch.json"
   },
   {
+    "name": "claude-opus-5.6",
+    "file": "models/anthropic_claude-opus-5.6.json"
+  },
+  {
     "name": "claude-opus-5:batch",
     "file": "models/anthropic_claude-opus-5:batch.json"
   },
@@ -262,6 +266,10 @@
   {
     "name": "claude-sonnet-5.5:batch",
     "file": "models/anthropic_claude-sonnet-5.5:batch.json"
+  },
+  {
+    "name": "claude-sonnet-5.6",
+    "file": "models/anthropic_claude-sonnet-5.6.json"
   },
   {
     "name": "claude-sonnet-5:batch",
@@ -992,6 +1000,10 @@
     "file": "models/z-ai_glm-5.3:free.json"
   },
   {
+    "name": "glm-5.3:tee",
+    "file": "models/z-ai_glm-5.3:tee.json"
+  },
+  {
     "name": "glm-5.4",
     "file": "models/z-ai_glm-5.4.json"
   },
@@ -1014,6 +1026,10 @@
   {
     "name": "glm-latest:free",
     "file": "models/~z-ai_glm-latest:free.json"
+  },
+  {
+    "name": "glm-latest:tee",
+    "file": "models/~z-ai_glm-latest:tee.json"
   },
   {
     "name": "goliath-120b",
@@ -1444,6 +1460,10 @@
     "file": "models/openai_gpt-6.2-astra:batch.json"
   },
   {
+    "name": "gpt-6.2-cyber",
+    "file": "models/openai_gpt-6.2-cyber.json"
+  },
+  {
     "name": "gpt-6.2-sol",
     "file": "models/openai_gpt-6.2-sol.json"
   },
@@ -1840,6 +1860,10 @@
     "file": "models/moonshotai_kimi-k3.1-pro:batch.json"
   },
   {
+    "name": "kimi-k3.1-pro:tee",
+    "file": "models/moonshotai_kimi-k3.1-pro:tee.json"
+  },
+  {
     "name": "kimi-k3:batch",
     "file": "models/moonshotai_kimi-k3:batch.json"
   },
@@ -1858,6 +1882,10 @@
   {
     "name": "kimi-pro-latest",
     "file": "models/~moonshotai_kimi-pro-latest.json"
+  },
+  {
+    "name": "kimi-pro-latest:tee",
+    "file": "models/~moonshotai_kimi-pro-latest:tee.json"
   },
   {
     "name": "l3-euryale-70b",
@@ -3262,6 +3290,10 @@
   {
     "name": "step-5-preview",
     "file": "models/stepfun_step-5-preview.json"
+  },
+  {
+    "name": "subq-savant-1.5",
+    "file": "models/subquadratic_subq-savant-1.5.json"
   },
   {
     "name": "summarize",
