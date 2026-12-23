@@ -69,22 +69,29 @@
       {
         "arena": "agents",
         "category": "codetovideo",
-        "elo": 862,
-        "win_rate": 18.6,
+        "elo": 856,
+        "win_rate": 18.4,
         "rank": 37
       },
       {
         "arena": "agents",
-        "category": "mobileapps",
+        "category": "fullstack",
         "elo": 1080,
-        "win_rate": 33.8,
-        "rank": 56
+        "win_rate": 20.3,
+        "rank": 54
+      },
+      {
+        "arena": "agents",
+        "category": "mobileapps",
+        "elo": 1077,
+        "win_rate": 33.3,
+        "rank": 60
       },
       {
         "arena": "agents",
         "category": "pdf",
-        "elo": 1044,
-        "win_rate": 30.8,
+        "elo": 1040,
+        "win_rate": 30.3,
         "rank": 52
       },
       {
@@ -92,21 +99,21 @@
         "category": "spreadsheet",
         "elo": 1017,
         "win_rate": 27.3,
-        "rank": 38
+        "rank": 39
       },
       {
         "arena": "models",
         "category": "3d",
-        "elo": 1027,
-        "win_rate": 23.3,
-        "rank": 117
+        "elo": 1024,
+        "win_rate": 23.2,
+        "rank": 119
       },
       {
         "arena": "models",
         "category": "codecategories",
         "elo": 1202,
         "win_rate": 33.3,
-        "rank": 101
+        "rank": 102
       },
       {
         "arena": "models",
@@ -118,15 +125,15 @@
       {
         "arena": "models",
         "category": "gamedev",
-        "elo": 1064,
-        "win_rate": 27,
-        "rank": 109
+        "elo": 1056,
+        "win_rate": 27.1,
+        "rank": 112
       },
       {
         "arena": "models",
         "category": "svg",
-        "elo": 1157,
-        "win_rate": 31.6,
+        "elo": 1159,
+        "win_rate": 31.7,
         "rank": 71
       },
       {
@@ -140,8 +147,8 @@
         "arena": "models",
         "category": "website",
         "elo": 1228,
-        "win_rate": 38.2,
-        "rank": 88
+        "win_rate": 38.1,
+        "rank": 89
       }
     ],
     "artificial_analysis": {

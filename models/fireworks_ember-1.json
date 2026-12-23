@@ -53,7 +53,7 @@
   "default_parameters": {},
   "supported_voices": null,
   "knowledge_cutoff": null,
-  "expiration_date": null,
+  "expiration_date": "2027-01-19",
   "links": {
     "details": "/api/v1/models/fireworks/ember-1-20260923/endpoints"
   },

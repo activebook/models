@@ -27,7 +27,7 @@
   },
   "top_provider": {
     "context_length": 262144,
-    "max_completion_tokens": 65536,
+    "max_completion_tokens": 235929,
     "is_moderated": true
   },
   "per_request_limits": null,
@@ -36,6 +36,7 @@
     "include_reasoning",
     "logprobs",
     "max_tokens",
+    "parallel_tool_calls",
     "presence_penalty",
     "reasoning",
     "reasoning_effort",

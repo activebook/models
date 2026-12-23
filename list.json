@@ -228,6 +228,10 @@
     "file": "models/anthropic_claude-opus-5.6.json"
   },
   {
+    "name": "claude-opus-5.6:batch",
+    "file": "models/anthropic_claude-opus-5.6:batch.json"
+  },
+  {
     "name": "claude-opus-5:batch",
     "file": "models/anthropic_claude-opus-5:batch.json"
   },
@@ -270,6 +274,10 @@
   {
     "name": "claude-sonnet-5.6",
     "file": "models/anthropic_claude-sonnet-5.6.json"
+  },
+  {
+    "name": "claude-sonnet-5.6:batch",
+    "file": "models/anthropic_claude-sonnet-5.6:batch.json"
   },
   {
     "name": "claude-sonnet-5:batch",
@@ -802,6 +810,10 @@
   {
     "name": "gemini-nano-banana-3",
     "file": "models/google_gemini-nano-banana-3.json"
+  },
+  {
+    "name": "gemini-nano-banana-3:batch",
+    "file": "models/google_gemini-nano-banana-3:batch.json"
   },
   {
     "name": "gemini-neon-latest",
