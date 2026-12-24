@@ -1736,6 +1736,10 @@
     "file": "models/tencent_hy4-preview.json"
   },
   {
+    "name": "hy4.1-flash",
+    "file": "models/tencent_hy4.1-flash.json"
+  },
+  {
     "name": "inflection-3-pi",
     "file": "models/inflection_inflection-3-pi.json"
   },
@@ -3330,6 +3334,10 @@
   {
     "name": "tongyi-deepresearch-30b-a3b",
     "file": "models/alibaba_tongyi-deepresearch-30b-a3b.json"
+  },
+  {
+    "name": "toolcall-fast",
+    "file": "models/scaledown_toolcall-fast.json"
   },
   {
     "name": "toolcall-fast:free",

@@ -57,7 +57,7 @@
   },
   "supported_voices": null,
   "knowledge_cutoff": null,
-  "expiration_date": "2027-01-07",
+  "expiration_date": null,
   "links": {
     "details": "/api/v1/models/~z-ai/glm-latest/endpoints"
   },
