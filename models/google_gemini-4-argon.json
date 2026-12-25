@@ -84,36 +84,36 @@
       {
         "arena": "agents",
         "category": "blender3d",
-        "elo": 1340,
-        "win_rate": 76.1,
+        "elo": 1337,
+        "win_rate": 76,
         "rank": 2
       },
       {
         "arena": "agents",
         "category": "codetovideo",
         "elo": 1219,
-        "win_rate": 59.6,
+        "win_rate": 60,
         "rank": 10
       },
       {
         "arena": "agents",
         "category": "fullstack",
-        "elo": 1313,
-        "win_rate": 49.8,
-        "rank": 19
+        "elo": 1307,
+        "win_rate": 49,
+        "rank": 20
       },
       {
         "arena": "agents",
         "category": "mobileapps",
-        "elo": 1230,
-        "win_rate": 51.2,
-        "rank": 17
+        "elo": 1231,
+        "win_rate": 51.4,
+        "rank": 18
       },
       {
         "arena": "agents",
         "category": "pdf",
         "elo": 1231,
-        "win_rate": 54.9,
+        "win_rate": 55,
         "rank": 17
       },
       {
@@ -126,23 +126,23 @@
       {
         "arena": "agents",
         "category": "webapps",
-        "elo": 1264,
-        "win_rate": 49.3,
+        "elo": 1263,
+        "win_rate": 49.2,
         "rank": 13
       },
       {
         "arena": "models",
         "category": "3d",
-        "elo": 1314,
-        "win_rate": 50.5,
-        "rank": 20
+        "elo": 1315,
+        "win_rate": 50.4,
+        "rank": 22
       },
       {
         "arena": "models",
         "category": "codecategories",
-        "elo": 1382,
+        "elo": 1383,
         "win_rate": 53.3,
-        "rank": 17
+        "rank": 19
       },
       {
         "arena": "models",
@@ -154,7 +154,7 @@
       {
         "arena": "models",
         "category": "gamedev",
-        "elo": 1315,
+        "elo": 1317,
         "win_rate": 53,
         "rank": 16
       },
@@ -175,9 +175,9 @@
       {
         "arena": "models",
         "category": "website",
-        "elo": 1367,
+        "elo": 1368,
         "win_rate": 55.1,
-        "rank": 13
+        "rank": 12
       }
     ],
     "artificial_analysis": {
