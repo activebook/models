@@ -1740,6 +1740,10 @@
     "file": "models/tencent_hy4.1-flash.json"
   },
   {
+    "name": "hy4.1-flash:tee",
+    "file": "models/tencent_hy4.1-flash:tee.json"
+  },
+  {
     "name": "inflection-3-pi",
     "file": "models/inflection_inflection-3-pi.json"
   },
@@ -1878,6 +1882,10 @@
   {
     "name": "kimi-k3.1-pro:tee",
     "file": "models/moonshotai_kimi-k3.1-pro:tee.json"
+  },
+  {
+    "name": "kimi-k3.2-flash",
+    "file": "models/moonshotai_kimi-k3.2-flash.json"
   },
   {
     "name": "kimi-k3:batch",

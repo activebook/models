@@ -64,6 +64,17 @@
     "/api/v1/messages",
     "/api/v1/responses"
   ],
+  "benchmarks": {
+    "design_arena": [
+      {
+        "arena": "models",
+        "category": "gamedev",
+        "elo": 1213,
+        "win_rate": 42.3,
+        "rank": 45
+      }
+    ]
+  },
   "reasoning": {
     "mandatory": false,
     "default_enabled": true,

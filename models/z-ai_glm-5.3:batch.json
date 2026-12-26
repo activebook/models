@@ -70,21 +70,21 @@
       {
         "arena": "agents",
         "category": "mobileapps",
-        "elo": 1181,
+        "elo": 1183,
         "win_rate": 52.2,
         "rank": 35
       },
       {
         "arena": "agents",
         "category": "pdf",
-        "elo": 1209,
-        "win_rate": 54.2,
+        "elo": 1205,
+        "win_rate": 53.7,
         "rank": 21
       },
       {
         "arena": "models",
         "category": "3d",
-        "elo": 1252,
+        "elo": 1253,
         "win_rate": 55.1,
         "rank": 35
       },
@@ -119,7 +119,7 @@
       {
         "arena": "models",
         "category": "svg",
-        "elo": 1292,
+        "elo": 1291,
         "win_rate": 50.7,
         "rank": 24
       },
@@ -149,14 +149,14 @@
         "category": "python-pptxslides",
         "elo": 1190,
         "win_rate": 42.7,
-        "rank": 15
+        "rank": 16
       },
       {
         "arena": "agents",
         "category": "webapps",
         "elo": 1270,
         "win_rate": 54.2,
-        "rank": 11
+        "rank": 10
       }
     ],
     "artificial_analysis": {

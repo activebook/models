@@ -96,12 +96,12 @@
         "category": "gamedev",
         "elo": 1169,
         "win_rate": 59.3,
-        "rank": 65
+        "rank": 66
       },
       {
         "arena": "models",
         "category": "svg",
-        "elo": 1222,
+        "elo": 1221,
         "win_rate": 58.8,
         "rank": 47
       },
@@ -122,7 +122,7 @@
       {
         "arena": "agents",
         "category": "androidnative",
-        "elo": 1143,
+        "elo": 1144,
         "win_rate": 65.5,
         "rank": 32
       },
@@ -143,9 +143,9 @@
       {
         "arena": "agents",
         "category": "webapps",
-        "elo": 1114,
+        "elo": 1113,
         "win_rate": 55.1,
-        "rank": 39
+        "rank": 40
       }
     ],
     "artificial_analysis": {
