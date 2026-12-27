@@ -38,6 +38,7 @@
     "logprobs",
     "max_tokens",
     "min_p",
+    "parallel_tool_calls",
     "presence_penalty",
     "reasoning",
     "repetition_penalty",
@@ -107,7 +108,7 @@
         "category": "svg",
         "elo": 1181,
         "win_rate": 56.3,
-        "rank": 64
+        "rank": 65
       },
       {
         "arena": "models",
@@ -121,7 +122,7 @@
         "category": "website",
         "elo": 1230,
         "win_rate": 52.5,
-        "rank": 87
+        "rank": 88
       }
     ],
     "artificial_analysis": {

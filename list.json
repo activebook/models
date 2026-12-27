@@ -408,6 +408,10 @@
     "file": "models/deepseek_deepseek-v3.2-speciale.json"
   },
   {
+    "name": "deepseek-v3.2:tee",
+    "file": "models/deepseek_deepseek-v3.2:tee.json"
+  },
+  {
     "name": "deepseek-v4-flash",
     "file": "models/deepseek_deepseek-v4-flash.json"
   },
@@ -1540,6 +1544,10 @@
     "file": "models/openai_gpt-oss-120b:free.json"
   },
   {
+    "name": "gpt-oss-120b:tee",
+    "file": "models/openai_gpt-oss-120b:tee.json"
+  },
+  {
     "name": "gpt-oss-20b",
     "file": "models/openai_gpt-oss-20b.json"
   },
@@ -2396,6 +2404,10 @@
     "file": "models/mistralai_mistral-nemo.json"
   },
   {
+    "name": "mistral-nemo:tee",
+    "file": "models/mistralai_mistral-nemo:tee.json"
+  },
+  {
     "name": "mistral-saba",
     "file": "models/mistralai_mistral-saba.json"
   },
@@ -2912,6 +2924,10 @@
     "file": "models/qwen_qwen3-30b-a3b-instruct-2507.json"
   },
   {
+    "name": "qwen3-30b-a3b-instruct-2507:tee",
+    "file": "models/qwen_qwen3-30b-a3b-instruct-2507:tee.json"
+  },
+  {
     "name": "qwen3-30b-a3b-thinking-2507",
     "file": "models/qwen_qwen3-30b-a3b-thinking-2507.json"
   },
@@ -2942,6 +2958,10 @@
   {
     "name": "qwen3-coder-next",
     "file": "models/qwen_qwen3-coder-next.json"
+  },
+  {
+    "name": "qwen3-coder-next:tee",
+    "file": "models/qwen_qwen3-coder-next:tee.json"
   },
   {
     "name": "qwen3-coder-plus",
@@ -2982,6 +3002,10 @@
   {
     "name": "qwen3-vl-30b-a3b-instruct",
     "file": "models/qwen_qwen3-vl-30b-a3b-instruct.json"
+  },
+  {
+    "name": "qwen3-vl-30b-a3b-instruct:tee",
+    "file": "models/qwen_qwen3-vl-30b-a3b-instruct:tee.json"
   },
   {
     "name": "qwen3-vl-30b-a3b-thinking",

@@ -71,8 +71,8 @@
         "arena": "agents",
         "category": "codetovideo",
         "elo": 1130,
-        "win_rate": 48.8,
-        "rank": 20
+        "win_rate": 49.1,
+        "rank": 21
       },
       {
         "arena": "models",
@@ -85,14 +85,14 @@
         "arena": "models",
         "category": "codecategories",
         "elo": 1367,
-        "win_rate": 52.6,
+        "win_rate": 52.5,
         "rank": 24
       },
       {
         "arena": "models",
         "category": "gamedev",
-        "elo": 1291,
-        "win_rate": 52.2,
+        "elo": 1289,
+        "win_rate": 52.1,
         "rank": 22
       },
       {
@@ -100,7 +100,7 @@
         "category": "website",
         "elo": 1345,
         "win_rate": 53.7,
-        "rank": 25
+        "rank": 26
       }
     ],
     "artificial_analysis": {

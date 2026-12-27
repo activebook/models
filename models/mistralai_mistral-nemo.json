@@ -34,6 +34,7 @@
     "logprobs",
     "max_tokens",
     "min_p",
+    "parallel_tool_calls",
     "presence_penalty",
     "repetition_penalty",
     "response_format",

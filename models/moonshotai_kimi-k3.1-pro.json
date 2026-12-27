@@ -82,23 +82,23 @@
       {
         "arena": "agents",
         "category": "blender3d",
-        "elo": 1206,
+        "elo": 1203,
         "win_rate": 64.7,
-        "rank": 5
+        "rank": 6
       },
       {
         "arena": "agents",
         "category": "codetovideo",
-        "elo": 1193,
+        "elo": 1191,
         "win_rate": 58.5,
-        "rank": 14
+        "rank": 15
       },
       {
         "arena": "agents",
         "category": "fullstack",
         "elo": 1395,
         "win_rate": 61.3,
-        "rank": 7
+        "rank": 8
       },
       {
         "arena": "agents",
@@ -110,14 +110,14 @@
       {
         "arena": "agents",
         "category": "pdf",
-        "elo": 1225,
+        "elo": 1224,
         "win_rate": 56.4,
         "rank": 18
       },
       {
         "arena": "agents",
         "category": "python-pptxslides",
-        "elo": 1337,
+        "elo": 1338,
         "win_rate": 65.2,
         "rank": 1
       },
@@ -173,7 +173,7 @@
       {
         "arena": "models",
         "category": "svg",
-        "elo": 1368,
+        "elo": 1369,
         "win_rate": 60.3,
         "rank": 7
       },
@@ -188,8 +188,8 @@
         "arena": "models",
         "category": "website",
         "elo": 1377,
-        "win_rate": 56.7,
-        "rank": 11
+        "win_rate": 56.6,
+        "rank": 12
       }
     ],
     "artificial_analysis": {

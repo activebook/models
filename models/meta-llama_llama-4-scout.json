@@ -34,6 +34,7 @@
     "logit_bias",
     "max_tokens",
     "min_p",
+    "parallel_tool_calls",
     "presence_penalty",
     "repetition_penalty",
     "response_format",
@@ -92,9 +93,9 @@
       {
         "arena": "models",
         "category": "website",
-        "elo": 802,
+        "elo": 803,
         "win_rate": 23.9,
-        "rank": 165
+        "rank": 166
       }
     ],
     "artificial_analysis": {

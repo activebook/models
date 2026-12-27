@@ -75,28 +75,28 @@
       {
         "arena": "agents",
         "category": "blender3d",
-        "elo": 1142,
-        "win_rate": 56,
-        "rank": 10
-      },
-      {
-        "arena": "agents",
-        "category": "codetovideo",
-        "elo": 1210,
-        "win_rate": 60.8,
+        "elo": 1143,
+        "win_rate": 56.4,
         "rank": 11
       },
       {
         "arena": "agents",
+        "category": "codetovideo",
+        "elo": 1206,
+        "win_rate": 60.5,
+        "rank": 13
+      },
+      {
+        "arena": "agents",
         "category": "fullstack",
-        "elo": 1350,
-        "win_rate": 56.1,
-        "rank": 15
+        "elo": 1349,
+        "win_rate": 55.9,
+        "rank": 16
       },
       {
         "arena": "agents",
         "category": "godotgamedev",
-        "elo": 1246,
+        "elo": 1239,
         "win_rate": 54.4,
         "rank": 3
       },
@@ -111,7 +111,7 @@
         "arena": "agents",
         "category": "pdf",
         "elo": 1262,
-        "win_rate": 59.9,
+        "win_rate": 60,
         "rank": 10
       },
       {
@@ -119,7 +119,7 @@
         "category": "python-pptxslides",
         "elo": 1218,
         "win_rate": 49.2,
-        "rank": 11
+        "rank": 12
       },
       {
         "arena": "agents",
@@ -153,7 +153,7 @@
         "arena": "models",
         "category": "codecategories",
         "elo": 1370,
-        "win_rate": 56.8,
+        "win_rate": 56.7,
         "rank": 22
       },
       {
@@ -166,15 +166,15 @@
       {
         "arena": "models",
         "category": "gamedev",
-        "elo": 1288,
+        "elo": 1287,
         "win_rate": 57.5,
         "rank": 23
       },
       {
         "arena": "models",
         "category": "svg",
-        "elo": 1356,
-        "win_rate": 58.2,
+        "elo": 1357,
+        "win_rate": 58.3,
         "rank": 10
       },
       {
@@ -187,9 +187,9 @@
       {
         "arena": "models",
         "category": "website",
-        "elo": 1354,
+        "elo": 1355,
         "win_rate": 55.6,
-        "rank": 23
+        "rank": 24
       }
     ]
   },
