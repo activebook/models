@@ -35,6 +35,7 @@
   "supported_parameters": [
     "max_completion_tokens",
     "max_tokens",
+    "parallel_tool_calls",
     "response_format",
     "seed",
     "structured_outputs",
@@ -63,14 +64,14 @@
         "category": "3d",
         "elo": 785,
         "win_rate": 30.9,
-        "rank": 150
+        "rank": 151
       },
       {
         "arena": "models",
         "category": "codecategories",
         "elo": 1067,
         "win_rate": 50.9,
-        "rank": 140
+        "rank": 141
       },
       {
         "arena": "models",

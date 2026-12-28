@@ -38,6 +38,7 @@
     "logprobs",
     "max_tokens",
     "min_p",
+    "parallel_tool_calls",
     "presence_penalty",
     "reasoning",
     "reasoning_effort",
@@ -70,35 +71,35 @@
       {
         "arena": "agents",
         "category": "codetovideo",
-        "elo": 1130,
-        "win_rate": 49.1,
-        "rank": 21
+        "elo": 1138,
+        "win_rate": 51.6,
+        "rank": 16
       },
       {
         "arena": "models",
         "category": "3d",
-        "elo": 1298,
-        "win_rate": 50.6,
+        "elo": 1299,
+        "win_rate": 50.8,
         "rank": 25
       },
       {
         "arena": "models",
         "category": "codecategories",
-        "elo": 1367,
-        "win_rate": 52.5,
+        "elo": 1369,
+        "win_rate": 52.7,
         "rank": 24
       },
       {
         "arena": "models",
         "category": "gamedev",
-        "elo": 1289,
-        "win_rate": 52.1,
-        "rank": 22
+        "elo": 1294,
+        "win_rate": 52.6,
+        "rank": 21
       },
       {
         "arena": "models",
         "category": "website",
-        "elo": 1345,
+        "elo": 1346,
         "win_rate": 53.7,
         "rank": 26
       }

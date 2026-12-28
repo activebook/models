@@ -39,6 +39,7 @@
     "logprobs",
     "max_tokens",
     "min_p",
+    "parallel_tool_calls",
     "presence_penalty",
     "reasoning",
     "repetition_penalty",
@@ -75,22 +76,22 @@
       {
         "arena": "agents",
         "category": "webapps",
-        "elo": 1246,
+        "elo": 1242,
         "win_rate": 58.2,
-        "rank": 18
+        "rank": 19
       },
       {
         "arena": "models",
         "category": "3d",
         "elo": 1277,
         "win_rate": 57.1,
-        "rank": 27
+        "rank": 28
       },
       {
         "arena": "models",
         "category": "codecategories",
         "elo": 1370,
-        "win_rate": 53.5,
+        "win_rate": 53.4,
         "rank": 23
       },
       {
@@ -104,14 +105,14 @@
         "arena": "models",
         "category": "gamedev",
         "elo": 1265,
-        "win_rate": 53.3,
+        "win_rate": 53.2,
         "rank": 28
       },
       {
         "arena": "models",
         "category": "svg",
-        "elo": 1331,
-        "win_rate": 52.6,
+        "elo": 1330,
+        "win_rate": 52.5,
         "rank": 17
       },
       {
@@ -126,7 +127,7 @@
         "category": "website",
         "elo": 1363,
         "win_rate": 52.5,
-        "rank": 17
+        "rank": 15
       }
     ],
     "artificial_analysis": {

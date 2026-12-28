@@ -19,9 +19,9 @@
     "instruct_type": null
   },
   "pricing": {
-    "prompt": "0.00000009",
-    "completion": "0.00000036",
-    "input_cache_read": "0.0000000315"
+    "prompt": "0.00000012",
+    "completion": "0.0000005",
+    "input_cache_read": "0.000000042"
   },
   "top_provider": {
     "context_length": 131072,
@@ -73,14 +73,14 @@
         "category": "3d",
         "elo": 815,
         "win_rate": 27.5,
-        "rank": 147
+        "rank": 148
       },
       {
         "arena": "models",
         "category": "codecategories",
         "elo": 1004,
         "win_rate": 33.3,
-        "rank": 153
+        "rank": 154
       },
       {
         "arena": "models",
@@ -92,7 +92,7 @@
       {
         "arena": "models",
         "category": "gamedev",
-        "elo": 929,
+        "elo": 930,
         "win_rate": 40.5,
         "rank": 147
       },

@@ -20,13 +20,13 @@
     "instruct_type": null
   },
   "pricing": {
-    "prompt": "0.00000004",
-    "completion": "0.0000003",
-    "input_cache_read": "0.0000000111"
+    "prompt": "0.000000098",
+    "completion": "0.000000294",
+    "input_cache_read": "0.0000000029"
   },
   "top_provider": {
     "context_length": 1048576,
-    "max_completion_tokens": 943718,
+    "max_completion_tokens": 393216,
     "is_moderated": false
   },
   "per_request_limits": null,
@@ -115,8 +115,8 @@
       {
         "arena": "models",
         "category": "svg",
-        "elo": 1285,
-        "win_rate": 49.4,
+        "elo": 1283,
+        "win_rate": 49.2,
         "rank": 26
       },
       {
@@ -129,8 +129,8 @@
       {
         "arena": "models",
         "category": "website",
-        "elo": 1339,
-        "win_rate": 50.6,
+        "elo": 1340,
+        "win_rate": 50.7,
         "rank": 29
       }
     ],

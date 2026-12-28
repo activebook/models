@@ -53,6 +53,7 @@
     "include_reasoning",
     "logprobs",
     "max_tokens",
+    "parallel_tool_calls",
     "presence_penalty",
     "reasoning",
     "response_format",

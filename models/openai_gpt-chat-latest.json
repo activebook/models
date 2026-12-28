@@ -34,6 +34,7 @@
   "per_request_limits": null,
   "supported_parameters": [
     "max_tokens",
+    "parallel_tool_calls",
     "response_format",
     "seed",
     "structured_outputs",

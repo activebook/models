@@ -43,6 +43,7 @@
     "frequency_penalty",
     "logprobs",
     "max_tokens",
+    "parallel_tool_calls",
     "presence_penalty",
     "response_format",
     "seed",

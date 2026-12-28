@@ -33,6 +33,7 @@
   "supported_parameters": [
     "frequency_penalty",
     "max_tokens",
+    "parallel_tool_calls",
     "presence_penalty",
     "response_format",
     "seed",
@@ -68,7 +69,7 @@
         "category": "3d",
         "elo": 1035,
         "win_rate": 47.1,
-        "rank": 114
+        "rank": 115
       },
       {
         "arena": "models",
@@ -82,7 +83,7 @@
         "category": "codecategories",
         "elo": 1184,
         "win_rate": 47.7,
-        "rank": 109
+        "rank": 110
       },
       {
         "arena": "models",

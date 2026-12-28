@@ -37,6 +37,7 @@
     "logprobs",
     "max_completion_tokens",
     "max_tokens",
+    "parallel_tool_calls",
     "prediction",
     "presence_penalty",
     "response_format",

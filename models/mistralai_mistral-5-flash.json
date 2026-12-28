@@ -35,6 +35,7 @@
     "include_reasoning",
     "logprobs",
     "max_tokens",
+    "parallel_tool_calls",
     "presence_penalty",
     "reasoning",
     "reasoning_effort",
@@ -65,29 +66,29 @@
       {
         "arena": "models",
         "category": "3d",
-        "elo": 1312,
-        "win_rate": 51.4,
+        "elo": 1310,
+        "win_rate": 51.5,
         "rank": 22
       },
       {
         "arena": "models",
         "category": "codecategories",
-        "elo": 1394,
-        "win_rate": 54.7,
+        "elo": 1393,
+        "win_rate": 54.4,
         "rank": 17
       },
       {
         "arena": "models",
         "category": "gamedev",
-        "elo": 1346,
-        "win_rate": 58.4,
+        "elo": 1343,
+        "win_rate": 58,
         "rank": 14
       },
       {
         "arena": "models",
         "category": "website",
-        "elo": 1360,
-        "win_rate": 53.7,
+        "elo": 1359,
+        "win_rate": 53.4,
         "rank": 20
       }
     ],

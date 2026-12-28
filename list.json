@@ -2496,6 +2496,10 @@
     "file": "models/meta_muse-glimmer-1.5.json"
   },
   {
+    "name": "muse-glimmer-1.5:tee",
+    "file": "models/meta_muse-glimmer-1.5:tee.json"
+  },
+  {
     "name": "muse-glimmer-30b",
     "file": "models/meta_muse-glimmer-30b.json"
   },

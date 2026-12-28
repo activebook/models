@@ -33,6 +33,7 @@
     "include_reasoning",
     "logprobs",
     "max_tokens",
+    "parallel_tool_calls",
     "reasoning",
     "response_format",
     "structured_outputs",
@@ -69,14 +70,14 @@
         "category": "3d",
         "elo": 1113,
         "win_rate": 58.6,
-        "rank": 88
+        "rank": 89
       },
       {
         "arena": "models",
         "category": "codecategories",
         "elo": 1250,
         "win_rate": 56.9,
-        "rank": 78
+        "rank": 79
       },
       {
         "arena": "models",
@@ -95,7 +96,7 @@
       {
         "arena": "models",
         "category": "svg",
-        "elo": 1189,
+        "elo": 1188,
         "win_rate": 54.4,
         "rank": 62
       },

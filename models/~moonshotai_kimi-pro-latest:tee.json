@@ -25,9 +25,9 @@
     "instruct_type": null
   },
   "pricing": {
-    "prompt": "0.000002",
-    "completion": "0.00001",
-    "input_cache_read": "0.0000002"
+    "prompt": "0.0000027",
+    "completion": "0.0000135",
+    "input_cache_read": "0.00000027"
   },
   "top_provider": {
     "context_length": 1048576,
@@ -40,6 +40,7 @@
     "include_reasoning",
     "logprobs",
     "max_tokens",
+    "parallel_tool_calls",
     "presence_penalty",
     "reasoning",
     "reasoning_effort",
