@@ -116,36 +116,36 @@
       {
         "arena": "agents",
         "category": "androidnative",
-        "elo": 938,
+        "elo": 936,
         "win_rate": 22.9,
         "rank": 50
       },
       {
         "arena": "agents",
         "category": "blender3d",
-        "elo": 702,
+        "elo": 703,
         "win_rate": 12.2,
-        "rank": 30
+        "rank": 31
       },
       {
         "arena": "agents",
         "category": "codetovideo",
-        "elo": 766,
-        "win_rate": 14.3,
+        "elo": 762,
+        "win_rate": 14.1,
         "rank": 42
       },
       {
         "arena": "agents",
         "category": "fullstack",
-        "elo": 1057,
+        "elo": 1056,
         "win_rate": 27.7,
-        "rank": 62
+        "rank": 64
       },
       {
         "arena": "agents",
         "category": "godotgamedev",
-        "elo": 910,
-        "win_rate": 23.5,
+        "elo": 899,
+        "win_rate": 23.4,
         "rank": 36
       },
       {
@@ -158,15 +158,15 @@
       {
         "arena": "agents",
         "category": "mobileapps",
-        "elo": 1052,
+        "elo": 1053,
         "win_rate": 33.3,
         "rank": 68
       },
       {
         "arena": "agents",
         "category": "pdf",
-        "elo": 948,
-        "win_rate": 20.9,
+        "elo": 947,
+        "win_rate": 21,
         "rank": 54
       },
       {
@@ -193,16 +193,16 @@
       {
         "arena": "agents",
         "category": "webapps",
-        "elo": 1074,
+        "elo": 1073,
         "win_rate": 42,
-        "rank": 46
+        "rank": 47
       },
       {
         "arena": "models",
         "category": "3d",
         "elo": 1061,
         "win_rate": 40.4,
-        "rank": 109
+        "rank": 110
       },
       {
         "arena": "models",
@@ -214,7 +214,7 @@
       {
         "arena": "models",
         "category": "codecategories",
-        "elo": 1228,
+        "elo": 1227,
         "win_rate": 42.7,
         "rank": 85
       },
@@ -251,7 +251,7 @@
         "category": "website",
         "elo": 1232,
         "win_rate": 43.1,
-        "rank": 87
+        "rank": 88
       }
     ]
   },

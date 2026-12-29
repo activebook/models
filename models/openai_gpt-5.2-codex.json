@@ -73,7 +73,7 @@
         "category": "fullstack",
         "elo": 1041,
         "win_rate": 37.3,
-        "rank": 63
+        "rank": 65
       },
       {
         "arena": "agents",
@@ -87,14 +87,14 @@
         "category": "mobileapps",
         "elo": 1079,
         "win_rate": 46.6,
-        "rank": 65
+        "rank": 66
       },
       {
         "arena": "agents",
         "category": "webapps",
-        "elo": 1001,
+        "elo": 999,
         "win_rate": 39.5,
-        "rank": 53
+        "rank": 55
       }
     ]
   },

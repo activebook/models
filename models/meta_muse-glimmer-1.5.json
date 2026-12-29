@@ -21,13 +21,13 @@
     "instruct_type": null
   },
   "pricing": {
-    "prompt": "0.00000029",
+    "prompt": "0.0000003",
     "completion": "0.0000012",
-    "input_cache_read": "0.000000039"
+    "input_cache_read": "0.00000004"
   },
   "top_provider": {
-    "context_length": 262144,
-    "max_completion_tokens": 65536,
+    "context_length": 1048576,
+    "max_completion_tokens": 943718,
     "is_moderated": false
   },
   "per_request_limits": null,
@@ -77,30 +77,30 @@
       {
         "arena": "models",
         "category": "3d",
-        "elo": 1256,
-        "win_rate": 45.7,
-        "rank": 32
+        "elo": 1254,
+        "win_rate": 45.5,
+        "rank": 34
       },
       {
         "arena": "models",
         "category": "codecategories",
-        "elo": 1358,
-        "win_rate": 49.2,
-        "rank": 26
+        "elo": 1360,
+        "win_rate": 49.3,
+        "rank": 25
       },
       {
         "arena": "models",
         "category": "gamedev",
-        "elo": 1249,
-        "win_rate": 47,
-        "rank": 34
+        "elo": 1257,
+        "win_rate": 47.7,
+        "rank": 32
       },
       {
         "arena": "models",
         "category": "website",
         "elo": 1363,
         "win_rate": 52.7,
-        "rank": 16
+        "rank": 17
       }
     ],
     "artificial_analysis": {

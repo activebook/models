@@ -34,6 +34,7 @@
     "frequency_penalty",
     "max_tokens",
     "presence_penalty",
+    "structured_outputs",
     "temperature",
     "top_k",
     "top_p",

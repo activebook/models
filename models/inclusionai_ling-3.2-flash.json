@@ -53,7 +53,7 @@
   "default_parameters": {},
   "supported_voices": null,
   "knowledge_cutoff": null,
-  "expiration_date": null,
+  "expiration_date": "2027-01-04",
   "links": {
     "details": "/api/v1/models/inclusionai/ling-3.2-flash-20261113/endpoints"
   },
