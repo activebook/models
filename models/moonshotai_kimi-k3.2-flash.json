@@ -36,6 +36,7 @@
     "include_reasoning",
     "logprobs",
     "max_tokens",
+    "parallel_tool_calls",
     "presence_penalty",
     "reasoning",
     "reasoning_effort",
@@ -64,7 +65,15 @@
     "/api/v1/responses"
   ],
   "benchmarks": {
-    "design_arena": [],
+    "design_arena": [
+      {
+        "arena": "models",
+        "category": "gamedev",
+        "elo": 1283,
+        "win_rate": 49.2,
+        "rank": 25
+      }
+    ],
     "artificial_analysis": {
       "intelligence_index": 44,
       "coding_index": null,

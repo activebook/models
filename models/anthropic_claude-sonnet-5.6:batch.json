@@ -59,32 +59,60 @@
   "benchmarks": {
     "design_arena": [
       {
+        "arena": "agents",
+        "category": "blender3d",
+        "elo": 1344,
+        "win_rate": 59.7,
+        "rank": 4
+      },
+      {
+        "arena": "agents",
+        "category": "godotgamedev",
+        "elo": 1294,
+        "win_rate": 58.6,
+        "rank": 3
+      },
+      {
+        "arena": "agents",
+        "category": "mobileapps",
+        "elo": 1163,
+        "win_rate": 39.7,
+        "rank": 45
+      },
+      {
+        "arena": "agents",
+        "category": "pdf",
+        "elo": 1225,
+        "win_rate": 55.3,
+        "rank": 18
+      },
+      {
         "arena": "models",
         "category": "3d",
-        "elo": 1479,
-        "win_rate": 63.5,
+        "elo": 1477,
+        "win_rate": 63.7,
         "rank": 3
       },
       {
         "arena": "models",
         "category": "codecategories",
-        "elo": 1461,
-        "win_rate": 60.4,
+        "elo": 1462,
+        "win_rate": 60.7,
         "rank": 4
       },
       {
         "arena": "models",
         "category": "gamedev",
-        "elo": 1422,
-        "win_rate": 63.5,
+        "elo": 1424,
+        "win_rate": 64.1,
         "rank": 4
       },
       {
         "arena": "models",
         "category": "website",
-        "elo": 1376,
-        "win_rate": 54.9,
-        "rank": 13
+        "elo": 1380,
+        "win_rate": 55.4,
+        "rank": 11
       }
     ],
     "artificial_analysis": {

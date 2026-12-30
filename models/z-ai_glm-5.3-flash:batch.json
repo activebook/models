@@ -73,13 +73,13 @@
         "category": "pdf",
         "elo": 1176,
         "win_rate": 49.5,
-        "rank": 29
+        "rank": 31
       },
       {
         "arena": "models",
         "category": "3d",
-        "elo": 1254,
-        "win_rate": 54.8,
+        "elo": 1253,
+        "win_rate": 54.7,
         "rank": 35
       },
       {
@@ -92,7 +92,7 @@
       {
         "arena": "models",
         "category": "codecategories",
-        "elo": 1321,
+        "elo": 1322,
         "win_rate": 48.3,
         "rank": 43
       },
@@ -113,7 +113,7 @@
       {
         "arena": "models",
         "category": "svg",
-        "elo": 1319,
+        "elo": 1320,
         "win_rate": 54.5,
         "rank": 20
       },
@@ -129,7 +129,7 @@
         "category": "website",
         "elo": 1306,
         "win_rate": 47.3,
-        "rank": 51
+        "rank": 52
       }
     ],
     "artificial_analysis": {

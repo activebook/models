@@ -20,13 +20,13 @@
     "instruct_type": null
   },
   "pricing": {
-    "prompt": "0.000000035",
-    "completion": "0.0000001405",
-    "input_cache_read": "0.0000000015"
+    "prompt": "0.00000005",
+    "completion": "0.0000002",
+    "input_cache_read": "0.000000003"
   },
   "top_provider": {
-    "context_length": 524288,
-    "max_completion_tokens": 471859,
+    "context_length": 1048576,
+    "max_completion_tokens": 943718,
     "is_moderated": false
   },
   "per_request_limits": null,
@@ -71,13 +71,13 @@
         "arena": "models",
         "category": "3d",
         "elo": 1175,
-        "win_rate": 40.6,
+        "win_rate": 40.7,
         "rank": 62
       },
       {
         "arena": "models",
         "category": "codecategories",
-        "elo": 1274,
+        "elo": 1275,
         "win_rate": 41.6,
         "rank": 72
       },
@@ -100,7 +100,7 @@
         "category": "website",
         "elo": 1273,
         "win_rate": 43.2,
-        "rank": 72
+        "rank": 73
       }
     ],
     "artificial_analysis": {

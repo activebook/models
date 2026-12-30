@@ -57,7 +57,7 @@
   },
   "supported_voices": null,
   "knowledge_cutoff": "2025-01-31",
-  "expiration_date": null,
+  "expiration_date": "2027-03-30",
   "links": {
     "details": "/api/v1/models/anthropic/claude-4.5-sonnet-20250929/endpoints"
   },
@@ -72,7 +72,7 @@
       {
         "arena": "models",
         "category": "3d",
-        "elo": 1097,
+        "elo": 1096,
         "win_rate": 51.4,
         "rank": 96
       },
@@ -86,7 +86,7 @@
       {
         "arena": "models",
         "category": "codecategories",
-        "elo": 1224,
+        "elo": 1225,
         "win_rate": 51.5,
         "rank": 87
       },
@@ -102,7 +102,7 @@
         "category": "gamedev",
         "elo": 1105,
         "win_rate": 51,
-        "rank": 93
+        "rank": 94
       },
       {
         "arena": "models",
@@ -123,28 +123,28 @@
         "category": "website",
         "elo": 1229,
         "win_rate": 51.6,
-        "rank": 90
+        "rank": 91
       },
       {
         "arena": "agents",
         "category": "fullstack",
-        "elo": 1098,
+        "elo": 1099,
         "win_rate": 43.7,
-        "rank": 57
+        "rank": 58
       },
       {
         "arena": "agents",
         "category": "mobileapps",
-        "elo": 1128,
+        "elo": 1129,
         "win_rate": 53,
-        "rank": 54
+        "rank": 56
       },
       {
         "arena": "agents",
         "category": "webapps",
-        "elo": 1010,
+        "elo": 1008,
         "win_rate": 43.4,
-        "rank": 52
+        "rank": 53
       }
     ],
     "artificial_analysis": {
