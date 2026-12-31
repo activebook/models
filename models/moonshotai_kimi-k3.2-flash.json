@@ -68,10 +68,17 @@
     "design_arena": [
       {
         "arena": "models",
+        "category": "3d",
+        "elo": 1307,
+        "win_rate": 50.2,
+        "rank": 24
+      },
+      {
+        "arena": "models",
         "category": "gamedev",
-        "elo": 1283,
-        "win_rate": 49.2,
-        "rank": 25
+        "elo": 1280,
+        "win_rate": 48.9,
+        "rank": 26
       }
     ],
     "artificial_analysis": {

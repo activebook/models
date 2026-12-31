@@ -85,36 +85,36 @@
       {
         "arena": "agents",
         "category": "androidnative",
-        "elo": 1173,
-        "win_rate": 53.1,
+        "elo": 1165,
+        "win_rate": 53,
         "rank": 23
       },
       {
         "arena": "agents",
         "category": "blender3d",
-        "elo": 982,
-        "win_rate": 37.1,
-        "rank": 28
+        "elo": 986,
+        "win_rate": 36.7,
+        "rank": 27
       },
       {
         "arena": "agents",
         "category": "codetovideo",
-        "elo": 1047,
-        "win_rate": 41.5,
+        "elo": 1041,
+        "win_rate": 41.2,
         "rank": 27
       },
       {
         "arena": "agents",
         "category": "fullstack",
-        "elo": 1223,
-        "win_rate": 42.2,
+        "elo": 1222,
+        "win_rate": 42.1,
         "rank": 40
       },
       {
         "arena": "agents",
         "category": "godotgamedev",
-        "elo": 1024,
-        "win_rate": 35.6,
+        "elo": 1006,
+        "win_rate": 33.6,
         "rank": 45
       },
       {
@@ -127,29 +127,29 @@
       {
         "arena": "agents",
         "category": "mobileapps",
-        "elo": 1189,
+        "elo": 1185,
         "win_rate": 49.4,
-        "rank": 33
+        "rank": 35
       },
       {
         "arena": "agents",
         "category": "pdf",
-        "elo": 1143,
-        "win_rate": 43.5,
-        "rank": 40
+        "elo": 1142,
+        "win_rate": 43.4,
+        "rank": 41
       },
       {
         "arena": "agents",
         "category": "python-pptxslides",
-        "elo": 1093,
-        "win_rate": 38,
+        "elo": 1091,
+        "win_rate": 37.9,
         "rank": 31
       },
       {
         "arena": "agents",
         "category": "spreadsheet",
-        "elo": 1043,
-        "win_rate": 27.4,
+        "elo": 1044,
+        "win_rate": 27.6,
         "rank": 36
       },
       {
@@ -164,7 +164,7 @@
         "category": "3d",
         "elo": 1207,
         "win_rate": 51.6,
-        "rank": 46
+        "rank": 47
       },
       {
         "arena": "models",
