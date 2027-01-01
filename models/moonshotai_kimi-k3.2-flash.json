@@ -34,18 +34,21 @@
   "supported_parameters": [
     "frequency_penalty",
     "include_reasoning",
+    "logit_bias",
     "logprobs",
     "max_tokens",
     "parallel_tool_calls",
     "presence_penalty",
     "reasoning",
     "reasoning_effort",
+    "repetition_penalty",
     "response_format",
     "stop",
     "structured_outputs",
     "temperature",
     "tool_choice",
     "tools",
+    "top_k",
     "top_logprobs",
     "top_p"
   ],
@@ -70,15 +73,22 @@
         "arena": "models",
         "category": "3d",
         "elo": 1307,
-        "win_rate": 50.2,
+        "win_rate": 51.1,
         "rank": 24
       },
       {
         "arena": "models",
+        "category": "codecategories",
+        "elo": 1379,
+        "win_rate": 51.1,
+        "rank": 21
+      },
+      {
+        "arena": "models",
         "category": "gamedev",
-        "elo": 1280,
-        "win_rate": 48.9,
-        "rank": 26
+        "elo": 1286,
+        "win_rate": 49.7,
+        "rank": 23
       }
     ],
     "artificial_analysis": {

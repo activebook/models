@@ -2,19 +2,21 @@
   "id": "~z-ai/glm-latest:tee",
   "canonical_slug": "~z-ai/glm-latest",
   "alias_target": {
-    "slug": "z-ai/glm-5.3",
-    "name": "Z.ai: GLM 5.3"
+    "slug": "z-ai/glm-5.4",
+    "name": "Z.ai: GLM 5.4"
   },
   "hugging_face_id": null,
   "is_open_weight": false,
   "name": "Z.ai: GLM Latest (TEE)",
   "created": 1787151053,
   "description": "This model always redirects to the latest GLM model from Z.ai.",
-  "context_length": 1048576,
+  "context_length": 262144,
   "architecture": {
-    "modality": "text->text",
+    "modality": "text+image+video->text",
     "input_modalities": [
-      "text"
+      "text",
+      "image",
+      "video"
     ],
     "output_modalities": [
       "text"
@@ -23,28 +25,36 @@
     "instruct_type": null
   },
   "pricing": {
-    "prompt": "0.0000018",
-    "completion": "0.00000575",
-    "input_cache_read": "0.00000045"
+    "prompt": "0.0000014",
+    "completion": "0.0000044",
+    "input_cache_read": "0.00000025998"
   },
   "top_provider": {
-    "context_length": 1048576,
-    "max_completion_tokens": 943718,
+    "context_length": 262144,
+    "max_completion_tokens": 131072,
     "is_moderated": false
   },
   "per_request_limits": null,
   "supported_parameters": [
+    "frequency_penalty",
     "include_reasoning",
     "logprobs",
     "max_tokens",
     "parallel_tool_calls",
+    "presence_penalty",
     "reasoning",
     "reasoning_effort",
+    "repetition_penalty",
     "response_format",
+    "seed",
+    "stop",
     "structured_outputs",
+    "temperature",
     "tool_choice",
     "tools",
-    "top_logprobs"
+    "top_k",
+    "top_logprobs",
+    "top_p"
   ],
   "default_parameters": {
     "temperature": 1,

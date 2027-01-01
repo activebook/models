@@ -70,14 +70,14 @@
       {
         "arena": "agents",
         "category": "fullstack",
-        "elo": 1403,
-        "win_rate": 58.2,
-        "rank": 5
+        "elo": 1408,
+        "win_rate": 59,
+        "rank": 6
       },
       {
         "arena": "agents",
         "category": "mobileapps",
-        "elo": 1179,
+        "elo": 1177,
         "win_rate": 52.2,
         "rank": 38
       },
@@ -85,15 +85,15 @@
         "arena": "agents",
         "category": "pdf",
         "elo": 1203,
-        "win_rate": 53.6,
+        "win_rate": 53.9,
         "rank": 23
       },
       {
         "arena": "models",
         "category": "3d",
         "elo": 1252,
-        "win_rate": 55.1,
-        "rank": 37
+        "win_rate": 55.2,
+        "rank": 36
       },
       {
         "arena": "models",
@@ -107,7 +107,7 @@
         "category": "codecategories",
         "elo": 1338,
         "win_rate": 52,
-        "rank": 36
+        "rank": 37
       },
       {
         "arena": "models",
@@ -141,7 +141,7 @@
         "arena": "models",
         "category": "website",
         "elo": 1328,
-        "win_rate": 52.1,
+        "win_rate": 52.2,
         "rank": 35
       },
       {
@@ -154,7 +154,7 @@
       {
         "arena": "agents",
         "category": "python-pptxslides",
-        "elo": 1187,
+        "elo": 1178,
         "win_rate": 42.7,
         "rank": 17
       },

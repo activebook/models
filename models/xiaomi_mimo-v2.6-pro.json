@@ -76,7 +76,7 @@
       {
         "arena": "agents",
         "category": "webapps",
-        "elo": 1239,
+        "elo": 1238,
         "win_rate": 58.2,
         "rank": 20
       },
@@ -90,9 +90,9 @@
       {
         "arena": "models",
         "category": "codecategories",
-        "elo": 1370,
+        "elo": 1369,
         "win_rate": 53.4,
-        "rank": 23
+        "rank": 24
       },
       {
         "arena": "models",
@@ -111,8 +111,8 @@
       {
         "arena": "models",
         "category": "svg",
-        "elo": 1330,
-        "win_rate": 52.5,
+        "elo": 1331,
+        "win_rate": 52.7,
         "rank": 17
       },
       {
@@ -127,7 +127,7 @@
         "category": "website",
         "elo": 1363,
         "win_rate": 52.5,
-        "rank": 19
+        "rank": 18
       }
     ],
     "artificial_analysis": {
