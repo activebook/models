@@ -29,8 +29,8 @@
   },
   "top_provider": {
     "context_length": 1048576,
-    "max_completion_tokens": 943718,
-    "is_moderated": true
+    "max_completion_tokens": 524288,
+    "is_moderated": false
   },
   "per_request_limits": null,
   "supported_parameters": [

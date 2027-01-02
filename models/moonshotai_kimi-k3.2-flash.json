@@ -70,24 +70,38 @@
   "benchmarks": {
     "design_arena": [
       {
+        "arena": "agents",
+        "category": "mobileapps",
+        "elo": 1299,
+        "win_rate": 62.6,
+        "rank": 4
+      },
+      {
+        "arena": "agents",
+        "category": "pdf",
+        "elo": 1294,
+        "win_rate": 63.6,
+        "rank": 7
+      },
+      {
         "arena": "models",
         "category": "3d",
-        "elo": 1307,
-        "win_rate": 51.1,
-        "rank": 24
+        "elo": 1326,
+        "win_rate": 53.4,
+        "rank": 20
       },
       {
         "arena": "models",
         "category": "codecategories",
-        "elo": 1379,
-        "win_rate": 51.1,
-        "rank": 21
+        "elo": 1385,
+        "win_rate": 52,
+        "rank": 18
       },
       {
         "arena": "models",
         "category": "gamedev",
-        "elo": 1286,
-        "win_rate": 49.7,
+        "elo": 1287,
+        "win_rate": 50,
         "rank": 23
       }
     ],

@@ -3193,11 +3193,11 @@
   },
   {
     "name": "reka-edge",
-    "file": "models/reka_reka-edge.json"
+    "file": "models/rekaai_reka-edge.json"
   },
   {
     "name": "reka-edge",
-    "file": "models/rekaai_reka-edge.json"
+    "file": "models/reka_reka-edge.json"
   },
   {
     "name": "reka-flash-3",
@@ -3226,6 +3226,10 @@
   {
     "name": "ripple-65b-preview",
     "file": "models/ricursiveai_ripple-65b-preview.json"
+  },
+  {
+    "name": "river-1-base",
+    "file": "models/river_river-1-base.json"
   },
   {
     "name": "rnj-1-instruct",
